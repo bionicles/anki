@@ -58,7 +58,7 @@ def check(cards, coverage):
         key = token(row["CardID"], "CardID")
         for name in ["Question", "Answer", "Source"]:
             require_text(row[name], f"{key} {name}")
-        cue = " ".join(row["Question"].casefold().split())
+        cue = unicodedata.normalize("NFC", " ".join(row["Question"].split())).casefold()
         if key in by_id or cue in cues:
             raise ValueError(f"{key}: repeated ID or question")
         cues.add(cue)
@@ -114,18 +114,60 @@ def card_fields(row, figures, answer_figures=None):
     return fields
 
 
+def check_outline(path, coverage):
+    """Detect omissions even when both authoring files omit the same skill."""
+    if path is None:
+        return
+    inventory = table(path, ["domain", "objective", "minimum_cards"], ",")
+    mapped = defaultdict(set)
+    for row in coverage:
+        mapped[row["domain"], row["objective"]].update(row["card_ids"].split())
+    expected = {}
+    for row in inventory:
+        key = row["domain"], row["objective"]
+        minimum = int(row["minimum_cards"])
+        if key in expected or minimum < 0:
+            raise ValueError(f"duplicate objective or negative minimum: {key}")
+        expected[key] = minimum
+    if mapped.keys() != expected.keys():
+        raise ValueError(f"outline mismatch: missing {sorted(expected.keys() - mapped.keys())}, "
+                         f"unexpected {sorted(mapped.keys() - expected.keys())}")
+    for key, minimum in expected.items():
+        if len(mapped[key]) < minimum:
+            raise ValueError(f"{key}: need {minimum} distinct linked cards")
+
+
+def figure_table(path):
+    """Resolve a two-sided media manifest relative to its own directory."""
+    front, back = {}, {}
+    if path is None:
+        return front, back
+    base = path.resolve().parent
+    for row in table(path, ["CardID", "Side", "Filename", "Description"], "\t"):
+        key = row["CardID"]
+        target = {"front": front, "back": back}.get(row["Side"])
+        image = (base / row["Filename"]).resolve()
+        if (target is None or key in target or not image.is_relative_to(base)
+                or image.suffix.lower() not in {".png", ".jpg", ".jpeg", ".webp", ".gif"}
+                or not image.is_file() or not image.stat().st_size):
+            raise ValueError(f"{key}: invalid figure or duplicate side")
+        target[key] = (image, require_text(row["Description"], f"{key} figure description"))
+    return front, back
+
+
 def publish(args, figures=None, answer_figures=None):
     figures = figures or {}
     answer_figures = answer_figures or {}
     if args.output.exists():
         raise ValueError("choose a new output directory for this build")
     deck_name = require_text(args.deck, "deck")
-    if any(c in deck_name for c in "\r\n\t"):
-        raise ValueError("deck name must be one line")
+    if any(c in deck_name for c in "\r\n\t") or any(not part.strip() for part in deck_name.split("::")):
+        raise ValueError("deck name must be one line with nonempty hierarchy components")
     namespace = token(args.namespace, "namespace")
     cards = table(args.cards, CARD_COLUMNS, "\t")
     coverage = table(args.coverage, MAP_COLUMNS, ",")
     status = check(cards, coverage)
+    check_outline(getattr(args, "outline", None), coverage)
     if (figures.keys() | answer_figures.keys()) - {r["CardID"] for r in cards}:
         raise ValueError("a figure refers to an unknown card")
     media = {path for mapping in (figures, answer_figures) for path, _ in mapping.values()}
@@ -172,11 +214,13 @@ def main():
     parser.add_argument("cards", type=Path)
     parser.add_argument("coverage", type=Path)
     parser.add_argument("output", type=Path)
+    parser.add_argument("--figures", type=Path)
+    parser.add_argument("--outline", type=Path)
     parser.add_argument("--deck", required=True)
     parser.add_argument("--namespace", required=True)
     args = parser.parse_args()
     try:
-        publish(args)
+        publish(args, *figure_table(args.figures))
     except (ValueError, OSError, csv.Error) as exc:
         parser.exit(1, f"build_exam: {exc}\n")
 

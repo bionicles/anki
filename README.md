@@ -1,6 +1,6 @@
 # Anki deck builder and study decks
 
-Build flashcards for Anki from a JSON manifest or use the exam workflow to link cards to an exam outline. The repository includes seven ready-to-import decks with editable text exports and coverage maps.
+Build flashcards for Anki from a JSON manifest or use the exam workflow to link cards to an exam outline. The repository includes nine ready-to-import decks with editable text exports and coverage maps.
 
 From the repository root, give your agent this prompt. Replace `$TEST` with the exam name.
 
@@ -10,9 +10,13 @@ From the repository root, give your agent this prompt. Replace `$TEST` with the 
 
 The [deck-by-deck design review](decks/card-design-review.md) maps recall, reversals, cue variation and visual practice across the decks. Try a candle-pattern question in the [CMT guide](decks/cmt/README.md#practice-reading-charts) or an option payoff in the [Series 65 guide](decks/series-65/README.md).
 
-**Quantitative and Systematic Trading** covers 138 objectives in 16 domains, from point-in-time data through portfolio risk and execution. The 690 cards include 96 short subskill questions and 30 independent chart cases for the harder topics. Try the order-queue question and browse the curriculum in the [course guide](decks/quant-systematic-trading/README.md), or [download the Anki package](decks/quant-systematic-trading/release/Quant-Systematic-Trading.apkg).
+**Quantitative and Systematic Trading** covers 138 objectives in 16 domains, from point-in-time data through portfolio risk and execution. The 691 cards include 96 short subskill questions and 30 independent chart cases for the harder topics. Try the order-queue question and browse the curriculum in the [course guide](decks/quant-systematic-trading/README.md), or [download the Anki package](decks/quant-systematic-trading/release/Quant-Systematic-Trading.apkg).
 
 The **MCAT and USMLE** collection combines six versioned sources with original passage and case questions. Run `just update` in `decks/mcat-usmle` to refresh it. The OpenStax material carries noncommercial share-alike terms. [Import and update guide](decks/mcat-usmle/README.md) · [Licenses](decks/mcat-usmle/LICENSES.md)
+
+[US CPA](decks/cpa/README.md) has 521 cards for all six January 2027 sections. [Mechatronics](decks/mechatronics/README.md) has 426 cards across 17 domains, including 16 plotted cases. The [law school design note](decks/law-school.md) explains how to combine shared coursework with local law and sitting-specific bar preparation.
+
+See the [release audit](decks/card-design-review.md) for the seven-deck baseline, checks, limitations and optional in-place wording updates for Frontier ML and MCAT/USMLE.
 
 ## Tutorial
 
@@ -74,12 +78,14 @@ uv run --no-project --with genanki==0.13.1 --with anki==26.9.4 python \
   --deck "Sample Exam" --namespace Sample-Exam
 ```
 
-Use a new output directory for each build. For a standalone project with `just build` and `just test`, use the [template Justfile](deck-builder/assets/exam-project/Justfile) and follow the layout in the exam workflow. Series 65 uses its own note schema and includes rebuild and import-verification recipes. ACSM-CPT is a release snapshot with placeholder Justfile recipes.
+Use a new output directory for each build. For a standalone project with `just build` and `just test`, use the [template Justfile](deck-builder/assets/exam-project/Justfile) and follow the layout in the exam workflow. Series 65 uses its own note schema and includes rebuild and import-verification recipes. ACSM-CPT rebuilds from its tagged release TSV with the original note model. Run `just build` and `just test ACSM-CPT-next.apkg` in that project for a fresh round trip.
 
 ## Reference
 
 | Deck | Anki package | Editable TSV | Coverage map | Project notes |
 | --- | --- | --- | --- | --- |
+| US CPA · 2027 | [Package](decks/cpa/release/CPA.apkg) | [TSV](decks/cpa/release/CPA.tsv) | [Coverage](decks/cpa/release/coverage.csv) | [Core and Disciplines](decks/cpa/README.md) |
+| Mechatronics | [Package](decks/mechatronics/release/Mechatronics.apkg) | [TSV](decks/mechatronics/release/Mechatronics.tsv) | [Coverage](decks/mechatronics/release/coverage.csv) | [Course guide](decks/mechatronics/README.md) |
 | ACSM Certified Personal Trainer | [ACSM-CPT.apkg](decks/acsm-cpt/ACSM-CPT.apkg) | [ACSM-CPT.tsv](decks/acsm-cpt/ACSM-CPT.tsv) | [coverage.csv](decks/acsm-cpt/coverage.csv) | [ACSM-CPT brief](decks/acsm-cpt/goal.md) |
 | Series 65, early 2027 scope | [Series-65.apkg](decks/series-65/Series-65.apkg) | [Series-65.tsv](decks/series-65/Series-65.tsv) | [coverage.csv](decks/series-65/coverage.csv) | [Deck guide](decks/series-65/README.md) |
 | AWS Security Specialty | [Package](decks/aws-security-specialty/release/AWS-Security-SCS-C03.apkg) | [TSV](decks/aws-security-specialty/release/AWS-Security-SCS-C03.tsv) | [Coverage](decks/aws-security-specialty/release/coverage.csv) | [Deck guide](decks/aws-security-specialty/README.md) |
@@ -100,7 +106,7 @@ The [deck-building skill](deck-builder/SKILL.md) describes the authoring workflo
 
 A package bundles the deck's note type and templates for import. A TSV keeps the card fields accessible for review and editing. The coverage map connects exam outline components to card IDs so a reviewer can trace which cards test a topic and where gaps remain.
 
-Stable note identity helps keep review history attached to a card as its wording changes. The manifest exporter derives package identities from the namespace, note ID, and note type. The exam builder uses the namespace and card ID to give its package and TSV matching identities.
+Stable note identity helps keep review history attached to a card as its wording changes. The manifest exporter derives package identities from the namespace and note ID. Keep the note type stable for updates. The exam builder uses the namespace and card ID to give its package and TSV matching identities.
 
 The README follows the four documentation types described by [Diátaxis](https://diataxis.fr/).
 

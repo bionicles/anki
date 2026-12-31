@@ -1,0 +1,8 @@
+#separator:Tab
+#html:true
+#notetype:MCAT and USMLE · Clinical and science recall
+#deck column:2
+#guid column:1
+#tags column:11
+#columns:GUID	Deck	CardID	Question	Choices	Answer	Explanation	Source	License	Figure	Tags
+"iP3V[T5uL"	"MCAT and USMLE::USMLE Step 2 CK::Internal medicine"	"original:resppractice-gas-2-rule"	"Under the same inspired oxygen conditions, estimated alveolar PO₂ is 105 mmHg and arterial PO₂ is 73 mmHg. What is the A–a oxygen gradient?"	""	"32 mmHg."	"Subtract arterial from alveolar oxygen pressure. 105 − 73 = 32 mmHg."	"StatPearls, Physiology, Alveolar to Arterial Oxygen Gradient · https://www.ncbi.nlm.nih.gov/books/NBK545153/"	"Original material · MIT · bionicles/anki"	""	"exam::USMLE_Step_2_CK section::Internal_medicine topic::Separating_oxygen_diffusion_ventilation_and_perfusion source::original outline::lung::structural practice::foundation"

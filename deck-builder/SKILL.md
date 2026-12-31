@@ -17,6 +17,12 @@ For an exam or curriculum deck with coverage requirements, use the [exam workflo
 4. Pick the note type by what the learner must retrieve. Use Basic for a question, applied decision, or contrast. Use reversed notes only when both sides uniquely cue the other. Practice both directions when the learner needs both. If one direction needs a sense hint, a different audio placement or its own grading rule, write separately cued Basic notes. Use Cloze for completing a relationship in context. Reuse an index to hide parts together, and give independent targets different indices. Preview each resulting card for hints that reveal the answer.
 5. For longer sources, work by section, compare the finished set against the learning goals, and remove overlaps across batches. Use the [card patterns](references/card-patterns.md) to choose between a reverse, a separately graded example and an optional offline wording variant, and to select clinical images or physiological traces for visual objectives. Audit existing decks for duplicate targets, answer leakage and incidental detail before adding reviews.
 
+## Audit before revision
+
+- Freeze the edition, jurisdiction and coverage unit. Create a short independent outline before drafting. Pass it to both build and verification so a whole missing objective cannot vanish from both authoring tables unnoticed. See [inventory and media checks](references/exam-decks.md#guard-against-missing-objectives).
+- For this repository, run `python3 deck-builder/scripts/audit_releases.py` from the root. It checks the shipped text and coverage files and flags common cues and bare yes/no answers for review. Inspect the actual choices, figures, source and learning direction before editing. Record the baseline separately from optional updates.
+- Preserve GUIDs and schedules. Run each project's `just test` and verify corrections in a disposable copy. Test any small update files with `uv run --no-project --with anki==26.9.4 python deck-builder/scripts/verify_updates.py`. Report which checks covered every record and which involved sampled judgments.
+
 ## Build the artifact
 
 For a general-purpose deck, put the notes in a JSON manifest and run the bundled exporter. Set `SKILL_DIR` to this skill's absolute directory and place outputs in the user's requested destination. [Manifest and import guide](references/export.md) includes a working example, local media, and revision rules.

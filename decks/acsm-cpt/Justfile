@@ -1,5 +1,5 @@
-build:
-    exit 1
+build package="ACSM-CPT-next.apkg":
+    uv run --no-project --with genanki==0.13.1 python -B deck.py build "{{package}}"
 
-test:
-    exit 1
+test package="ACSM-CPT.apkg":
+    uv run --no-project --with genanki==0.13.1 --with anki==26.9.4 python -B deck.py test "{{package}}"

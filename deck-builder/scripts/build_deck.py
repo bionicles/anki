@@ -52,7 +52,7 @@ def strings(value, label):
 
 
 def rendered(value):
-    return "<br>".join(html.escape(value, quote=False).splitlines())
+    return "<br>".join(html.escape(unicodedata.normalize("NFC", value), quote=False).splitlines())
 
 
 def cloze_count(text):
@@ -177,6 +177,20 @@ def write_package(path, deck_name, namespace, rows, media):
         tempfile.tempdir = previous
 
 
+def review_cues(note, kind, fields):
+    """Index everything the learner can see as a front, including reversals."""
+    if kind == "cloze":
+        yield ("cloze", fields[0])
+        return
+    if kind == "varied":
+        for prompt in [note["front"], *note["variants"]]:
+            yield ("recall", rendered(prompt.strip()) + fields[3])
+    else:
+        yield ("recall", fields[0])
+        if kind == "reversed":
+            yield ("recall", fields[1])
+
+
 def build(source, destination):
     suffix = destination.suffix.lower()
     if suffix not in {".apkg", ".tsv"} or source.resolve() == destination.resolve():
@@ -200,11 +214,14 @@ def build(source, destination):
             try:
                 row = parse_note(note, source.resolve().parent, media if suffix == ".apkg" else None)
                 key, kind, fields, _, _ = row
-                cue = unicodedata.normalize("NFC", " ".join(fields[0].split())).casefold()
-                if key in seen_ids or (kind, cue) in seen_prompts:
-                    raise ValueError(f"repeated ID or cue at {key!r}; merge or disambiguate")
+                if key in seen_ids:
+                    raise ValueError(f"repeated ID at {key!r}")
                 seen_ids.add(key)
-                seen_prompts.add((kind, cue))
+                for family, question in review_cues(note, kind, fields):
+                    cue = unicodedata.normalize("NFC", " ".join(question.split())).casefold()
+                    if (family, cue) in seen_prompts:
+                        raise ValueError(f"repeated review cue at {key!r}; merge or disambiguate")
+                    seen_prompts.add((family, cue))
                 rows.append(row)
             except ValueError as exc:
                 raise ValueError(f"note {idx}: {exc}") from exc

@@ -55,3 +55,17 @@ just test
 ```
 
 Each build prints a new release directory containing the three deliverables. The test imports the latest release into a temporary Anki collection, compares it to the authoring tables, edits its answers, and uses the TSV to restore them. This checks that a real text update preserves note and card identities. The recipes invoke Python directly through uv, which supplies the pinned dependencies. Keep the authoring tables, scripts, and recipes with the project so a future build can run independently of this skill installation.
+
+## Guard against missing objectives
+
+First transcribe a compact inventory independently of the cards. Use a row for every expected domain and objective pair, including objectives without questions. Preserve source order and record the edition and any consolidation decisions in the project guide. The [CPA plan](../../decks/cpa/outline.csv) uses the published groups as its unit.
+
+```csv
+domain,objective,minimum_cards
+AUD.I,AUD.I.A,3
+AUD.I,AUD.I.B,3
+```
+
+Pass `--outline outline.csv` to **both** build_exam.py and verify_exam.py. A missing or unexpected pair fails even when the cards and component map agree with each other. Duplicate links across components count once per objective. Zero allows an explicit gap row. Investigate missing practice before lowering a minimum. The check cannot tell whether a linked card actually exercises a skill. Open the weakest group in each domain and compare its prompts with the outline’s verbs and exceptions.
+
+For plotted questions and worked illustrations, pass `--figures figures.tsv` to both commands. Use the columns `CardID`, `Side`, `Filename`, `Description` with literal tabs. Give each card at most one image per side (`front` or `back`), relative to the manifest directory. Use distinct media basenames for different files. Describe observations in alt text without naming the conclusion. The [mechatronics project](../../decks/mechatronics/README.md) includes a working example. Test the package with media present and inspect the visible scales, axes and units.

@@ -1,0 +1,17 @@
+CardID	Side	Filename	Description
+Mechatronics-M01.rates-trace	front	media/mech_M01_rates.png	Positions at seconds 0 through 4 are 0, 4, 6, 6 and 2 mm.
+Mechatronics-M02.springs-trace	front	media/mech_M02_springs.png	Loads of 0, 6, 12, 18 and 24 N at compression increments of 2 mm from zero.
+Mechatronics-M03.stress-trace	front	media/mech_M03_stress.png	Every 0.1 percent strain from zero gives 0, 100, 200, 220 and 230 MPa.
+Mechatronics-M04.gears-trace	front	media/mech_M04_gears.png	At motor turns 0 to 5, output angles are 0, 0, 0, 45, 90 and 135 degrees.
+Mechatronics-M05.transients-trace	front	media/mech_M05_transients.png	Voltage readings every 2 ms from zero are 0, 6.32, 8.65, 9.50, 9.82 V.
+Mechatronics-M06.opamp-trace	front	media/mech_M06_opamp.png	Input 0 through 5 V in 1 V steps gives 0, 2, 4, 6, 6 and 6 V.
+Mechatronics-M07.calibration-trace	front	media/mech_M07_calibration.png	From 0 to 100 kPa in steps of 25, voltages are 0.5, 1.5, 2.5, 3.5 and 4.5.
+Mechatronics-M08.spectrum-trace	front	media/mech_M08_spectrum.png	From 0 to 120 Hz in 20 Hz steps, amplitudes are 0, 1, 4, 1, 2, 0 and 1 mm/s.
+Mechatronics-M09.dcdrive-trace	front	media/mech_M09_dcdrive.png	From 0 to 200 rad/s in 50 rad/s steps, torques are 4, 3, 2, 1 and 0 N·m.
+Mechatronics-M10.heat-trace	front	media/mech_M10_heat.png	From 0 to 25 minutes at 5 minute intervals, temperatures are 20, 36, 44, 48, 50 and 50 °C.
+Mechatronics-M11.deadlines-trace	front	media/mech_M11_deadlines.png	Jobs 1 to 5 take 2, 3, 6, 4 and 2 ms.
+Mechatronics-M12.sequence-trace	front	media/mech_M12_sequence.png	Scans 1 to 7 read low, high, high, low, high, high, low.
+Mechatronics-M13.response-trace	front	media/mech_M13_response.png	Samples each second starting at zero read 0, 14, 25, 18, 20 and 20 mm.
+Mechatronics-M14.estimation-trace	front	media/mech_M14_estimation.png	Innovations are 3, 2, 3, 2 and 5 mm in that order.
+Mechatronics-M15.trajectory-trace	front	media/mech_M15_trajectory.png	Speed rises linearly from zero to 2 m/s at 1 second, stays level to 3 seconds, then falls linearly to zero at 4 seconds.
+Mechatronics-M16.loop-trace	front	media/mech_M16_loop.png	Currents of 4, 8, 12, 16 and 20 mA yield 0.8, 1.6, 2.4, 3.2 and 4 V.

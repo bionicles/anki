@@ -1,6 +1,6 @@
 # Quantitative and Systematic Trading
 
-Import **Quant-Systematic-Trading.apkg** into Anki. The course has 690 short-answer cards across 138 objectives. Thirty harder objectives have at least eight independently scheduled questions each. Twelve worked examples also have a separate follow-up on a calculation or decision. All 253 code-generated figures work offline. [Anki package](release/Quant-Systematic-Trading.apkg) · [Editable Anki export](release/Quant-Systematic-Trading.tsv) · [Objective-by-objective coverage](release/coverage.csv)
+Import **Quant-Systematic-Trading.apkg** into Anki. The course has 691 short-answer cards across 138 objectives. Thirty harder objectives have at least eight independently scheduled questions each. Twelve worked examples also have a separate follow-up on a calculation or decision. All 253 code-generated figures work offline. [Anki package](release/Quant-Systematic-Trading.apkg) · [Editable Anki export](release/Quant-Systematic-Trading.tsv) · [Objective-by-objective coverage](release/coverage.csv)
 
 **Try an execution question.** You have a bid resting in this FIFO queue. A market order sells 170 shares into the bid. With no cancellations or other changes, how many shares of your order remain?
 

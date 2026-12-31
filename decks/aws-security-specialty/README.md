@@ -1,14 +1,14 @@
 # AWS Certified Security – Specialty (SCS-C03)
 
-Import the package using **File → Import** in Anki. If you studied the original 100-card edition, import this edition into the same profile to add 327 cards. The original notes keep their identities. [Anki package](release/AWS-Security-SCS-C03.apkg) · [Editable TSV](release/AWS-Security-SCS-C03.tsv)
+Import the package using **File → Import** in Anki. If you studied the original 100-card edition, import this edition into the same profile to add 328 cards. The original notes keep their identities. [Anki package](release/AWS-Security-SCS-C03.apkg) · [Editable TSV](release/AWS-Security-SCS-C03.tsv)
 
-The 427 cards include 5–10 independently reviewable prompts for each of the 70 numbered skills in the SCS-C03 guide. Questions revisit decisions under different constraints. For example, one KMS question asks how to route an SDK call privately, another asks how to require a specific endpoint, and a third asks what happens when the endpoint permits access but the key does not. Each answer includes an explanation and an AWS source.
+The 428 cards include 5–10 independently reviewable prompts for each of the 70 numbered skills in the SCS-C03 guide. Questions revisit decisions under different constraints. For example, one KMS question asks how to route an SDK call privately, another asks how to require a specific endpoint, and a third asks what happens when the endpoint permits access but the key does not. Each answer includes an explanation and an AWS source.
 
 | Exam domain | Scored weight | Skills | Cards |
 | --- | ---: | ---: | ---: |
 | Detection | 16% | 13 | 75 |
 | Incident Response | 14% | 9 | 53 |
-| Infrastructure Security | 18% | 16 | 89 |
+| Infrastructure Security | 18% | 16 | 90 |
 | Identity and Access Management | 20% | 8 | 69 |
 | Data Protection | 18% | 12 | 75 |
 | Security Foundations and Governance | 14% | 12 | 66 |

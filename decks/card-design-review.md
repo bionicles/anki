@@ -1,6 +1,42 @@
 # Card design across the study decks
 
-The seven shipped decks contain 32,794 cards. The original five-deck review checked each editable export for shared answers and bare yes/no keys, then inspected examples against their learning objectives. A repeated answer can be appropriate when two situations call for the same decision. The examples below record editorial judgments. The counts alone cannot measure learning or certify that every fact deserves review.
+## Release audit · 31 December 2026
+
+The seven original packages contained **33,393** cards at `dd2de8b`. The prior review’s total of 32,794 was stale. Four new legacy cards plus 947 cards in two new packages bring the collection to **34,344 distinct notes and cards**. The two optional updates change wording on four existing notes and add zero cards.
+
+| Project | Base → current | Review finding and action |
+| --- | ---: | --- |
+| ACSM-CPT | 1,025 → 1,027 | Replaced failing build/test stubs, preserved existing GUIDs and added two cases distinguishing cost and schedule barriers. [Objective I.D.K.b](acsm-cpt/coverage.csv) remains partial. The [ACSM outline](https://acsm.org/wp-content/uploads/2024/12/ACSM-Certified-Personal-Trainer-Exam-Content-Outline.pdf) names a “Socioeconomic Model” without enough detail to equate it to a particular theory. |
+| AWS Security | 427 → 428 | Added an ECS rotation case to skill 3.2.2. Running tasks keep injected values until replacement. Added shared build and test recipes. |
+| CMT | 1,572 → 1,572 | Five short judgments now ask for the decisive condition or result, including the correlation of X and X² and a missing breakout. |
+| Series 65 | 1,200 → 1,200 | Ten prompts now ask for an exposure, mechanism or consequence, including trade deficits, equity preferences and average cost. |
+| Frontier ML | 1,116 → 1,116 | The optional update replaces three bare binary answers with explanations of sampling error, privacy composition and latency feasibility. |
+| Quant trading | 690 → 691 | Added a FIFO cancellation case. Removing 60 shares from 300 ahead leaves 240, so 40 of a subsequent 280-share sale reach the resting order. |
+| MCAT and USMLE | 27,363 → 27,363 | The only shared prompt in the base export asks for the A–a gradient in two Steps. The optional update retains Step 1 recall and makes Step 2 compute 105 − 73 = 32 mmHg. The [medical scope audit](mcat-usmle/outline-audit.md) records remaining limitations. |
+| [CPA](cpa/README.md) | 0 → 521 | Six sections, 22 areas, 112 groups. One additional applied case per area. |
+| [Mechatronics](mechatronics/README.md) | 0 → 426 | Seventeen domains, 102 skills and 16 chart questions. |
+
+### Optional text updates
+
+Install the base package first. After any full TSV import, choose **File → Import** for [Frontier ML review-update.tsv](frontier-ml/review-update.tsv) or [MCAT and USMLE review-update.tsv](mcat-usmle/review-update.tsv). Check the model and GUID column. Expect three existing notes or one existing note, respectively. Preview in a disposable profile first, especially if you have made personal edits. Reapplying the base export can revert these wording changes. These files keep the large base releases intact. Fold them into the authoring sources on the next full publication.
+
+### How to reproduce the checks
+
+From the repository root with Python, uv and just installed, run the following. The medical collection takes longer because each answer is edited and restored.
+
+```sh
+set -e
+python3 deck-builder/scripts/audit_releases.py
+uv run --no-project --with genanki==0.13.1 python -m unittest discover -s deck-builder/scripts
+for project in decks/*/; do (cd "$project" && just test); done
+uv run --no-project --with anki==26.9.4 python deck-builder/scripts/verify_updates.py
+```
+
+The audit scanned every exported row for required data, duplicate identities, shared prompts, bare binary answers and coverage references in both directions. Base packages have no orphaned cards or cross-deck GUID collisions. Each project passed Anki package import and TSV update tests in a disposable collection. Both optional updates passed separately. Content review was targeted, including spot checks of case assumptions, cited rules and calculations. These checks cannot certify every factual claim, full professional competence or exam readiness.
+
+## Earlier design decisions
+
+The original five-deck review checked each editable export for shared answers and bare yes/no keys, then inspected examples against their learning objectives. A repeated answer can be appropriate when two situations call for the same decision. The examples below record editorial judgments. The counts alone cannot measure learning or certify that every fact deserves review.
 
 | Deck | Cards | Keep and practice | Change made |
 | --- | ---: | --- | --- |
@@ -14,6 +50,6 @@ The seven shipped decks contain 32,794 cards. The original five-deck review chec
 
 ## Priorities for subsequent revisions
 
-Series 65 has 128 remaining answers consisting solely of “Yes” or “No”, CMT has 32, Frontier ML has three, and ACSM-CPT and AWS have zero. Start with Series 65 cases where the explanation contains the decision the learner should retrieve. Keep a binary decision where acting or declining to act is itself the intended outcome. Check the source before changing a regulatory or safety condition. These counts cover exact, case-insensitive matches after stripping a terminal period.
+The base exports contain 118 bare yes/no keys in Series 65, 27 in CMT, three in Frontier ML and 438 in the medical collection. The other five have zero. The Frontier ML update resolves all three. Start with Series 65 cases where the explanation contains the decision the learner should retrieve. Keep a binary decision where acting or declining to act is itself the intended outcome. Check the source before changing a regulatory or safety condition. These counts cover exact, case-insensitive matches after stripping a terminal period.
 
 For a novel example of a familiar skill, change something that can affect the answer. For interchangeable wording, keep one answer key and one schedule. When both directions matter, give each direction its own scheduled card. For a fact with no corresponding objective, practical decision or essential prerequisite, leave it out of the review queue. To evaluate a change, reserve a fresh case, return to it after a delay, and compare accuracy and review time. The [skill’s card patterns](../deck-builder/references/card-patterns.md) link the underlying studies and document the tradeoffs.

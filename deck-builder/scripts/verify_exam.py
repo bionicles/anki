@@ -8,7 +8,7 @@ from pathlib import Path
 from anki.collection import Collection
 from anki.import_export_pb2 import ImportAnkiPackageRequest, ImportCsvRequest
 
-from build_exam import CARD_COLUMNS, FIELDS, MAP_COLUMNS, MODEL, card_fields, check, table
+from build_exam import CARD_COLUMNS, FIELDS, MAP_COLUMNS, MODEL, card_fields, check, check_outline, figure_table, table
 
 
 def snapshot(col, expected, deck_name, figures, answer_figures):
@@ -52,6 +52,7 @@ def verify(args, figures=None, answer_figures=None):
     cards = table(args.cards, CARD_COLUMNS, "\t")
     mapping = table(args.components, MAP_COLUMNS, ",")
     statuses = check(cards, mapping)
+    check_outline(getattr(args, "outline", None), mapping)
     expected = {row["CardID"]: row for row in cards}
     published = table(release / "coverage.csv", MAP_COLUMNS + ["objective_status"], ",")
     wanted = [dict(row, objective_status=statuses[row["domain"], row["objective"]]) for row in mapping]
@@ -64,7 +65,8 @@ def verify(args, figures=None, answer_figures=None):
         try:
             col.import_anki_package(ImportAnkiPackageRequest(package_path=str(package)))
             for path, _ in set(figures.values()) | set(answer_figures.values()):
-                assert (Path(col.media.dir()) / path.name).read_bytes() == path.read_bytes()
+                if (Path(col.media.dir()) / path.name).read_bytes() != path.read_bytes():
+                    raise ValueError(f"imported media differs: {path.name}")
             before = snapshot(col, expected, args.deck, figures, answer_figures)
             with tsv.open(encoding="utf-8", newline="") as file:
                 rows = csv.reader((line for line in file if not line.startswith("#")), delimiter="\t")
@@ -94,11 +96,13 @@ def main():
     parser.add_argument("components", type=Path)
     parser.add_argument("release", type=Path)
     parser.add_argument("--namespace", required=True)
+    parser.add_argument("--figures", type=Path)
+    parser.add_argument("--outline", type=Path)
     parser.add_argument("--deck", required=True)
     parser.add_argument("--latest", action="store_true")
     args = parser.parse_args()
     try:
-        verify(args)
+        verify(args, *figure_table(args.figures))
     except (OSError, ValueError, csv.Error) as exc:
         parser.exit(1, f"verify_exam: {exc}\n")
 
