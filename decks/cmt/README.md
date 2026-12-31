@@ -1,5 +1,7 @@
 # Chartered Market Technician
 
+After the base package, import [Applied review](extension/release/CMT-Applied.apkg) for 203 additional cards. [Coverage and limits](../card-design-review.md#applied-review-packages) Import the [wording update](review-update.tsv) last to revise existing notes by GUID.
+
 In Anki Desktop, choose **File → Import** and select `release/CMT.apkg`. The current package contains 1,572 short-answer cards. Importing an update preserves existing card identities. Each prompt asks for one term, calculation, judgment, or chart reading. Sources and optional reasoning appear on the back.
 
 ## Practice reading charts

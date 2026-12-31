@@ -69,7 +69,7 @@ def main():
     parser.add_argument("root", type=Path, nargs="?", default=Path("decks"))
     args = parser.parse_args()
     seen = set()
-    for package in sorted(args.root.glob("*/*.apkg")) + sorted(args.root.glob("*/release/*.apkg")):
+    for package in sorted(args.root.glob("*/*.apkg")) + sorted(args.root.glob("*/release/*.apkg")) + sorted(args.root.glob("*/extension/release/*.apkg")):
         guids = audit(package)
         if seen & guids:
             raise ValueError(f"{package}: GUID collision with another release")

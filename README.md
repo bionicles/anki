@@ -16,7 +16,7 @@ The **MCAT and USMLE** collection combines six versioned sources with original p
 
 [US CPA](decks/cpa/README.md) has 1,504 cards for all six January 2027 sections. [Mechatronics](decks/mechatronics/README.md) has 2,585 cards across 17 domains, including 210 visual questions. The [law school design note](decks/law-school.md) explains how to combine shared coursework with local law and sitting-specific bar preparation.
 
-See the [release audit](decks/card-design-review.md) for the seven-deck baseline, checks, limitations and optional in-place wording updates for Frontier ML and MCAT/USMLE.
+**Full installation** includes 37,486 cards in the nine base decks and 809 in [seven applied review packages](decks/card-design-review.md#applied-review-packages), for **38,295 cards**. Import the [four wording updates](decks/card-design-review.md#optional-text-updates) last to revise 587 existing notes. The [release audit](decks/card-design-review.md) includes counts, known limits and verification commands.
 
 ## Tutorial
 

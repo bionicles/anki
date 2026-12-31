@@ -2,9 +2,9 @@
 
 ## Release audit · 31 December 2026
 
-The seven original packages contained **33,393** cards at `dd2de8b`. The prior review’s total of 32,794 was stale. Four new legacy cards plus 4,089 cards in two new packages bring the collection to **37,486 distinct notes and cards**. The two optional updates change wording on four existing notes and add zero cards.
+The seven original packages contained **33,393** cards at `dd2de8b`. The prior review’s total of 32,794 was stale. Four new legacy cards plus 4,089 cards in two new packages bring the collection to **37,486 distinct notes and cards**. Seven [applied review packages](#applied-review-packages) add 809 cards for **38,295 total**. The separate [wording updates](#optional-text-updates) revise 587 existing notes without changing the total.
 
-| Project | Base → current | Review finding and action |
+| Project | Original → base package | Review finding and action |
 | --- | ---: | --- |
 | ACSM-CPT | 1,025 → 1,027 | Replaced failing build/test stubs, preserved existing GUIDs and added two cases distinguishing cost and schedule barriers. [Objective I.D.K.b](acsm-cpt/coverage.csv) remains partial. The [ACSM outline](https://acsm.org/wp-content/uploads/2024/12/ACSM-Certified-Personal-Trainer-Exam-Content-Outline.pdf) names a “Socioeconomic Model” without enough detail to equate it to a particular theory. |
 | AWS Security | 427 → 428 | Added an ECS rotation case to skill 3.2.2. Running tasks keep injected values until replacement. Added shared build and test recipes. |
@@ -16,9 +16,34 @@ The seven original packages contained **33,393** cards at `dd2de8b`. The prior r
 | [CPA](cpa/README.md) | 0 → 1,504 | Six sections, 22 areas, 112 groups and 670 representative tasks. Added 52 short practice files and six closed-book workpapers. |
 | [Mechatronics](mechatronics/README.md) | 0 → 2,585 | Restored 16 missing plots, added 194 schematic and waveform prompts, 191 quantitative models, lab and design practice. |
 
+### Applied review packages
+
+Install the base deck first. In Anki Desktop, choose **File → Import** for each relevant package below. It adds an **Applied review** subdeck. Search `tag:practice::transfer` within a deck to isolate these new prompts. Each adjacent `extension` directory includes editable sources, a coverage map and its own build and test commands.
+
+| Add-on | Added | Combined | What changed |
+| --- | ---: | ---: | --- |
+| [ACSM-CPT](acsm-cpt/extension/release/CPT-Applied.apkg) | 45 | 1,072 | At least three prompts per 170 objective IDs. Added intake, clearance, communication and training decisions plus three questions on context. |
+| [AWS Security](aws-security-specialty/extension/release/AWS-Applied.apkg) | 70 | 498 | One additional applied decision for each of the 70 SCS-C03 skill IDs. Minimum six links per skill. |
+| [CMT](cmt/extension/release/CMT-Applied.apkg) | 203 | 1,775 | Added a case for each of 197 three-card map entries, including 171 numbered objectives and 26 ethics entries, plus six cross-topic exercises. At least four links across all 615 map entries. |
+| [Frontier ML](frontier-ml/extension/release/ML-Applied.apkg) | 185 | 1,301 | Added a fifth exercise to each four-card skill across 12 stages. All 250 now have at least five. |
+| [MCAT and USMLE](mcat-usmle/extension/release/Medical-Applied.apkg) | 161 | 27,524 | Two questions for a low-count subtopic in each of 31 MCAT science categories, nine short reading questions and 30 exercises per Step. |
+| [Quant trading](quant-systematic-trading/extension/release/Quant-Applied.apkg) | 101 | 792 | New scenarios for every four-card skill. At least five linked prompts for each of 138 skills. |
+| [Series 65](series-65/extension/release/Series-Applied.apkg) | 44 | 1,244 | Brought 40 previously thin topics to three or more cards. All 262 topic IDs meet that floor. Distinguish FINRA examples from state rules and federal adviser rules. |
+
+**Interpreting these numbers.** A link counts a distinct card within one map entry. Some cards support multiple entries. The CMT map combines topic, ethics and numbered learning objectives. The medical add-on targets test interpretation, screening tradeoffs, longitudinal measurement and follow-up. Its clinical cases revisit prostate cancer, osteoporosis, melanoma and childhood growth, one topic in each system with zero second-objective sequences across all three Steps in the base [system map](mcat-usmle/release/step-system-coverage.tsv). The new exercises do not change the official-outline audit or establish a second complete sequence for any system. The short reading passages give focused inference practice without reproducing the length of full CARS passages.
+
+The [ACSM handbook glossary](https://www.acsm.org/wp-content/uploads/ACSM-Candidate-Handbook.pdf#page=31) defines SEM as social ecological model. The [exam outline](https://acsm.org/wp-content/uploads/2024/12/ACSM-Certified-Personal-Trainer-Exam-Content-Outline.pdf#page=3) instead gives a socioeconomic example. I.D.K.b remains **partial** pending clarification of that wording. Both economic barriers and levels of influence receive practice.
+
 ### Optional text updates
 
-Install the base package first. After any full TSV import, choose **File → Import** for [Frontier ML review-update.tsv](frontier-ml/review-update.tsv) or [MCAT and USMLE review-update.tsv](mcat-usmle/review-update.tsv). Check the model and GUID column. Expect three existing notes or one existing note, respectively. Preview in a disposable profile first, especially if you have made personal edits. Reapplying the base export can revert these wording changes. These files keep the large base releases intact. Fold them into the authoring sources on the next full publication.
+Back up personal edits. After importing base packages and any full TSV exports, import the relevant file with **File → Import** and check that the GUID column and existing note type are recognized. Import these updates last. Reapplying the older base text can reverse them. The same cards retain their schedules.
+
+| File | Notes updated | Change |
+| --- | ---: | --- |
+| [CMT](cmt/review-update.tsv) | 27 | Require the reason for each judgment and supply the decisive rule or observation. |
+| [Series 65](series-65/review-update.tsv) | 118 | Ask for the deciding fact or rule and move the existing explanation into the answer. |
+| [Frontier ML](frontier-ml/review-update.tsv) | 3 | Explain sample divergence estimates, privacy accounting and service limits. |
+| [MCAT and USMLE](mcat-usmle/review-update.tsv) | 439 | Resolve the repeated gradient prompt and require evidence on 438 binary judgments using their existing explanations. |
 
 ### How to reproduce the checks
 
@@ -27,12 +52,14 @@ From the repository root with Python, uv and just installed, run the following. 
 ```sh
 set -e
 python3 deck-builder/scripts/audit_releases.py
+python3 deck-builder/scripts/check_depth.py
 uv run --no-project --with genanki==0.13.1 python -m unittest discover -s deck-builder/scripts
-for project in decks/*/; do (cd "$project" && just test); done
+for project in decks/*/ decks/*/extension/; do (cd "$project" && just test); done
 uv run --no-project --with anki==26.9.4 python deck-builder/scripts/verify_updates.py
+uv run --no-project --with anki==26.9.4 python deck-builder/scripts/verify_collection.py
 ```
 
-The audit scanned every exported row for required data, duplicate identities, shared prompts, bare binary answers and coverage references in both directions. Base packages have no orphaned cards or cross-deck GUID collisions. Each project passed Anki package import and TSV update tests in a disposable collection. Both optional updates passed separately. Content review was targeted, including spot checks of case assumptions, cited rules and calculations. These checks cannot certify every factual claim, full professional competence or exam readiness.
+The audit scanned every exported row for required data, duplicate identities, shared prompts, bare binary answers and coverage references in both directions. Base packages have no orphaned cards or cross-deck GUID collisions. Each project passed Anki package import and TSV update tests in a disposable collection. All four update files passed separately. The combined profile check also installed all 16 packages, applied the updates and checked note and card IDs, deck assignments, due values, intervals and review counts. After the updates there were 38,295 distinct exact prompts and no bare yes/no answer fields. Content review was targeted, including spot checks of case assumptions, cited rules and calculations. These checks cannot certify every factual claim, full professional competence or exam readiness.
 
 ## Earlier design decisions
 
@@ -50,6 +77,6 @@ The original five-deck review checked each editable export for shared answers an
 
 ## Priorities for subsequent revisions
 
-The base exports contain 118 bare yes/no keys in Series 65, 27 in CMT, three in Frontier ML and 438 in the medical collection. The other five have zero. The Frontier ML update resolves all three. Start with Series 65 cases where the explanation contains the decision the learner should retrieve. Keep a binary decision where acting or declining to act is itself the intended outcome. Check the source before changing a regulatory or safety condition. These counts cover exact, case-insensitive matches after stripping a terminal period.
+Fold the optional wording revisions into future base exports. Recheck clinical guidelines, accounting and tax effective dates and platform-specific service behavior at each release. Use unfamiliar multi-step problems, practical labs and timed exercises alongside spaced recall.
 
 For a novel example of a familiar skill, change something that can affect the answer. For interchangeable wording, keep one answer key and one schedule. When both directions matter, give each direction its own scheduled card. For a fact with no corresponding objective, practical decision or essential prerequisite, leave it out of the review queue. To evaluate a change, reserve a fresh case, return to it after a delay, and compare accuracy and review time. The [skill’s card patterns](../deck-builder/references/card-patterns.md) link the underlying studies and document the tradeoffs.

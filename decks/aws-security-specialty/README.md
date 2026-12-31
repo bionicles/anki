@@ -1,5 +1,7 @@
 # AWS Certified Security – Specialty (SCS-C03)
 
+After the base package, import [Applied review](extension/release/AWS-Applied.apkg) for 70 additional cards. [Coverage and limits](../card-design-review.md#applied-review-packages)
+
 Import the package using **File → Import** in Anki. If you studied the original 100-card edition, import this edition into the same profile to add 328 cards. The original notes keep their identities. [Anki package](release/AWS-Security-SCS-C03.apkg) · [Editable TSV](release/AWS-Security-SCS-C03.tsv)
 
 The 428 cards include 5–10 independently reviewable prompts for each of the 70 numbered skills in the SCS-C03 guide. Questions revisit decisions under different constraints. For example, one KMS question asks how to route an SDK call privately, another asks how to require a specific endpoint, and a third asks what happens when the endpoint permits access but the key does not. Each answer includes an explanation and an AWS source.

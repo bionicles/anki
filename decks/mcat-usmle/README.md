@@ -1,6 +1,8 @@
 # MCAT and USMLE
 
-After the base package or full export, import the optional [review update](review-update.tsv) last. It revises one existing prompt by GUID. [Update and verification notes](../card-design-review.md#optional-text-updates)
+After the base package, import [Applied review](extension/release/Medical-Applied.apkg) for 161 additional cards. [Coverage and limits](../card-design-review.md#applied-review-packages)
+
+After the base package or full export, import the optional [review update](review-update.tsv) last. It revises 439 existing prompts by GUID. [Update and verification notes](../card-design-review.md#optional-text-updates)
 
 Open **File → Import** in Anki and select `decks/mcat-usmle/release/MCAT-USMLE.apkg`. Select the exam you are currently preparing for under **MCAT and USMLE**. The package contains 27,363 cards across four exams. This is a supplemental release. The coverage audit is open for all four exams. Each subdeck has its own subject or task grouping. Every card carries a source and license on its back. [Anki package](release/MCAT-USMLE.apkg) · [Editable TSV](release/MCAT-USMLE.tsv) · [Topic counts and card IDs](release/coverage.tsv) · [Official outline mappings and gaps](blueprint.tsv) [Final outline audit](outline-audit.md).
 

@@ -9,7 +9,8 @@ from audit_releases import read_export
 
 
 def verify(tsv):
-    package, = (tsv.parent / "release").glob("*.apkg")
+    folder = tsv.parent / "release"
+    package, = (folder if folder.is_dir() else tsv.parent).glob("*.apkg")
     rows = read_export(tsv)
     keys = {row["CardID"] for row in rows}
     with tempfile.TemporaryDirectory() as work:
