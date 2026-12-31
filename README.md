@@ -14,7 +14,7 @@ The [deck-by-deck design review](decks/card-design-review.md) maps recall, rever
 
 The **MCAT and USMLE** collection combines six versioned sources with original passage and case questions. Run `just update` in `decks/mcat-usmle` to refresh it. The OpenStax material carries noncommercial share-alike terms. [Import and update guide](decks/mcat-usmle/README.md) · [Licenses](decks/mcat-usmle/LICENSES.md)
 
-[US CPA](decks/cpa/README.md) has 521 cards for all six January 2027 sections. [Mechatronics](decks/mechatronics/README.md) has 2,585 cards across 17 domains, including 210 visual questions. The [law school design note](decks/law-school.md) explains how to combine shared coursework with local law and sitting-specific bar preparation.
+[US CPA](decks/cpa/README.md) has 1,504 cards for all six January 2027 sections. [Mechatronics](decks/mechatronics/README.md) has 2,585 cards across 17 domains, including 210 visual questions. The [law school design note](decks/law-school.md) explains how to combine shared coursework with local law and sitting-specific bar preparation.
 
 See the [release audit](decks/card-design-review.md) for the seven-deck baseline, checks, limitations and optional in-place wording updates for Frontier ML and MCAT/USMLE.
 

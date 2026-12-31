@@ -2,7 +2,7 @@
 
 ## Release audit · 31 December 2026
 
-The seven original packages contained **33,393** cards at `dd2de8b`. The prior review’s total of 32,794 was stale. Four new legacy cards plus 3,106 cards in two new packages bring the collection to **36,503 distinct notes and cards**. The two optional updates change wording on four existing notes and add zero cards.
+The seven original packages contained **33,393** cards at `dd2de8b`. The prior review’s total of 32,794 was stale. Four new legacy cards plus 4,089 cards in two new packages bring the collection to **37,486 distinct notes and cards**. The two optional updates change wording on four existing notes and add zero cards.
 
 | Project | Base → current | Review finding and action |
 | --- | ---: | --- |
@@ -13,7 +13,7 @@ The seven original packages contained **33,393** cards at `dd2de8b`. The prior r
 | Frontier ML | 1,116 → 1,116 | The optional update replaces three bare binary answers with explanations of sampling error, privacy composition and latency feasibility. |
 | Quant trading | 690 → 691 | Added a FIFO cancellation case. Removing 60 shares from 300 ahead leaves 240, so 40 of a subsequent 280-share sale reach the resting order. |
 | MCAT and USMLE | 27,363 → 27,363 | The only shared prompt in the base export asks for the A–a gradient in two Steps. The optional update retains Step 1 recall and makes Step 2 compute 105 − 73 = 32 mmHg. The [medical scope audit](mcat-usmle/outline-audit.md) records remaining limitations. |
-| [CPA](cpa/README.md) | 0 → 521 | Six sections, 22 areas, 112 groups. One additional applied case per area. |
+| [CPA](cpa/README.md) | 0 → 1,504 | Six sections, 22 areas, 112 groups and 670 representative tasks. Added 52 short practice files and six closed-book workpapers. |
 | [Mechatronics](mechatronics/README.md) | 0 → 2,585 | Restored 16 missing plots, added 194 schematic and waveform prompts, 191 quantitative models, lab and design practice. |
 
 ### Optional text updates
