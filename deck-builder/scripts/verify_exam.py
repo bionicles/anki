@@ -8,7 +8,7 @@ from pathlib import Path
 from anki.collection import Collection
 from anki.import_export_pb2 import ImportAnkiPackageRequest, ImportCsvRequest
 
-from build_exam import CARD_COLUMNS, FIELDS, MAP_COLUMNS, MODEL, card_fields, check, check_outline, figure_table, table
+from build_exam import CARD_COLUMNS, FIELDS, MAP_COLUMNS, MODEL, card_fields, check, check_media, check_outline, figure_table, table
 
 
 def snapshot(col, expected, deck_name, figures, answer_figures):
@@ -52,6 +52,7 @@ def verify(args, figures=None, answer_figures=None):
     cards = table(args.cards, CARD_COLUMNS, "\t")
     mapping = table(args.components, MAP_COLUMNS, ",")
     statuses = check(cards, mapping)
+    check_media(cards, figures, answer_figures)
     check_outline(getattr(args, "outline", None), mapping)
     expected = {row["CardID"]: row for row in cards}
     published = table(release / "coverage.csv", MAP_COLUMNS + ["objective_status"], ",")

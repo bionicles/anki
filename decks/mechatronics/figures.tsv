@@ -15,3 +15,197 @@ Mechatronics-M13.response-trace	front	media/mech_M13_response.png	Samples each s
 Mechatronics-M14.estimation-trace	front	media/mech_M14_estimation.png	Innovations are 3, 2, 3, 2 and 5 mm in that order.
 Mechatronics-M15.trajectory-trace	front	media/mech_M15_trajectory.png	Speed rises linearly from zero to 2 m/s at 1 second, stays level to 3 seconds, then falls linearly to zero at 4 seconds.
 Mechatronics-M16.loop-trace	front	media/mech_M16_loop.png	Currents of 4, 8, 12, 16 and 20 mA yield 0.8, 1.6, 2.4, 3.2 and 4 V.
+Mechatronics-M05.node1-read	front	media/mech_divider_0.png	12 V feeds R1 = 2 kΩ in series with R2 = 4 kΩ and R3 = 4 kΩ in parallel to ground.
+Mechatronics-M05.node1-apply	front	media/mech_divider_0.png	12 V feeds R1 = 2 kΩ in series with R2 = 4 kΩ and R3 = 4 kΩ in parallel to ground.
+Mechatronics-M05.node1-solve	front	media/mech_divider_0.png	12 V feeds R1 = 2 kΩ in series with R2 = 4 kΩ and R3 = 4 kΩ in parallel to ground.
+Mechatronics-M05.node1-open	front	media/mech_divider_0.png	12 V feeds R1 = 2 kΩ in series with R2 = 4 kΩ and R3 = 4 kΩ in parallel to ground.
+Mechatronics-M05.node1-diagnose	front	media/mech_divider_0.png	12 V feeds R1 = 2 kΩ in series with R2 = 4 kΩ and R3 = 4 kΩ in parallel to ground.
+Mechatronics-M05.node1-limit	front	media/mech_divider_0.png	12 V feeds R1 = 2 kΩ in series with R2 = 4 kΩ and R3 = 4 kΩ in parallel to ground.
+Mechatronics-M05.node2-read	front	media/mech_divider_1.png	15 V feeds R1 = 3 kΩ in series with R2 = 6 kΩ and R3 = 3 kΩ in parallel to ground.
+Mechatronics-M05.node2-apply	front	media/mech_divider_1.png	15 V feeds R1 = 3 kΩ in series with R2 = 6 kΩ and R3 = 3 kΩ in parallel to ground.
+Mechatronics-M05.node2-solve	front	media/mech_divider_1.png	15 V feeds R1 = 3 kΩ in series with R2 = 6 kΩ and R3 = 3 kΩ in parallel to ground.
+Mechatronics-M05.node2-open	front	media/mech_divider_1.png	15 V feeds R1 = 3 kΩ in series with R2 = 6 kΩ and R3 = 3 kΩ in parallel to ground.
+Mechatronics-M05.node2-diagnose	front	media/mech_divider_1.png	15 V feeds R1 = 3 kΩ in series with R2 = 6 kΩ and R3 = 3 kΩ in parallel to ground.
+Mechatronics-M05.node2-limit	front	media/mech_divider_1.png	15 V feeds R1 = 3 kΩ in series with R2 = 6 kΩ and R3 = 3 kΩ in parallel to ground.
+Mechatronics-M05.node3-read	front	media/mech_divider_2.png	5 V feeds R1 = 1 kΩ in series with R2 = 2 kΩ and R3 = 2 kΩ in parallel to ground.
+Mechatronics-M05.node3-apply	front	media/mech_divider_2.png	5 V feeds R1 = 1 kΩ in series with R2 = 2 kΩ and R3 = 2 kΩ in parallel to ground.
+Mechatronics-M05.node3-solve	front	media/mech_divider_2.png	5 V feeds R1 = 1 kΩ in series with R2 = 2 kΩ and R3 = 2 kΩ in parallel to ground.
+Mechatronics-M05.node3-open	front	media/mech_divider_2.png	5 V feeds R1 = 1 kΩ in series with R2 = 2 kΩ and R3 = 2 kΩ in parallel to ground.
+Mechatronics-M05.node3-diagnose	front	media/mech_divider_2.png	5 V feeds R1 = 1 kΩ in series with R2 = 2 kΩ and R3 = 2 kΩ in parallel to ground.
+Mechatronics-M05.node3-limit	front	media/mech_divider_2.png	5 V feeds R1 = 1 kΩ in series with R2 = 2 kΩ and R3 = 2 kΩ in parallel to ground.
+Mechatronics-M05.node4-read	front	media/mech_divider_3.png	24 V feeds R1 = 4 kΩ in series with R2 = 12 kΩ and R3 = 6 kΩ in parallel to ground.
+Mechatronics-M05.node4-apply	front	media/mech_divider_3.png	24 V feeds R1 = 4 kΩ in series with R2 = 12 kΩ and R3 = 6 kΩ in parallel to ground.
+Mechatronics-M05.node4-solve	front	media/mech_divider_3.png	24 V feeds R1 = 4 kΩ in series with R2 = 12 kΩ and R3 = 6 kΩ in parallel to ground.
+Mechatronics-M05.node4-open	front	media/mech_divider_3.png	24 V feeds R1 = 4 kΩ in series with R2 = 12 kΩ and R3 = 6 kΩ in parallel to ground.
+Mechatronics-M05.node4-diagnose	front	media/mech_divider_3.png	24 V feeds R1 = 4 kΩ in series with R2 = 12 kΩ and R3 = 6 kΩ in parallel to ground.
+Mechatronics-M05.node4-limit	front	media/mech_divider_3.png	24 V feeds R1 = 4 kΩ in series with R2 = 12 kΩ and R3 = 6 kΩ in parallel to ground.
+Mechatronics-M05.node5-read	front	media/mech_divider_4.png	10 V feeds R1 = 3 kΩ in series with R2 = 3 kΩ and R3 = 6 kΩ in parallel to ground.
+Mechatronics-M05.node5-apply	front	media/mech_divider_4.png	10 V feeds R1 = 3 kΩ in series with R2 = 3 kΩ and R3 = 6 kΩ in parallel to ground.
+Mechatronics-M05.node5-solve	front	media/mech_divider_4.png	10 V feeds R1 = 3 kΩ in series with R2 = 3 kΩ and R3 = 6 kΩ in parallel to ground.
+Mechatronics-M05.node5-open	front	media/mech_divider_4.png	10 V feeds R1 = 3 kΩ in series with R2 = 3 kΩ and R3 = 6 kΩ in parallel to ground.
+Mechatronics-M05.node5-diagnose	front	media/mech_divider_4.png	10 V feeds R1 = 3 kΩ in series with R2 = 3 kΩ and R3 = 6 kΩ in parallel to ground.
+Mechatronics-M05.node5-limit	front	media/mech_divider_4.png	10 V feeds R1 = 3 kΩ in series with R2 = 3 kΩ and R3 = 6 kΩ in parallel to ground.
+Mechatronics-M05.node6-read	front	media/mech_divider_5.png	20 V feeds R1 = 5 kΩ in series with R2 = 10 kΩ and R3 = 10 kΩ in parallel to ground.
+Mechatronics-M05.node6-apply	front	media/mech_divider_5.png	20 V feeds R1 = 5 kΩ in series with R2 = 10 kΩ and R3 = 10 kΩ in parallel to ground.
+Mechatronics-M05.node6-solve	front	media/mech_divider_5.png	20 V feeds R1 = 5 kΩ in series with R2 = 10 kΩ and R3 = 10 kΩ in parallel to ground.
+Mechatronics-M05.node6-open	front	media/mech_divider_5.png	20 V feeds R1 = 5 kΩ in series with R2 = 10 kΩ and R3 = 10 kΩ in parallel to ground.
+Mechatronics-M05.node6-diagnose	front	media/mech_divider_5.png	20 V feeds R1 = 5 kΩ in series with R2 = 10 kΩ and R3 = 10 kΩ in parallel to ground.
+Mechatronics-M05.node6-limit	front	media/mech_divider_5.png	20 V feeds R1 = 5 kΩ in series with R2 = 10 kΩ and R3 = 10 kΩ in parallel to ground.
+Mechatronics-M08.passive0-read	front	media/mech_filter_0.png	1 kΩ resistor and 10 µF capacitor in series between Vin and ground, Vout across the capacitor.
+Mechatronics-M08.passive0-solve	front	media/mech_filter_0.png	1 kΩ resistor and 10 µF capacitor in series between Vin and ground, Vout across the capacitor.
+Mechatronics-M08.passive0-apply	front	media/mech_filter_0.png	1 kΩ resistor and 10 µF capacitor in series between Vin and ground, Vout across the capacitor.
+Mechatronics-M08.passive0-test	front	media/mech_filter_0.png	1 kΩ resistor and 10 µF capacitor in series between Vin and ground, Vout across the capacitor.
+Mechatronics-M08.passive0-edge	front	media/mech_filter_0.png	1 kΩ resistor and 10 µF capacitor in series between Vin and ground, Vout across the capacitor.
+Mechatronics-M08.passive1-read	front	media/mech_filter_1.png	2 kΩ resistor and 20 µF capacitor in series between Vin and ground, Vout across the resistor.
+Mechatronics-M08.passive1-solve	front	media/mech_filter_1.png	2 kΩ resistor and 20 µF capacitor in series between Vin and ground, Vout across the resistor.
+Mechatronics-M08.passive1-apply	front	media/mech_filter_1.png	2 kΩ resistor and 20 µF capacitor in series between Vin and ground, Vout across the resistor.
+Mechatronics-M08.passive1-test	front	media/mech_filter_1.png	2 kΩ resistor and 20 µF capacitor in series between Vin and ground, Vout across the resistor.
+Mechatronics-M08.passive1-edge	front	media/mech_filter_1.png	2 kΩ resistor and 20 µF capacitor in series between Vin and ground, Vout across the resistor.
+Mechatronics-M08.passive2-read	front	media/mech_filter_2.png	4 kΩ resistor and 5 µF capacitor in series between Vin and ground, Vout across the capacitor.
+Mechatronics-M08.passive2-solve	front	media/mech_filter_2.png	4 kΩ resistor and 5 µF capacitor in series between Vin and ground, Vout across the capacitor.
+Mechatronics-M08.passive2-apply	front	media/mech_filter_2.png	4 kΩ resistor and 5 µF capacitor in series between Vin and ground, Vout across the capacitor.
+Mechatronics-M08.passive2-test	front	media/mech_filter_2.png	4 kΩ resistor and 5 µF capacitor in series between Vin and ground, Vout across the capacitor.
+Mechatronics-M08.passive2-edge	front	media/mech_filter_2.png	4 kΩ resistor and 5 µF capacitor in series between Vin and ground, Vout across the capacitor.
+Mechatronics-M08.passive3-read	front	media/mech_filter_3.png	5 kΩ resistor and 2 µF capacitor in series between Vin and ground, Vout across the resistor.
+Mechatronics-M08.passive3-solve	front	media/mech_filter_3.png	5 kΩ resistor and 2 µF capacitor in series between Vin and ground, Vout across the resistor.
+Mechatronics-M08.passive3-apply	front	media/mech_filter_3.png	5 kΩ resistor and 2 µF capacitor in series between Vin and ground, Vout across the resistor.
+Mechatronics-M08.passive3-test	front	media/mech_filter_3.png	5 kΩ resistor and 2 µF capacitor in series between Vin and ground, Vout across the resistor.
+Mechatronics-M08.passive3-edge	front	media/mech_filter_3.png	5 kΩ resistor and 2 µF capacitor in series between Vin and ground, Vout across the resistor.
+Mechatronics-M08.passive4-read	front	media/mech_filter_4.png	10 kΩ resistor and 4 µF capacitor in series between Vin and ground, Vout across the capacitor.
+Mechatronics-M08.passive4-solve	front	media/mech_filter_4.png	10 kΩ resistor and 4 µF capacitor in series between Vin and ground, Vout across the capacitor.
+Mechatronics-M08.passive4-apply	front	media/mech_filter_4.png	10 kΩ resistor and 4 µF capacitor in series between Vin and ground, Vout across the capacitor.
+Mechatronics-M08.passive4-test	front	media/mech_filter_4.png	10 kΩ resistor and 4 µF capacitor in series between Vin and ground, Vout across the capacitor.
+Mechatronics-M08.passive4-edge	front	media/mech_filter_4.png	10 kΩ resistor and 4 µF capacitor in series between Vin and ground, Vout across the capacitor.
+Mechatronics-M08.passive5-read	front	media/mech_filter_5.png	8 kΩ resistor and 10 µF capacitor in series between Vin and ground, Vout across the resistor.
+Mechatronics-M08.passive5-solve	front	media/mech_filter_5.png	8 kΩ resistor and 10 µF capacitor in series between Vin and ground, Vout across the resistor.
+Mechatronics-M08.passive5-apply	front	media/mech_filter_5.png	8 kΩ resistor and 10 µF capacitor in series between Vin and ground, Vout across the resistor.
+Mechatronics-M08.passive5-test	front	media/mech_filter_5.png	8 kΩ resistor and 10 µF capacitor in series between Vin and ground, Vout across the resistor.
+Mechatronics-M08.passive5-edge	front	media/mech_filter_5.png	8 kΩ resistor and 10 µF capacitor in series between Vin and ground, Vout across the resistor.
+Mechatronics-M06.feedback0-read	front	media/mech_opamp_0.png	Feedback 4 kΩ from output to minus terminal. Vin through 1 kΩ to minus terminal. Plus grounded.
+Mechatronics-M06.feedback0-apply	front	media/mech_opamp_0.png	Feedback 4 kΩ from output to minus terminal. Vin through 1 kΩ to minus terminal. Plus grounded.
+Mechatronics-M06.feedback0-solve	front	media/mech_opamp_0.png	Feedback 4 kΩ from output to minus terminal. Vin through 1 kΩ to minus terminal. Plus grounded.
+Mechatronics-M06.feedback0-edge	front	media/mech_opamp_0.png	Feedback 4 kΩ from output to minus terminal. Vin through 1 kΩ to minus terminal. Plus grounded.
+Mechatronics-M06.feedback0-test	front	media/mech_opamp_0.png	Feedback 4 kΩ from output to minus terminal. Vin through 1 kΩ to minus terminal. Plus grounded.
+Mechatronics-M06.feedback1-read	front	media/mech_opamp_1.png	Feedback 12 kΩ from output to minus terminal. Minus to ground through 2 kΩ. Vin to plus.
+Mechatronics-M06.feedback1-apply	front	media/mech_opamp_1.png	Feedback 12 kΩ from output to minus terminal. Minus to ground through 2 kΩ. Vin to plus.
+Mechatronics-M06.feedback1-solve	front	media/mech_opamp_1.png	Feedback 12 kΩ from output to minus terminal. Minus to ground through 2 kΩ. Vin to plus.
+Mechatronics-M06.feedback1-edge	front	media/mech_opamp_1.png	Feedback 12 kΩ from output to minus terminal. Minus to ground through 2 kΩ. Vin to plus.
+Mechatronics-M06.feedback1-test	front	media/mech_opamp_1.png	Feedback 12 kΩ from output to minus terminal. Minus to ground through 2 kΩ. Vin to plus.
+Mechatronics-M06.feedback2-read	front	media/mech_opamp_2.png	Feedback 6 kΩ from output to minus terminal. Vin through 3 kΩ to minus terminal. Plus grounded.
+Mechatronics-M06.feedback2-apply	front	media/mech_opamp_2.png	Feedback 6 kΩ from output to minus terminal. Vin through 3 kΩ to minus terminal. Plus grounded.
+Mechatronics-M06.feedback2-solve	front	media/mech_opamp_2.png	Feedback 6 kΩ from output to minus terminal. Vin through 3 kΩ to minus terminal. Plus grounded.
+Mechatronics-M06.feedback2-edge	front	media/mech_opamp_2.png	Feedback 6 kΩ from output to minus terminal. Vin through 3 kΩ to minus terminal. Plus grounded.
+Mechatronics-M06.feedback2-test	front	media/mech_opamp_2.png	Feedback 6 kΩ from output to minus terminal. Vin through 3 kΩ to minus terminal. Plus grounded.
+Mechatronics-M06.feedback3-read	front	media/mech_opamp_3.png	Feedback 20 kΩ from output to minus terminal. Minus to ground through 4 kΩ. Vin to plus.
+Mechatronics-M06.feedback3-apply	front	media/mech_opamp_3.png	Feedback 20 kΩ from output to minus terminal. Minus to ground through 4 kΩ. Vin to plus.
+Mechatronics-M06.feedback3-solve	front	media/mech_opamp_3.png	Feedback 20 kΩ from output to minus terminal. Minus to ground through 4 kΩ. Vin to plus.
+Mechatronics-M06.feedback3-edge	front	media/mech_opamp_3.png	Feedback 20 kΩ from output to minus terminal. Minus to ground through 4 kΩ. Vin to plus.
+Mechatronics-M06.feedback3-test	front	media/mech_opamp_3.png	Feedback 20 kΩ from output to minus terminal. Minus to ground through 4 kΩ. Vin to plus.
+Mechatronics-M06.feedback4-read	front	media/mech_opamp_4.png	Feedback 15 kΩ from output to minus terminal. Vin through 5 kΩ to minus terminal. Plus grounded.
+Mechatronics-M06.feedback4-apply	front	media/mech_opamp_4.png	Feedback 15 kΩ from output to minus terminal. Vin through 5 kΩ to minus terminal. Plus grounded.
+Mechatronics-M06.feedback4-solve	front	media/mech_opamp_4.png	Feedback 15 kΩ from output to minus terminal. Vin through 5 kΩ to minus terminal. Plus grounded.
+Mechatronics-M06.feedback4-edge	front	media/mech_opamp_4.png	Feedback 15 kΩ from output to minus terminal. Vin through 5 kΩ to minus terminal. Plus grounded.
+Mechatronics-M06.feedback4-test	front	media/mech_opamp_4.png	Feedback 15 kΩ from output to minus terminal. Vin through 5 kΩ to minus terminal. Plus grounded.
+Mechatronics-M06.feedback5-read	front	media/mech_opamp_5.png	Feedback 18 kΩ from output to minus terminal. Minus to ground through 6 kΩ. Vin to plus.
+Mechatronics-M06.feedback5-apply	front	media/mech_opamp_5.png	Feedback 18 kΩ from output to minus terminal. Minus to ground through 6 kΩ. Vin to plus.
+Mechatronics-M06.feedback5-solve	front	media/mech_opamp_5.png	Feedback 18 kΩ from output to minus terminal. Minus to ground through 6 kΩ. Vin to plus.
+Mechatronics-M06.feedback5-edge	front	media/mech_opamp_5.png	Feedback 18 kΩ from output to minus terminal. Minus to ground through 6 kΩ. Vin to plus.
+Mechatronics-M06.feedback5-test	front	media/mech_opamp_5.png	Feedback 18 kΩ from output to minus terminal. Minus to ground through 6 kΩ. Vin to plus.
+Mechatronics-M12.ladder0-read	front	media/mech_ladder_0.png	(A or B) in series with C. Negated contacts: none.
+Mechatronics-M12.ladder0-apply	front	media/mech_ladder_0.png	(A or B) in series with C. Negated contacts: none.
+Mechatronics-M12.ladder0-edge	front	media/mech_ladder_0.png	(A or B) in series with C. Negated contacts: none.
+Mechatronics-M12.ladder0-test	front	media/mech_ladder_0.png	(A or B) in series with C. Negated contacts: none.
+Mechatronics-M12.ladder1-read	front	media/mech_ladder_1.png	A in series with (B or C). Negated contacts: none.
+Mechatronics-M12.ladder1-apply	front	media/mech_ladder_1.png	A in series with (B or C). Negated contacts: none.
+Mechatronics-M12.ladder1-edge	front	media/mech_ladder_1.png	A in series with (B or C). Negated contacts: none.
+Mechatronics-M12.ladder1-test	front	media/mech_ladder_1.png	A in series with (B or C). Negated contacts: none.
+Mechatronics-M12.ladder2-read	front	media/mech_ladder_2.png	(A or B) in series with C. Negated contacts: A.
+Mechatronics-M12.ladder2-apply	front	media/mech_ladder_2.png	(A or B) in series with C. Negated contacts: A.
+Mechatronics-M12.ladder2-edge	front	media/mech_ladder_2.png	(A or B) in series with C. Negated contacts: A.
+Mechatronics-M12.ladder2-test	front	media/mech_ladder_2.png	(A or B) in series with C. Negated contacts: A.
+Mechatronics-M12.ladder2-reason	front	media/mech_ladder_2.png	(A or B) in series with C. Negated contacts: A.
+Mechatronics-M12.ladder3-read	front	media/mech_ladder_3.png	A in series with (B or C). Negated contacts: A.
+Mechatronics-M12.ladder3-apply	front	media/mech_ladder_3.png	A in series with (B or C). Negated contacts: A.
+Mechatronics-M12.ladder3-edge	front	media/mech_ladder_3.png	A in series with (B or C). Negated contacts: A.
+Mechatronics-M12.ladder3-test	front	media/mech_ladder_3.png	A in series with (B or C). Negated contacts: A.
+Mechatronics-M12.ladder3-reason	front	media/mech_ladder_3.png	A in series with (B or C). Negated contacts: A.
+Mechatronics-M12.ladder4-read	front	media/mech_ladder_4.png	(A or B) in series with C. Negated contacts: C.
+Mechatronics-M12.ladder4-apply	front	media/mech_ladder_4.png	(A or B) in series with C. Negated contacts: C.
+Mechatronics-M12.ladder4-edge	front	media/mech_ladder_4.png	(A or B) in series with C. Negated contacts: C.
+Mechatronics-M12.ladder4-test	front	media/mech_ladder_4.png	(A or B) in series with C. Negated contacts: C.
+Mechatronics-M12.ladder4-reason	front	media/mech_ladder_4.png	(A or B) in series with C. Negated contacts: C.
+Mechatronics-M12.ladder5-read	front	media/mech_ladder_5.png	A in series with (B or C). Negated contacts: C.
+Mechatronics-M12.ladder5-apply	front	media/mech_ladder_5.png	A in series with (B or C). Negated contacts: C.
+Mechatronics-M12.ladder5-edge	front	media/mech_ladder_5.png	A in series with (B or C). Negated contacts: C.
+Mechatronics-M12.ladder5-test	front	media/mech_ladder_5.png	A in series with (B or C). Negated contacts: C.
+Mechatronics-M12.ladder5-reason	front	media/mech_ladder_5.png	A in series with (B or C). Negated contacts: C.
+Mechatronics-M12.ladder6-read	front	media/mech_ladder_6.png	(A or B) in series with C. Negated contacts: A, C.
+Mechatronics-M12.ladder6-apply	front	media/mech_ladder_6.png	(A or B) in series with C. Negated contacts: A, C.
+Mechatronics-M12.ladder6-edge	front	media/mech_ladder_6.png	(A or B) in series with C. Negated contacts: A, C.
+Mechatronics-M12.ladder6-test	front	media/mech_ladder_6.png	(A or B) in series with C. Negated contacts: A, C.
+Mechatronics-M12.ladder6-reason	front	media/mech_ladder_6.png	(A or B) in series with C. Negated contacts: A, C.
+Mechatronics-M12.ladder7-read	front	media/mech_ladder_7.png	A in series with (B or C). Negated contacts: A, C.
+Mechatronics-M12.ladder7-apply	front	media/mech_ladder_7.png	A in series with (B or C). Negated contacts: A, C.
+Mechatronics-M12.ladder7-edge	front	media/mech_ladder_7.png	A in series with (B or C). Negated contacts: A, C.
+Mechatronics-M12.ladder7-test	front	media/mech_ladder_7.png	A in series with (B or C). Negated contacts: A, C.
+Mechatronics-M12.ladder7-reason	front	media/mech_ladder_7.png	A in series with (B or C). Negated contacts: A, C.
+Mechatronics-M12.scan0-read	front	media/mech_scan_0.png	Input at scans 1 through 8: 0 1 1 0 0 1 1 1
+Mechatronics-M12.scan0-apply	front	media/mech_scan_0.png	Input at scans 1 through 8: 0 1 1 0 0 1 1 1
+Mechatronics-M12.scan0-test	front	media/mech_scan_0.png	Input at scans 1 through 8: 0 1 1 0 0 1 1 1
+Mechatronics-M12.scan0-edge	front	media/mech_scan_0.png	Input at scans 1 through 8: 0 1 1 0 0 1 1 1
+Mechatronics-M12.scan0-diagnose	front	media/mech_scan_0.png	Input at scans 1 through 8: 0 1 1 0 0 1 1 1
+Mechatronics-M12.scan1-read	front	media/mech_scan_1.png	Input at scans 1 through 8: 1 1 0 0 1 0 1 0
+Mechatronics-M12.scan1-apply	front	media/mech_scan_1.png	Input at scans 1 through 8: 1 1 0 0 1 0 1 0
+Mechatronics-M12.scan1-test	front	media/mech_scan_1.png	Input at scans 1 through 8: 1 1 0 0 1 0 1 0
+Mechatronics-M12.scan1-edge	front	media/mech_scan_1.png	Input at scans 1 through 8: 1 1 0 0 1 0 1 0
+Mechatronics-M12.scan1-diagnose	front	media/mech_scan_1.png	Input at scans 1 through 8: 1 1 0 0 1 0 1 0
+Mechatronics-M12.scan2-read	front	media/mech_scan_2.png	Input at scans 1 through 8: 0 0 1 1 1 1 0 0
+Mechatronics-M12.scan2-apply	front	media/mech_scan_2.png	Input at scans 1 through 8: 0 0 1 1 1 1 0 0
+Mechatronics-M12.scan2-test	front	media/mech_scan_2.png	Input at scans 1 through 8: 0 0 1 1 1 1 0 0
+Mechatronics-M12.scan2-edge	front	media/mech_scan_2.png	Input at scans 1 through 8: 0 0 1 1 1 1 0 0
+Mechatronics-M12.scan2-diagnose	front	media/mech_scan_2.png	Input at scans 1 through 8: 0 0 1 1 1 1 0 0
+Mechatronics-M12.scan3-read	front	media/mech_scan_3.png	Input at scans 1 through 8: 0 1 1 1 1 0 0 1
+Mechatronics-M12.scan3-apply	front	media/mech_scan_3.png	Input at scans 1 through 8: 0 1 1 1 1 0 0 1
+Mechatronics-M12.scan3-test	front	media/mech_scan_3.png	Input at scans 1 through 8: 0 1 1 1 1 0 0 1
+Mechatronics-M12.scan3-edge	front	media/mech_scan_3.png	Input at scans 1 through 8: 0 1 1 1 1 0 0 1
+Mechatronics-M12.scan3-diagnose	front	media/mech_scan_3.png	Input at scans 1 through 8: 0 1 1 1 1 0 0 1
+Mechatronics-M12.scan4-read	front	media/mech_scan_4.png	Input at scans 1 through 8: 1 0 0 1 0 0 1 1
+Mechatronics-M12.scan4-apply	front	media/mech_scan_4.png	Input at scans 1 through 8: 1 0 0 1 0 0 1 1
+Mechatronics-M12.scan4-test	front	media/mech_scan_4.png	Input at scans 1 through 8: 1 0 0 1 0 0 1 1
+Mechatronics-M12.scan4-edge	front	media/mech_scan_4.png	Input at scans 1 through 8: 1 0 0 1 0 0 1 1
+Mechatronics-M12.scan4-diagnose	front	media/mech_scan_4.png	Input at scans 1 through 8: 1 0 0 1 0 0 1 1
+Mechatronics-M12.scan5-read	front	media/mech_scan_5.png	Input at scans 1 through 8: 0 0 0 1 1 0 0 0
+Mechatronics-M12.scan5-apply	front	media/mech_scan_5.png	Input at scans 1 through 8: 0 0 0 1 1 0 0 0
+Mechatronics-M12.scan5-test	front	media/mech_scan_5.png	Input at scans 1 through 8: 0 0 0 1 1 0 0 0
+Mechatronics-M12.scan5-edge	front	media/mech_scan_5.png	Input at scans 1 through 8: 0 0 0 1 1 0 0 0
+Mechatronics-M12.scan5-diagnose	front	media/mech_scan_5.png	Input at scans 1 through 8: 0 0 0 1 1 0 0 0
+Mechatronics-M12.scan6-read	front	media/mech_scan_6.png	Input at scans 1 through 8: 1 0 1 1 1 0 1 1
+Mechatronics-M12.scan6-apply	front	media/mech_scan_6.png	Input at scans 1 through 8: 1 0 1 1 1 0 1 1
+Mechatronics-M12.scan6-test	front	media/mech_scan_6.png	Input at scans 1 through 8: 1 0 1 1 1 0 1 1
+Mechatronics-M12.scan6-edge	front	media/mech_scan_6.png	Input at scans 1 through 8: 1 0 1 1 1 0 1 1
+Mechatronics-M12.scan6-diagnose	front	media/mech_scan_6.png	Input at scans 1 through 8: 1 0 1 1 1 0 1 1
+Mechatronics-M12.scan7-read	front	media/mech_scan_7.png	Input at scans 1 through 8: 0 1 0 1 0 1 0 1
+Mechatronics-M12.scan7-apply	front	media/mech_scan_7.png	Input at scans 1 through 8: 0 1 0 1 0 1 0 1
+Mechatronics-M12.scan7-test	front	media/mech_scan_7.png	Input at scans 1 through 8: 0 1 0 1 0 1 0 1
+Mechatronics-M12.scan7-edge	front	media/mech_scan_7.png	Input at scans 1 through 8: 0 1 0 1 0 1 0 1
+Mechatronics-M12.scan7-diagnose	front	media/mech_scan_7.png	Input at scans 1 through 8: 0 1 0 1 0 1 0 1
+Mechatronics-M12.scan8-read	front	media/mech_scan_8.png	Input at scans 1 through 8: 1 1 1 0 1 1 1 1
+Mechatronics-M12.scan8-apply	front	media/mech_scan_8.png	Input at scans 1 through 8: 1 1 1 0 1 1 1 1
+Mechatronics-M12.scan8-test	front	media/mech_scan_8.png	Input at scans 1 through 8: 1 1 1 0 1 1 1 1
+Mechatronics-M12.scan8-edge	front	media/mech_scan_8.png	Input at scans 1 through 8: 1 1 1 0 1 1 1 1
+Mechatronics-M12.scan8-diagnose	front	media/mech_scan_8.png	Input at scans 1 through 8: 1 1 1 0 1 1 1 1
+Mechatronics-M12.scan9-read	front	media/mech_scan_9.png	Input at scans 1 through 8: 0 0 0 0 0 1 1 1
+Mechatronics-M12.scan9-apply	front	media/mech_scan_9.png	Input at scans 1 through 8: 0 0 0 0 0 1 1 1
+Mechatronics-M12.scan9-test	front	media/mech_scan_9.png	Input at scans 1 through 8: 0 0 0 0 0 1 1 1
+Mechatronics-M12.scan9-edge	front	media/mech_scan_9.png	Input at scans 1 through 8: 0 0 0 0 0 1 1 1
+Mechatronics-M12.scan9-diagnose	front	media/mech_scan_9.png	Input at scans 1 through 8: 0 0 0 0 0 1 1 1
+Mechatronics-M12.scan10-read	front	media/mech_scan_10.png	Input at scans 1 through 8: 0 1 0 0 0 0 0 1
+Mechatronics-M12.scan10-apply	front	media/mech_scan_10.png	Input at scans 1 through 8: 0 1 0 0 0 0 0 1
+Mechatronics-M12.scan10-test	front	media/mech_scan_10.png	Input at scans 1 through 8: 0 1 0 0 0 0 0 1
+Mechatronics-M12.scan10-edge	front	media/mech_scan_10.png	Input at scans 1 through 8: 0 1 0 0 0 0 0 1
+Mechatronics-M12.scan10-diagnose	front	media/mech_scan_10.png	Input at scans 1 through 8: 0 1 0 0 0 0 0 1
+Mechatronics-M12.scan11-read	front	media/mech_scan_11.png	Input at scans 1 through 8: 1 1 1 0 0 1 0 1
+Mechatronics-M12.scan11-apply	front	media/mech_scan_11.png	Input at scans 1 through 8: 1 1 1 0 0 1 0 1
+Mechatronics-M12.scan11-test	front	media/mech_scan_11.png	Input at scans 1 through 8: 1 1 1 0 0 1 0 1
+Mechatronics-M12.scan11-edge	front	media/mech_scan_11.png	Input at scans 1 through 8: 1 1 1 0 0 1 0 1
+Mechatronics-M12.scan11-diagnose	front	media/mech_scan_11.png	Input at scans 1 through 8: 1 1 1 0 0 1 0 1

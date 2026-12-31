@@ -155,6 +155,17 @@ def figure_table(path):
     return front, back
 
 
+def check_media(cards, front, back):
+    known = {r["CardID"] for r in cards}
+    if (front.keys() | back.keys()) - known:
+        raise ValueError("a figure refers to an unknown card")
+    for row in cards:
+        key = row["CardID"]
+        for tag, mapping in (("visual::question", front), ("visual::worked", back)):
+            if tag in row["Tags"].split() and key not in mapping:
+                raise ValueError(f"{key}: missing image for {tag}, check --figures")
+
+
 def publish(args, figures=None, answer_figures=None):
     figures = figures or {}
     answer_figures = answer_figures or {}
@@ -168,8 +179,7 @@ def publish(args, figures=None, answer_figures=None):
     coverage = table(args.coverage, MAP_COLUMNS, ",")
     status = check(cards, coverage)
     check_outline(getattr(args, "outline", None), coverage)
-    if (figures.keys() | answer_figures.keys()) - {r["CardID"] for r in cards}:
-        raise ValueError("a figure refers to an unknown card")
+    check_media(cards, figures, answer_figures)
     media = {path for mapping in (figures, answer_figures) for path, _ in mapping.values()}
     if len({path.name for path in media}) != len(media):
         raise ValueError("figure filenames must be unique within a package")

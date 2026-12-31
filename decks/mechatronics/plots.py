@@ -46,6 +46,9 @@ TRACES = [
 
 def main():
     (ROOT / "media").mkdir(exist_ok=True)
+    with (ROOT / "figures.tsv").open(encoding="utf-8", newline="") as source:
+        extra = [row for row in csv.reader(source, delimiter="\t")
+                 if row and row[0] != "CardID" and not row[0].endswith("-trace")]
     with (ROOT / "figures.tsv").open("w", newline="", encoding="utf-8") as stream:
         writer = csv.writer(stream, delimiter="\t", lineterminator="\n")
         writer.writerow(["CardID", "Side", "Filename", "Description"])
@@ -71,6 +74,9 @@ def main():
             fig.savefig(ROOT / path, dpi=140)
             plt.close(fig)
             writer.writerow([f"Mechatronics-{skill}-trace", "front", path, description])
+
+
+        writer.writerows(extra)
 
 
 if __name__ == "__main__":

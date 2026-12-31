@@ -4,7 +4,7 @@ import unittest
 from pathlib import Path
 
 from build_deck import build, rendered
-from build_exam import check_outline, figure_table
+from build_exam import check_media, check_outline, figure_table
 from audit_releases import audit
 
 
@@ -39,6 +39,17 @@ class BuilderTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "distinct"):
             check_outline(path, rows)
         check_outline(path, rows + [dict(row, card_ids="b")])
+
+    def test_visual_claim_requires_matching_side(self):
+        for tag, side in (("visual::question", 0), ("visual::worked", 1)):
+            cards = [{"CardID": "sample", "Tags": "type::case " + tag}]
+            sides = [{}, {}]
+            with self.assertRaisesRegex(ValueError, "missing image"):
+                check_media(cards, *sides)
+            sides[side]["sample"] = "plot"
+            check_media(cards, *sides)
+            with self.assertRaisesRegex(ValueError, "missing image"):
+                check_media(cards, *reversed(sides))
 
     def test_media_manifest(self):
         path = self.root / "figures.tsv"

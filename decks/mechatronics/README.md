@@ -1,8 +1,22 @@
 # Mechatronics
 
-Import [Mechatronics.apkg](release/Mechatronics.apkg) with **File → Import**. The package includes the note type and 16 original charts. Install it before using the [editable Anki TSV](release/Mechatronics.tsv). [Coverage by skill](release/coverage.csv) · [Authoring cards](cards.tsv) · [Skill inventory](outline.csv)
+Import [Mechatronics.apkg](release/Mechatronics.apkg) with **File → Import**. The package includes the note type and 16 original charts and 38 schematics or input traces. Install it before using the [editable Anki TSV](release/Mechatronics.tsv). [Coverage by skill](release/coverage.csv) · [Authoring cards](cards.tsv) · [Skill inventory](outline.csv)
 
-**426 cards, 17 domains, 102 skills.** This course starts with unit conversion and follows a machine from its mechanical load through sensing, actuation, software, control, integration and safety. Each skill has at least four retrievals. Use `deck:Mechatronics tag:type::calculation` for 151 calculation cards, `deck:Mechatronics tag:type::diagnosis` for 78 fault questions or `tag:practice::trace` for the plotted cases.
+**2,585 cards in 17 domains.** The 412 inventory rows mix topics and worked examples. The 102 introductory topics are the starting point. For a first pass, suspend the calculation drills with `tag:practice::model` and bring them back one domain at a time.
+
+| Practice | Cards | Browse |
+| --- | ---: | --- |
+| Fundamentals including 16 plots | 426 | `deck:Mechatronics -tag:practice::*` for text only, `tag:practice::trace` for plots |
+| 191 quantitative models | 1,490 | `tag:practice::model` |
+| 41 conceptual and diagnostic labs | 205 | `tag:practice::lab` |
+| Circuits, ladder diagrams and scan histories | 194 | `tag:practice::schematic` |
+| C byte fields and timer programming | 66 | `tag:practice::code` |
+| Ten two-state systems | 60 | `tag:practice::state` |
+| 18 connected design problems | 144 | `tag:practice::integration` |
+
+Model drills deliberately revisit the same relationship from several directions. Try `tag:task::find1` for inverse problems, `tag:task::limit` for bounds and `tag:task::uncertainty` for first-order propagation. Use positive continuous inputs and the stated idealizations. Round only at the end and allow for rounded givens. [NIST TN 1297 Appendix A](https://www.nist.gov/pml/nist-technical-note-1297/nist-tn-1297-appendix-law-propagation-uncertainty) explains the independent-input assumption. Separate worst-case limits from standard uncertainty.
+
+**Upgrading from the 426-card preview** — import the new package with note updates enabled. All original IDs are retained. The preview omitted chart files from the package. Check that `tag:practice::trace` shows images, and use the new TSV to refresh those prompts if needed.
 
 **Try the motor curve.** What mechanical power is available at the middle speed point?
 
@@ -52,4 +66,4 @@ Use [OpenStax University Physics](https://openstax.org/details/books/university-
 
 ## Rebuild
 
-From this folder with Python, uv and just, run `just test` to verify the shipped package. Use `just figures` to regenerate the charts from [plots.py](plots.py). Then use `just build release-2` and `just test release-2` with a new directory. Keep the IDs in [components.csv](components.csv) stable when revising. The [media manifest](figures.tsv) includes a text description of each dataset.
+From this folder with Python, uv and just, run `just test` to verify the shipped package. Use `just figures` to regenerate artwork with [plots.py](plots.py) and [schematics.py](schematics.py). Then use `just build release-2` and `just test release-2` with a new directory. Keep the IDs in [components.csv](components.csv) stable when revising. The [media manifest](figures.tsv) includes a text description of each dataset.
