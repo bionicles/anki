@@ -3,8 +3,10 @@ export EXAM_NAMESPACE := "CPA"
 
 build output="release-next":
     python3 -B check_tasks.py
+    python3 -B simulations.py
     uv run --no-project --with genanki==0.13.1 python -B ../../deck-builder/scripts/build_exam.py cards.tsv components.csv "{{output}}" --outline outline.csv --namespace "$EXAM_NAMESPACE" --deck "$EXAM_DECK"
 
 test output="release":
     python3 -B check_tasks.py
+    python3 -B simulations.py
     uv run --no-project --with genanki==0.13.1 --with anki==26.9.4 python -B ../../deck-builder/scripts/verify_exam.py cards.tsv components.csv "{{output}}" --outline outline.csv --namespace "$EXAM_NAMESPACE" --deck "$EXAM_DECK"

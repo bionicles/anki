@@ -2,18 +2,20 @@
 
 Import [CPA.apkg](release/CPA.apkg) through **File → Import**. Use the [editable export](release/CPA.tsv) only after installing the note type. Back up existing collections before bulk updates. [Coverage by group](release/coverage.csv) · [Authoring cards](cards.tsv) · [Required groups](outline.csv)
 
-The 1,504 original prompts span **all six sections, 22 areas and 112 lettered groups** of the [AICPA blueprint effective January 1, 2027](https://www.aicpa-cima.com/resources/article/learn-what-is-tested-on-the-cpa-exam). For the usual exam path, study the three Core sections and your chosen Discipline. All three Disciplines are included. Use Anki’s Browse search to select or suspend sections.
+The 1,564 original prompts span **all six sections, 22 areas and 112 lettered groups** of the [AICPA blueprint effective January 1, 2027](https://www.aicpa-cima.com/resources/article/learn-what-is-tested-on-the-cpa-exam). For the usual exam path, study the three Core sections and your chosen Discipline. All three Disciplines are included. Use Anki’s Browse search to select or suspend sections.
 
 | Section | Areas, in blueprint order | Groups | Task rows | Cards | Search |
 | --- | --- | ---: | ---: | ---: | --- |
-| AUD | Ethics, planning and risk, evidence, reporting | 27 | 147 | 299 | `tag:section::AUD` |
-| FAR | Statements, balance sheet accounts, transactions | 22 | 113 | 251 | `tag:section::FAR` |
-| REG | Ethics and procedure, business law, property, individuals, entities | 23 | 105 | 255 | `tag:section::REG` |
-| BAR | Business analysis, advanced reporting, state and local government | 16 | 112 | 256 | `tag:section::BAR` |
-| ISC | Systems and data, security and privacy, SOC engagements | 8 | 95 | 207 | `tag:section::ISC` |
-| TCP | Personal planning, entity compliance, entity planning, dispositions | 16 | 98 | 236 | `tag:section::TCP` |
+| AUD | Ethics, planning and risk, evidence, reporting | 27 | 147 | 309 | `tag:section::AUD` |
+| FAR | Statements, balance sheet accounts, transactions | 22 | 113 | 261 | `tag:section::FAR` |
+| REG | Ethics and procedure, business law, property, individuals, entities | 23 | 105 | 265 | `tag:section::REG` |
+| BAR | Business analysis, advanced reporting, state and local government | 16 | 112 | 266 | `tag:section::BAR` |
+| ISC | Systems and data, security and privacy, SOC engagements | 8 | 95 | 217 | `tag:section::ISC` |
+| TCP | Personal planning, entity compliance, entity planning, dispositions | 16 | 98 | 246 | `tag:section::TCP` |
 
 The original 521 cards remain. [The task index](tasks.csv) links **670 additional prompts** to individual representative task rows. Another **313 questions in 52 short practice files** ask for several decisions from the same facts. Use `tag:file::bankAster` for reconciliation, `tag:file::lossCedar` for loss limitations or `tag:practice::file` for all files. Work through the [six closed-book workpapers](workpapers.md) separately, one per section.
+
+**[Twelve timed simulations](simulations.md)** add 60 decisions across the six sections. Work the first file for your section before reviewing its cards. Save the second for a fresh attempt. Each file has three exhibits, five outputs, a scoring key and source locators. Search `tag:practice::simulation` or `tag:simulation::FAR2`. These are task-based exercises, shorter than a full exam. Reimport the package with updates enabled to add the new IDs.
 
 Begin with `tag:track::core`. Select `tag:practice::case` for one applied problem per area or `deck:"US CPA • 2027" tag:type::calculation` for quantitative practice. The group tag `tag:objective::FAR.III.C` finds customer contracts. Work out the journal entry or amount before revealing the answer.
 
@@ -30,3 +32,5 @@ US GAAP and US federal taxation apply unless the prompt specifies otherwise. Sho
 ## Rebuild
 
 Edit `cards.tsv` and `components.csv` together. Preserve existing IDs. Compare the independent `outline.csv` with the target edition before changing its minimums. From this directory, with Python, uv and just installed, run `just test` against the shipped release, or `just build release-2` then `just test release-2`. Use a fresh directory. Both commands use the repository’s shared builder.
+
+The simulation fronts use a common title and exhibits followed by ◆ and an individual question. After editing, run `python3 simulations.py --write` to refresh the printable workpapers. Build and test both check the keys against the source cards.
