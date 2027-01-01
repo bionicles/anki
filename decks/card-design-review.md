@@ -1,20 +1,21 @@
 # Card design across the study decks
 
-## Release audit · 31 December 2026
+## Release audit · 1 January 2027
 
-The seven original packages contained **33,393** cards at `dd2de8b`. The prior review’s total of 32,794 was stale. Four new legacy cards plus 4,089 cards in two new packages bring the collection to **37,486 distinct notes and cards**. Seven [applied review packages](#applied-review-packages) add 809 cards for **38,295 total**. The separate [wording updates](#optional-text-updates) revise 587 existing notes without changing the total.
+The ten base packages contain **37,946 distinct notes and cards**. Seven [applied review packages](#applied-review-packages) add 809 for **38,755 total**. Compared with the 38,295 cards at `15ea03b`, the update adds 387 law school, 60 CPA, eight Mechatronics and five ACSM-CPT cards. The [wording updates](#optional-text-updates) revise 587 existing notes without changing the count.
 
 | Project | Original → base package | Review finding and action |
 | --- | ---: | --- |
-| ACSM-CPT | 1,025 → 1,027 | Replaced failing build/test stubs, preserved existing GUIDs and added two cases distinguishing cost and schedule barriers. [Objective I.D.K.b](acsm-cpt/coverage.csv) remains partial. The [ACSM outline](https://acsm.org/wp-content/uploads/2024/12/ACSM-Certified-Personal-Trainer-Exam-Content-Outline.pdf) names a “Socioeconomic Model” without enough detail to equate it to a particular theory. |
+| ACSM-CPT | 1,025 → 1,032 | Replaced failing build/test stubs, preserved existing GUIDs and added seven cases on [readiness, access and source interpretation](acsm-cpt/README.md). [Objective I.D.K.b](acsm-cpt/coverage.csv) remains partial. The [ACSM outline](https://acsm.org/wp-content/uploads/2024/12/ACSM-Certified-Personal-Trainer-Exam-Content-Outline.pdf) names a “Socioeconomic Model” without enough detail to equate it to a particular theory. |
 | AWS Security | 427 → 428 | Added an ECS rotation case to skill 3.2.2. Running tasks keep injected values until replacement. Added shared build and test recipes. |
 | CMT | 1,572 → 1,572 | Five short judgments now ask for the decisive condition or result, including the correlation of X and X² and a missing breakout. |
 | Series 65 | 1,200 → 1,200 | Ten prompts now ask for an exposure, mechanism or consequence, including trade deficits, equity preferences and average cost. |
 | Frontier ML | 1,116 → 1,116 | The optional update replaces three bare binary answers with explanations of sampling error, privacy composition and latency feasibility. |
 | Quant trading | 690 → 691 | Added a FIFO cancellation case. Removing 60 shares from 300 ahead leaves 240, so 40 of a subsequent 280-share sale reach the resting order. |
 | MCAT and USMLE | 27,363 → 27,363 | The only shared prompt in the base export asks for the A–a gradient in two Steps. The optional update retains Step 1 recall and makes Step 2 compute 105 − 73 = 32 mmHg. The [medical scope audit](mcat-usmle/outline-audit.md) records remaining limitations. |
-| [CPA](cpa/README.md) | 0 → 1,504 | Six sections, 22 areas, 112 groups and 670 representative tasks. Added 52 short practice files and six closed-book workpapers. |
-| [Mechatronics](mechatronics/README.md) | 0 → 2,585 | Restored 16 missing plots, added 194 schematic and waveform prompts, 191 quantitative models, lab and design practice. |
+| [CPA](cpa/README.md) | 0 → 1,564 | Six sections, 22 areas, 112 groups and 670 representative tasks. Added 52 short practice files, six closed-book workpapers and [12 scored simulations](cpa/simulations.md). |
+| [Mechatronics](mechatronics/README.md) | 0 → 2,593 | Restored 16 missing plots, added 194 schematic and waveform prompts, 191 quantitative models, lab and design practice. The [14-week syllabus](mechatronics/README.md#reference-syllabus) maps all 414 rows. |
+| [Law School](law-school/README.md) | 0 → 387 | 279 shared course cards, 24 local decisions and 84 NextGen skills exercises. [Source register](law-school/register.csv) and [timed practice](law-school/practice.md). |
 
 ### Applied review packages
 
@@ -22,7 +23,7 @@ Install the base deck first. In Anki Desktop, choose **File → Import** for eac
 
 | Add-on | Added | Combined | What changed |
 | --- | ---: | ---: | --- |
-| [ACSM-CPT](acsm-cpt/extension/release/CPT-Applied.apkg) | 45 | 1,072 | At least three prompts per 170 objective IDs. Added intake, clearance, communication and training decisions plus three questions on context. |
+| [ACSM-CPT](acsm-cpt/extension/release/CPT-Applied.apkg) | 45 | 1,077 | At least three prompts per 170 objective IDs. Added intake, clearance, communication and training decisions plus three questions on context. |
 | [AWS Security](aws-security-specialty/extension/release/AWS-Applied.apkg) | 70 | 498 | One additional applied decision for each of the 70 SCS-C03 skill IDs. Minimum six links per skill. |
 | [CMT](cmt/extension/release/CMT-Applied.apkg) | 203 | 1,775 | Added a case for each of 197 three-card map entries, including 171 numbered objectives and 26 ethics entries, plus six cross-topic exercises. At least four links across all 615 map entries. |
 | [Frontier ML](frontier-ml/extension/release/ML-Applied.apkg) | 185 | 1,301 | Added a fifth exercise to each four-card skill across 12 stages. All 250 now have at least five. |
@@ -59,7 +60,7 @@ uv run --no-project --with anki==26.9.4 python deck-builder/scripts/verify_updat
 uv run --no-project --with anki==26.9.4 python deck-builder/scripts/verify_collection.py
 ```
 
-The audit scanned every exported row for required data, duplicate identities, shared prompts, bare binary answers and coverage references in both directions. Base packages have no orphaned cards or cross-deck GUID collisions. Each project passed Anki package import and TSV update tests in a disposable collection. All four update files passed separately. The combined profile check also installed all 16 packages, applied the updates and checked note and card IDs, deck assignments, due values, intervals and review counts. After the updates there were 38,295 distinct exact prompts and no bare yes/no answer fields. Content review was targeted, including spot checks of case assumptions, cited rules and calculations. These checks cannot certify every factual claim, full professional competence or exam readiness.
+The audit scanned every exported row for required data, duplicate identities, shared prompts, bare binary answers and coverage references in both directions. Base packages have no orphaned cards or cross-deck GUID collisions. Each project passed Anki package import and TSV update tests in a disposable collection. All four update files passed separately. The combined profile check also installed all 17 packages, applied the updates and checked note and card IDs, deck assignments, due values, intervals and review counts. After the updates there were 38,755 distinct exact prompts and no bare yes/no answer fields. Content review was targeted, including spot checks of case assumptions, cited rules and calculations. These checks cannot certify every factual claim, full professional competence or exam readiness.
 
 ## Earlier design decisions
 

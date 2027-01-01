@@ -11,7 +11,8 @@ FLOORS = {
     "quant-systematic-trading": (138, 5),
     "frontier-ml": (250, 5),
     "aws-security-specialty": (70, 6),
-    "mechatronics": (412, 4),
+    "law-school": (129, 3),
+    "mechatronics": (414, 4),
     "cpa": (112, 4),
 }
 
@@ -35,7 +36,7 @@ def check_project(folder, count, minimum):
         groups[key].update(row.get("card_ids", row.get("card_id")).split())
     if len(groups) != count:
         raise ValueError(f"{project} has {len(groups)} objectives, expected {count}")
-    if project not in {"mechatronics", "cpa"}:
+    if project not in {"mechatronics", "cpa", "law-school"}:
         for row in read(folder / "extension/release/coverage.csv"):
             key = row["objective"]
             if key not in groups:

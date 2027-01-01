@@ -1,5 +1,7 @@
 # Law school Anki across jurisdictions
 
+[Download the US deck](law-school/release/Law-School.apkg) · [Course map and filters](law-school/README.md) · [Timed practice](law-school/practice.md)
+
 Build one course library and select a study set for each **jurisdiction, admission route and exam administration**. A student changing destinations should retain the review history for shared concepts. Put the governing authority on the front of any card where the answer might change.
 
 ## Start with the course
@@ -33,7 +35,7 @@ Start with the [NCBE exam directory](https://www.ncbex.org/exams) and [jurisdict
 - **California** — use the [State Bar’s exam scope and subject maps](https://www.calbar.ca.gov/admissions/examinations/california-bar-examination/scope-california-bar-examination). Build California distinctions where the map calls for them, plus local essay and performance-test practice. A New York overlay cannot establish California coverage.
 - **Outside the US** — begin with the local regulator, qualification route, working language, syllabus and controlling sources. Reuse portable skills only after review. Do not silently import a US rule into a different legal system.
 
-Keep eligibility, deadlines, fees, score transfer, character and fitness and filing requirements in a dated checklist linked to the authority. Recheck before registration and again before the sitting. Treat this guide as a design proposal, not an admission determination. Example sources checked 31 December 2026.
+Keep eligibility, deadlines, fees, score transfer, character and fitness and filing requirements in a dated checklist linked to the authority. Recheck before registration and again before the sitting. Use this design guide for study planning. Only the admitting authority can determine eligibility. Example sources checked 31 December 2026.
 
 ## Build and maintain the selection
 
