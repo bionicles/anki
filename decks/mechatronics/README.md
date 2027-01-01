@@ -2,11 +2,11 @@
 
 Import [Mechatronics.apkg](release/Mechatronics.apkg) with **File → Import**. The package includes the note type and 16 original charts and 38 schematics or input traces. Install it before using the [editable Anki TSV](release/Mechatronics.tsv). [Coverage by skill](release/coverage.csv) · [Authoring cards](cards.tsv) · [Skill inventory](outline.csv)
 
-**2,585 cards in 17 domains.** The 412 inventory rows mix topics and worked examples. The 102 introductory topics are the starting point. For a first pass, suspend the calculation drills with `tag:practice::model` and bring them back one domain at a time.
+**2,593 cards in 17 domains.** The 414 inventory rows mix topics and worked examples. The 104 introductory topics are the starting point. For a first pass, suspend the calculation drills with `tag:practice::model` and bring them back one domain at a time.
 
 | Practice | Cards | Browse |
 | --- | ---: | --- |
-| Fundamentals including 16 plots | 426 | `deck:Mechatronics -tag:practice::*` for text only, `tag:practice::trace` for plots |
+| Fundamentals including 16 plots | 434 | `deck:Mechatronics -tag:practice::*` for text only, `tag:practice::trace` for plots |
 | 191 quantitative models | 1,490 | `tag:practice::model` |
 | 41 conceptual and diagnostic labs | 205 | `tag:practice::lab` |
 | Circuits, ladder diagrams and scan histories | 194 | `tag:practice::schematic` |
@@ -30,7 +30,7 @@ At 100 rad/s the torque is 2 N·m. Their product is **200 W**. At either end of 
 
 ## Curriculum
 
-The domain choices draw on [ABET’s mechatronics and robotics criteria](https://www.abet.org/wp-content/uploads/2026/12/2027-2028_EAC_Criteria.pdf) and [MIT 2.737](https://ocw.mit.edu/courses/2-737-mechatronics-fall-2014/pages/syllabus/). The breakdown below is an editorial curriculum. There is no single exam assumed here. Search `tag:domain::M13` for a domain or `tag:objective::M13.pid` for an individual skill.
+Follow the [reference syllabus](#reference-syllabus) or use the domain table to match an assigned course. Search `tag:domain::M13` for a domain or `tag:objective::M13.pid` for an individual skill.
 
 | Domain | Practice |
 | --- | --- |
@@ -51,6 +51,24 @@ The domain choices draw on [ABET’s mechatronics and robotics criteria](https:/
 | M15 · Robotics | Frames, kinematics, Jacobians, trajectories, mobile bases, vision |
 | M16 · Integration | Requirements, test design, trace interpretation, current loops, faults, budgets |
 | M17 · Safety and reliability | Risk, isolation, guarding, safety functions, reliability, maintenance |
+
+## Reference syllabus
+
+Use the [14-week syllabus](syllabus.csv) as a common course for this edition. It assumes introductory calculus, mechanics, basic circuits and programming. Start with simulation safety. Weeks 2–8 develop the physical plant and its interfaces, weeks 9–13 add computation and control, and week 14 integrates them. Each domain belongs to one week, including all its optional drills. Start with the focus IDs in the CSV, for example `tag:objective::M11.dataflow`. Run `python3 syllabus.py` to print weekly Anki searches and assessment prompts. For a different course sequence, copy the CSV, reorder the rows and update prerequisite week numbers. Run `python3 syllabus.py my-course.csv` to check the sequence without changing card schedules.
+
+The crosswalk uses [ABET EAC 2027–28, p. 36, curriculum 1(a–c)](https://www.abet.org/wp-content/uploads/2026/12/2027-2028_EAC_Criteria.pdf) for program breadth and [MIT 2.737 Fall 2014, Description and Prerequisites](https://ocw.mit.edu/courses/2-737-mechatronics-fall-2014/pages/syllabus/) for one course’s emphasis. The weeks and assessments are original. These anchors identify practice within the [full inventory](outline.csv).
+
+| Source outcome | Weeks | Example evidence in Anki |
+| --- | --- | --- |
+| ABET 1a · derivatives, integration, differential equations, linear algebra and physics | 2, 3, 11 | M01.rates, M13.dynamics, M01.linear, M02.translation |
+| ABET 1b · mechanics, circuits, sensing and actuation | 4–8 | M04.screws, M05.loading, M07.encoder, M09.bridge |
+| ABET 1b · computing, embedded controllers and control | 9–12 | M11.concurrency, M11.timers, M13.pid, M14.state |
+| ABET 1c · model, analyze and design integrated systems | 11–14 | M13.models, M14.implementation, M16.axis0 and the stage submission below |
+| MIT · logic, analog interfaces, amplification and transducers | 6–8 | M06.logic, M06.opamp, M07.encoder, M09.dcdrive |
+| MIT · low-level and graphical real-time programming | 9 | M11.gpio, M11.dataflow, M11.deadlines |
+| MIT · feedback and assumed frequency-domain background | 11–12 | M13.loops, M13.shaping, M13.stability |
+
+Score each weekly submission on a correct model, reproducible units or signal trace, and one failure check. Revise missing items before the dependent week. For the stage submission include a hardware/software block diagram, a speed and resolution calculation, a latency bound, and a simulated fault test with a pass criterion. For example, if a 5 mm budget covers detection delay alone at 100 mm/s, 40 ms passes and 60 ms fails. Report braking distance separately. The crosswalk supports introductory practice. It does not establish accreditation, graduate lab completion or proficiency with a specific tool.
 
 ## From recall to design
 

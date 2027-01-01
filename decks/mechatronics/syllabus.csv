@@ -1,0 +1,15 @@
+week,domains,prerequisites,focus,assessment
+1,M17,,M17.risk M17.isolation M17.guarding,Draw a stage hazard boundary and explain why a software stop alone cannot isolate energy.
+2,M01,,M01.rates M01.linear M01.uncertainty,Recover position from a velocity ramp and propagate independent measurement errors.
+3,M02,2,M02.translation M02.rotation M02.vibration,Draw a free body diagram and calculate the torque needed to accelerate an unloaded rotor.
+4,M03 M04,3,M03.fits M03.stress M04.gears M04.screws,Compare two screw leads and check the shaft fit and allowable stress.
+5,M05,2,M05.networks M05.loading M05.transients,Predict divider voltage with and without a measurement load and sketch an RC step.
+6,M06,5,M06.logic M06.opamp M06.conditioning,Set amplifier gain for a specified ADC range and check both output rails.
+7,M07 M08,6,M07.encoder M07.calibration M08.sampling M08.filter,Convert counts to travel and predict the alias of a specified disturbance.
+8,M09 M10,4 6,M09.dcdrive M09.bridge M10.hydraulic M10.heat,Compare electric and fluid drives at equal force and speed including heat loss.
+9,M11,7,M11.gpio M11.timers M11.deadlines M11.dataflow,Schedule a sampled controller and identify a missed deadline from a timing trace.
+10,M12,9,M12.plc M12.sequence M12.bus,Trace a PLC scan with a stale input and propose a test for a lost message.
+11,M13,3 7,M13.dynamics M13.loops M13.pid M13.stability,Derive a plant model and compare step error and stability under two gains.
+12,M14,9 11,M14.discrete M14.state M14.estimation,Compute one state update then explain how additional delay changes the feedback design.
+13,M15,4 12,M15.frames M15.jacobian M15.trajectory,Transform an endpoint and identify a configuration that loses a velocity direction.
+14,M16,1 8 10 13,M16.requirements M16.faults M16.budgets M16.test,Submit the simulated stage design and a falsifiable acceptance test.

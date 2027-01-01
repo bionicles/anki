@@ -2,9 +2,11 @@ export EXAM_DECK := "Mechatronics"
 export EXAM_NAMESPACE := "Mechatronics"
 
 build output="release-next":
+    python3 -B syllabus.py
     uv run --no-project --with genanki==0.13.1 python -B ../../deck-builder/scripts/build_exam.py cards.tsv components.csv "{{output}}" --figures figures.tsv --outline outline.csv --namespace "$EXAM_NAMESPACE" --deck "$EXAM_DECK"
 
 test output="release":
+    python3 -B syllabus.py
     uv run --no-project --with genanki==0.13.1 --with anki==26.9.4 python -B ../../deck-builder/scripts/verify_exam.py cards.tsv components.csv "{{output}}" --figures figures.tsv --outline outline.csv --namespace "$EXAM_NAMESPACE" --deck "$EXAM_DECK"
     python3 -B check_examples.py "{{output}}"
 
