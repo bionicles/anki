@@ -2,9 +2,9 @@
 
 After the base package, import [Applied review](extension/release/Medical-Applied.apkg) for 161 additional cards. [Coverage and limits](../card-design-review.md#applied-review-packages)
 
-After the base package or full export, import the optional [review update](review-update.tsv) last. It revises 439 existing prompts by GUID. [Update and verification notes](../card-design-review.md#optional-text-updates)
+The base package includes the 439 wording corrections. Existing learners can reimport the package with note updates enabled. [Update and verification notes](../card-design-review.md#optional-text-updates)
 
-Open **File → Import** in Anki and select `decks/mcat-usmle/release/MCAT-USMLE.apkg`. Select the exam you are currently preparing for under **MCAT and USMLE**. The package contains 27,363 cards across four exams. This is a supplemental release. The coverage audit is open for all four exams. Each subdeck has its own subject or task grouping. Every card carries a source and license on its back. [Anki package](release/MCAT-USMLE.apkg) · [Editable TSV](release/MCAT-USMLE.tsv) · [Topic counts and card IDs](release/coverage.tsv) · [Official outline mappings and gaps](blueprint.tsv) [Final outline audit](outline-audit.md).
+Open **File → Import** in Anki and select `decks/mcat-usmle/release/MCAT-USMLE.apkg`. Select the exam you are currently preparing for under **MCAT and USMLE**. The package contains 27,405 cards across four exams. This is a supplemental release. The coverage audit is open for all four exams. Each subdeck has its own subject or task grouping. Every card carries a source and license on its back. [Anki package](release/MCAT-USMLE.apkg) · [Editable TSV](release/MCAT-USMLE.tsv) · [Topic counts and card IDs](release/coverage.tsv) · [Official outline mappings and gaps](blueprint.tsv) [Final outline audit](outline-audit.md).
 
 **Practice recognizing anatomy.** Recognition cards use licensed atlas plates, photographs, scans or micrographs so the visible finding can be checked against its source. Physiology cards use published recordings when the shape or variability of a measured response matters, and labeled simulations when the question isolates one changing variable. ImageGen can help illustrate a mechanism or mnemonic. Label such an illustration as synthetic and check the structures, orientation and labels against a cited anatomy reference before using it. For questions that ask learners to recognize a clinical finding, select a reusable source image in which the finding itself is visible. Start with the CDC illustrations of two congenital abdominal wall defects, then identify the visible clue in a newborn photograph or a preserved pathology specimen. For physiology, read the time between a glucose peak and its nadir on a published postgastrectomy monitoring curve. In Anki Browse, search `Figure:*med_rad_215.webp*` for the newborn photograph or `Figure:*med_rad_219.webp*` for the measured glucose profiles. [Figure sources, licenses and crops](imaging.tsv) · [Published glucose study](https://doi.org/10.3748/wjg.v27.i23.3386)
 
@@ -22,7 +22,7 @@ Open **File → Import** in Anki and select `decks/mcat-usmle/release/MCAT-USMLE
 
 | Exam | Cards | Material |
 | --- | ---: | --- |
-| MCAT | 6,250 | All four sections and all 31 numbered science content categories have cards. Forty original CARS passages support 223 independently graded questions. Seventy-seven science passages test experimental interpretation. Spectral windows, Fischer projections and a TLC plate give practice reading chemical data. Selected OpenStax exercises add application practice alongside glossary recall. |
+| MCAT | 6,292 | All four sections and all 31 numbered science content categories have cards. Forty original CARS passages support 265 independently graded questions. Seventy-seven science passages test experimental interpretation. Spectral windows, Fischer projections and a TLC plate give practice reading chemical data. Selected OpenStax exercises add application practice alongside glossary recall. |
 | USMLE Step 1 | 7,146 | Mechanisms, clinical stems, tissue identification and interpretation of physiological curves and ECGs. The coverage check below explains the remaining gaps. |
 | USMLE Step 2 CK | 6,674 | Cases on diagnosis, investigation, prevention and treatment. Examples include differentiating inherited disorders, evaluating a new mass, interpreting a rhythm strip, recognizing refeeding syndrome, distinguishing head CT findings and evaluating medication-induced movement disorders. |
 | USMLE Step 3 | 7,293 | 923 Foundations of Independent Practice cards, 5,710 Advanced Clinical Medicine cards and 660 cards across 169 CCS-style study topics. An original research abstract and advertisement support ten questions. Additional cards ask learners to interpret published trial results, distinguish a surrogate from a clinical outcome and weigh benefit at the patient’s baseline risk. |
@@ -219,24 +219,24 @@ In *Buying at dawn*, a fishing town auctions its catch anonymously. Six question
 
 Two CARS passages ask how a floor plan changes the reading of a witness’s claim, and what an interview attendance ledger can reveal about applicants’ costs. Each has two questions on comprehension, two on reasoning within the passage and two on applying the argument to new evidence.
 
-In *The repeated word*, an editor must decide whether to restore a word that appeared twice in a manuscript. Six questions ask what a photograph reveals, how the actors’ readings bear on the editor’s claim, and which inference would change if an author-corrected proof turned up. [CARS passage scorecard](release/mcat-cars-coverage.tsv)
+In *The repeated word*, an editor must decide whether to restore a word that appeared twice in a manuscript. Eight questions ask what a photograph reveals, how the actors’ readings bear on the editor’s claim, and which inference would change if an author-corrected proof turned up. [CARS passage scorecard](release/mcat-cars-coverage.tsv)
 
 In *The pencil in the drawer*, six questions follow an argument about translating a play. One asks why the author uses a second rehearsal scene. Another asks which sound cue would preserve the same dramatic reversal on the radio. Each question has its own review schedule.
 
 In *The cracked vessels*, a visitor learns that potters chose which broken pots to display. One question asks what evidence reveals who controlled the selection. A second asks which conclusion would change if every failed pot had to be shown. [CARS passage scorecard](release/mcat-cars-coverage.tsv)
 
-The 40 original passages support 223 questions. Each question has one primary reasoning skill. The scorecard links each classification to the card ID, so you can inspect the evidence or select a skill in Anki. For example, a question about the quiet-room vote asks what a phrase implies about a speaker’s confidence. A different card asks how new evidence would affect the same passage’s argument. [Passage scorecard](release/mcat-cars-coverage.tsv) · [AAMC CARS skills](https://students-residents.aamc.org/media/9261/download#page=106)
+The 40 original passages support 265 questions. Each question has one primary reasoning skill. The scorecard links each classification to the card ID, so you can inspect the evidence or select a skill in Anki. For example, a question about the quiet-room vote asks what a phrase implies about a speaker’s confidence. A different card asks how new evidence would affect the same passage’s argument. [Passage scorecard](release/mcat-cars-coverage.tsv) · [AAMC CARS skills](https://students-residents.aamc.org/media/9261/download#page=106)
 
 | What the question asks you to do | Anki tag | Questions | Distinct passages |
 | --- | --- | ---: | ---: |
-| Identify a thesis or explicit detail | `cars::basicmeaning` | 50 | 37 |
-| Infer meaning from wording or structure | `cars::rhetoric` | 32 | 31 |
-| Connect separate parts of the text | `cars::connections` | 29 | 29 |
-| Evaluate an argument using passage evidence | `cars::argument` | 38 | 33 |
-| Apply a passage idea to a new situation | `cars::application` | 36 | 35 |
-| Update an inference in light of new evidence | `cars::newevidence` | 38 | 33 |
+| Identify a thesis or explicit detail | `cars::basicmeaning` | 53 | 40 |
+| Infer meaning from wording or structure | `cars::rhetoric` | 41 | 40 |
+| Connect separate parts of the text | `cars::connections` | 40 | 40 |
+| Evaluate an argument using passage evidence | `cars::argument` | 45 | 40 |
+| Apply a passage idea to a new situation | `cars::application` | 41 | 40 |
+| Update an inference in light of new evidence | `cars::newevidence` | 45 | 40 |
 
-The AAMC describes a typical passage as 500–600 words. Thirteen passages here fall in that range, 17 run 476–499 words, and ten are shorter drills. The mix is 24 humanities passages and 16 social science passages. Of the 193 multiple-choice items, 43 have a uniquely longest correct option by word count and 38 have a uniquely shortest one. The other 30 questions use open recall. Repeated passage reviews give practice with the reasoning skills. Unseen, timed passages are needed to measure exam performance. [AAMC CARS section overview](https://students-residents.aamc.org/whats-mcat-exam/critical-analysis-and-reasoning-skills-section-overview)
+The AAMC describes a typical passage as 500–600 words. All 40 passages in the base package now fall in that range, from 500 to 557 words. Each tests all six skills above. The three short passages in Applied review are separate. The mix is 24 humanities passages and 16 social science passages. Of the 193 multiple-choice items, 43 have a uniquely longest correct option by word count and 38 have a uniquely shortest one. The other 72 questions use open recall. Repeated passage reviews give practice with the reasoning skills. Unseen, timed passages are needed to measure exam performance. [AAMC CARS section overview](https://students-residents.aamc.org/whats-mcat-exam/critical-analysis-and-reasoning-skills-section-overview)
 
 ## How much of each Step can you practice?
 

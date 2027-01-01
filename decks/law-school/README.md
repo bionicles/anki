@@ -2,11 +2,11 @@
 
 [Download the full Anki deck](release/Law-School.apkg) · [Searchable glossary](release/glossary.html) · [Editable TSV](release/Law-School.tsv) · [Coverage by objective](release/coverage.csv)
 
-Import the package with **File → Import** in Anki. It contains **1,737 notes and 1,737 cards**. The deck keeps its original name, **Law School • US**, so learners can update the 387-card edition in place. Back up personal edits first. Use the TSV only after installing the note type.
+Import the package with **File → Import** in Anki. It contains **1,803 notes and 1,803 cards**. The deck keeps its original name, **Law School • US**, so learners can update earlier editions in place. Back up personal edits first. Use the TSV only after installing the note type.
 
 ## Start with the vocabulary
 
-The first 450 cards introduce a term and its meaning. Each term returns twice, once in a short problem and once with a distinction or change of facts. For example, a builder promises to install a roof. The builder is the **obligor** for installation. The homeowner promises to pay. Now the homeowner is the obligor for payment. Always identify the particular duty before assigning the role.
+The first 472 cards introduce a term and its meaning. Each term returns twice, once in a short problem and once with a distinction or change of facts. For example, a builder promises to install a roof. The builder is the **obligor** for installation. The homeowner promises to pay. Now the homeowner is the obligor for payment. Always identify the particular duty before assigning the role.
 
 Use `deck:"Law School • US" tag:skill::term` in Browse or a filtered deck to study definitions alone. Add `tag:subject::people` for parties and roles or `tag:subject::language` for Latin expressions. To practice all three prompts for one concept, try `tag:objective::core-people.obligor`. Enable rescheduling in filtered decks to carry progress back to the original deck.
 
@@ -14,9 +14,9 @@ You can also download [glossary.html](release/glossary.html) and open the saved 
 
 | Study set | Search within the deck | Cards |
 | --- | --- | ---: |
-| Definitions across all 27 subjects | `tag:skill::term` | 450 |
-| Applications | `tag:layer::principles tag:skill::apply` | 450 |
-| Comparisons and changed facts | `tag:layer::principles tag:skill::contrast` | 450 |
+| Definitions across all 27 subjects | `tag:skill::term` | 472 |
+| Applications | `tag:layer::principles tag:skill::apply` | 472 |
+| Comparisons and changed facts | `tag:layer::principles tag:skill::contrast` | 472 |
 | US coursework | `tag:layer::course` | 279 |
 | New York civil practice and fault | `tag:law::us::ny` | 12 |
 | California evidence | `tag:law::us::ca` | 12 |
@@ -24,13 +24,13 @@ You can also download [glossary.html](release/glossary.html) and open the saved 
 
 ## Coverage
 
-The [outline](outline.csv) contains 579 objectives with three prompts each. The 450 new concepts in `tag:layer::principles` cover legal language, reasoning, public and private law, dispute resolution, rights, crime, commercial transactions, family, succession, finance, work, tax, competition, intellectual property, privacy, environmental law and professional duties. Use these three filters to study the same 1,350 cards by source.
+The [outline](outline.csv) contains 601 objectives with three prompts each. The 472 new concepts in `tag:layer::principles` cover legal language, reasoning, public and private law, dispute resolution, rights, crime, commercial transactions, family, succession, finance, work, tax, competition, intellectual property, privacy, environmental law and professional duties. Use these three filters to study the same 1,416 cards by source.
 
 | Filter | Terms | How to read the answer |
 | --- | ---: | --- |
-| `tag:track::language` | 158 | Legal English illustrated by US usage. Check local meanings and translations. |
+| `tag:track::language` | 179 | Legal English illustrated by US usage. Check local meanings and translations. |
 | `tag:track::international` | 146 | Treaties, principles and model texts. Check applicability, parties, reservations and adoption. |
-| `tag:track::examples` | 146 | Examples from named legal systems. Check the governing text, forum and date before transferring a rule. |
+| `tag:track::examples` | 147 | Examples from named legal systems. Check the governing text, forum and date before transferring a rule. |
 
 The [curriculum comparison](crosswalk.csv) links **145 headings** to specific objectives. To find the questions for any row, copy one ID from the objectives column and put `tag:objective::` before it in Browse.
 
@@ -45,6 +45,8 @@ The [curriculum comparison](crosswalk.csv) links **145 headings** to specific ob
 | International Covenant on Civil and Political Rights | Part III, articles 6–27 |
 
 A link identifies a question on the theme. Some links use a comparison drawn from another legal system. A heading may have many subtopics, exceptions and local implementations beyond the exercises here. A **full** row in the coverage file refers only to the stated deck objective. For a course or licensing exam, compare the assigned syllabus and current authorities with these selections.
+
+**Compare standards of proof.** Search `tag:subject::proof` to distinguish the duty to produce enough evidence from the duty to persuade. Compare *preponderance of the evidence* in US legal English with *balance of probabilities* in [Re B (Children), paragraphs 2–4](https://publications.parliament.uk/pa/ld200708/ldjudgmt/jd080611/child-1.htm). Both examples ask whether a fact is more likely than not. Check which standard applies to the particular issue.
 
 ## Compare two jurisdictions
 

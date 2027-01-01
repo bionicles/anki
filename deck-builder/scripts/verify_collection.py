@@ -7,6 +7,7 @@ from anki.collection import Collection
 from anki.import_export_pb2 import ImportAnkiPackageRequest, ImportCsvRequest
 
 from audit_releases import read_export
+from verify_updates import stage_stale_answers
 
 
 def inventory(col):
@@ -48,13 +49,14 @@ def verify(col, root):
         col.update_card(card)
     before = inventory(col)
     updated = 0
+    ids = {guid: fields[1] for guid, fields in before.items()}
     for patch in patches:
         rows = read_export(patch)
         for row in rows:
             old = wanted[row["GUID"]]
-            if old["CardID"] != row["CardID"]:
+            if old != row:
                 raise ValueError(f"Wrong update target in {patch}")
-            wanted[row["GUID"]] = row
+        stage_stale_answers(col, rows, ids)
         meta = col.get_csv_metadata(str(patch.resolve()), None)
         result = col.import_csv(ImportCsvRequest(path=str(patch.resolve()), metadata=meta))
         if len(result.log.updated) != len(rows):
@@ -77,7 +79,7 @@ def verify(col, root):
         cue = tuple(" ".join(row.get(k, "").split()).casefold()
                     for k in ("Question", "Choices", "Chart", "Figure"))
         if cue in seen:
-            print("Review shared cue", seen[cue], row["CardID"])
+            raise ValueError(f"Shared prompt in {seen[cue]} and {row['CardID']}")
         seen[cue] = row["CardID"]
     print(f"Verified {len(wanted):,} cards together, {updated} updated, {len(seen):,} distinct prompts")
 

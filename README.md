@@ -14,11 +14,11 @@ The [deck-by-deck design review](decks/card-design-review.md) maps recall, rever
 
 The **MCAT and USMLE** collection combines six versioned sources with original passage and case questions. Run `just update` in `decks/mcat-usmle` to refresh it. The OpenStax material carries noncommercial share-alike terms. [Import and update guide](decks/mcat-usmle/README.md) · [Licenses](decks/mcat-usmle/LICENSES.md)
 
-[Law School](decks/law-school/README.md) has 1,737 cards. Start with 450 legal terms across 27 subjects, then apply each term and test a distinction. The [offline glossary](decks/law-school/release/glossary.html) includes both exercises and the sources. The [full package](decks/law-school/release/Law-School.apkg) also includes US coursework, selected New York and California rules, and three exercises per NextGen lawyering task. Try the [timed client file](decks/law-school/practice.md).
+[Law School](decks/law-school/README.md) has 1,803 cards. Start with 472 legal terms across 27 subjects, then apply each term and test a distinction. The [offline glossary](decks/law-school/release/glossary.html) includes both exercises and the sources. The [full package](decks/law-school/release/Law-School.apkg) also includes US coursework, selected New York and California rules, and three exercises per NextGen lawyering task. Try the [timed client file](decks/law-school/practice.md).
 
-[US CPA](decks/cpa/README.md) has 1,564 cards and [12 timed simulations](decks/cpa/simulations.md) for the January 2027 sections. [Mechatronics](decks/mechatronics/README.md#reference-syllabus) organizes 2,593 cards across 17 domains in a 14-week syllabus. [ACSM-CPT](decks/acsm-cpt/README.md) separates readiness, access and ecological influences in I.D.K.b.
+[US CPA](decks/cpa/README.md) has 1,594 cards and [18 timed simulations](decks/cpa/simulations.md) for the January 2027 sections. [Mechatronics](decks/mechatronics/README.md#reference-syllabus) organizes 2,609 cards across 17 domains in a 14-week syllabus. [ACSM-CPT](decks/acsm-cpt/README.md) separates readiness, access and ecological influences in I.D.K.b.
 
-**Full installation** includes 39,296 cards in the ten base decks and 809 in [seven applied review packages](decks/card-design-review.md#applied-review-packages), for **40,105 cards**. Import the [four wording updates](decks/card-design-review.md#optional-text-updates) last to revise 587 existing notes. The [release audit](decks/card-design-review.md) includes counts, known limits and verification commands.
+**Full installation** includes 39,450 cards in the ten base decks and 845 in [seven applied review packages](decks/card-design-review.md#applied-review-packages), for **40,295 cards**. The base packages include all 587 wording corrections. Existing learners can reimport the same packages with note updates enabled. The [release audit](decks/card-design-review.md) includes counts, known limits and verification commands.
 
 ## Tutorial
 

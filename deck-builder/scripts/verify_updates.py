@@ -1,4 +1,4 @@
-"""Verify optional text updates against their exact shipped packages."""
+"""Verify the legacy correction files match the releases and can repair stale notes."""
 import tempfile
 from pathlib import Path
 
@@ -6,6 +6,16 @@ from anki.collection import Collection
 from anki.import_export_pb2 import ImportAnkiPackageRequest, ImportCsvRequest
 
 from audit_releases import read_export
+
+
+def stage_stale_answers(col, rows, ids):
+    """Check the package first, then introduce reversible edits in this test profile."""
+    for row in rows:
+        note = col.get_card(ids[row["GUID"]]).note()
+        if note.guid != row["GUID"] or any(note[k] != row[k] for k in note.keys()):
+            raise ValueError(f"Base package differs from correction at {row['CardID']}")
+        note["Answer"] = "Temporary stale answer for TSV import test"
+        col.update_note(note)
 
 
 def verify(tsv):
@@ -22,6 +32,7 @@ def verify(tsv):
                 return {key: col.find_cards(f'CardID:"{key}"') for key in keys}
 
             before = identities()
+            stage_stale_answers(col, rows, {r["GUID"]: before[r["CardID"]][0] for r in rows})
             total = col.card_count(), col.note_count()
             meta = col.get_csv_metadata(str(tsv), None)
             result = col.import_csv(ImportCsvRequest(path=str(tsv), metadata=meta))

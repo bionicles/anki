@@ -8,7 +8,7 @@ Build one course library and select a study set for each **jurisdiction, admissi
 
 | Layer | What earns a card | Example scope |
 | --- | --- | --- |
-| Vocabulary and comparative principles | Define the term, apply it, then distinguish a nearby concept or vary a fact | [450 terms across 27 subjects](law-school/README.md#coverage) |
+| Vocabulary and comparative principles | Define the term, apply it, then distinguish a nearby concept or vary a fact | [472 terms across 27 subjects](law-school/README.md#coverage) |
 | Legal method | Read a holding, distinguish dicta, apply a standard of review, interpret a provision, frame a counterargument | Shared skills |
 | First-year subjects | Civil procedure, contracts, torts, criminal law, property, constitutional law, research and writing | Course syllabus, assigned court and year |
 | Upper-level subjects | Evidence, professional responsibility, business associations, criminal procedure, family law, trusts and estates, remedies, secured transactions, electives | Professor and authority |

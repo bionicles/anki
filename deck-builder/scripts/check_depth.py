@@ -11,7 +11,7 @@ FLOORS = {
     "quant-systematic-trading": (138, 5),
     "frontier-ml": (250, 5),
     "aws-security-specialty": (70, 6),
-    "law-school": (579, 3),
+    "law-school": (601, 3),
     "mechatronics": (414, 4),
     "cpa": (112, 4),
 }
@@ -49,7 +49,23 @@ def check_project(folder, count, minimum):
 
 
 def check_medical(folder):
-    # Original coverage has its own task, case and transfer checks in deck.py.
+    # Keep the 40 full-length readings distinct from the extension's short drills.
+    passages = read(folder / "release/mcat-cars-coverage.tsv")
+    if len({p["Passage"] for p in passages}) != 40 or len(passages) != 40:
+        raise ValueError("Expected 40 distinct CARS passages")
+    components = ("BasicMeaning", "Rhetoric", "Connections", "Argument", "Application", "NewEvidence")
+    for row in passages:
+        if not 500 <= int(row["PassageWords"]) <= 600:
+            raise ValueError(f"Review passage length for {row['Passage']}")
+        ids = []
+        for skill in components:
+            linked = row[skill + "IDs"].split()
+            if not linked or len(linked) != int(row[skill + "Cards"]):
+                raise ValueError(f"Missing {skill} on {row['Passage']}")
+            ids.extend(linked)
+        if len(set(ids)) != len(ids) or sorted(ids) != sorted(row["QuestionIDs"].split()):
+            raise ValueError(f"Check reasoning classifications for {row['Passage']}")
+    print("40 CARS passages checked for length and all six reasoning components")
     science = read(folder / "release/mcat-science-coverage.tsv")
     expected = {"MCAT." + row["Subtopic"].split()[0] for row in science}
     cases = read(folder / "extension/release/coverage.csv")

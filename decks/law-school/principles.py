@@ -52,7 +52,7 @@ def inventory():
                                      for c in (application, contrast)])
     if sum("layer::principles" in c["Tags"].split() for c in cards.values()) != 3 * len(terms):
         raise ValueError("Missing glossary entries")
-    if tracks != {"track::language": 158, "track::international": 146, "track::examples": 146}:
+    if tracks != {"track::language": 179, "track::international": 146, "track::examples": 147}:
         raise ValueError(f"Check the published study track sizes {tracks}")
     return terms
 

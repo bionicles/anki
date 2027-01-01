@@ -2,10 +2,11 @@
 
 Import [Mechatronics.apkg](release/Mechatronics.apkg) with **File → Import**. The package includes the note type and 16 original charts and 38 schematics or input traces. Install it before using the [editable Anki TSV](release/Mechatronics.tsv). [Coverage by skill](release/coverage.csv) · [Authoring cards](cards.tsv) · [Skill inventory](outline.csv)
 
-**2,593 cards in 17 domains.** The 414 inventory rows mix topics and worked examples. The 104 introductory topics are the starting point. For a first pass, suspend the calculation drills with `tag:practice::model` and bring them back one domain at a time.
+**2,609 cards in 17 domains.** The 414 inventory rows mix topics and worked examples. The 104 introductory topics are the starting point. For a first pass, suspend the calculation drills with `tag:practice::model` and bring them back one domain at a time.
 
 | Practice | Cards | Browse |
 | --- | ---: | --- |
+| Timing, sensors, braking and control cases | 16 | `tag:practice::casework` |
 | Fundamentals including 16 plots | 434 | `deck:Mechatronics -tag:practice::*` for text only, `tag:practice::trace` for plots |
 | 191 quantitative models | 1,490 | `tag:practice::model` |
 | 41 conceptual and diagnostic labs | 205 | `tag:practice::lab` |

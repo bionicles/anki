@@ -2,20 +2,22 @@
 
 ## Release audit · 1 January 2027
 
-The ten base packages contain **39,296 distinct notes and cards**. Seven [applied review packages](#applied-review-packages) add 809 for **40,105 total**. Compared with the 38,295 cards at `15ea03b`, the update adds 1,737 law school, 60 CPA, eight Mechatronics and five ACSM-CPT cards. The [wording updates](#optional-text-updates) revise 587 existing notes without changing the count.
+The ten base packages contain **39,450 notes and cards**. Seven [applied review packages](#applied-review-packages) add 845 for **40,295 total**. This release adds **190 cards** to `bb835db` and includes all 587 previously separate wording corrections in the base packages. Import the packages with note updates enabled. Back up personal edits first.
+
+The review compared the shipped coverage maps with the project inventories, checked the reasoning skills for each base CARS passage and examined selected questions for omissions and overlapping wording. For instance, the trading deck already treated failed constituents. The new exercise asks learners to quantify the bias from dropping one. Search `tag:practice::casework` for the 16 additional Mechatronics exercises and 36 new applied review questions.
 
 | Project | Original → base package | Review finding and action |
 | --- | ---: | --- |
 | ACSM-CPT | 1,025 → 1,032 | Replaced failing build/test stubs, preserved existing GUIDs and added seven cases on [readiness, access and source interpretation](acsm-cpt/README.md). [Objective I.D.K.b](acsm-cpt/coverage.csv) remains partial. The [ACSM outline](https://acsm.org/wp-content/uploads/2024/12/ACSM-Certified-Personal-Trainer-Exam-Content-Outline.pdf) names a “Socioeconomic Model” without enough detail to equate it to a particular theory. |
 | AWS Security | 427 → 428 | Added an ECS rotation case to skill 3.2.2. Running tasks keep injected values until replacement. Added shared build and test recipes. |
-| CMT | 1,572 → 1,572 | Five short judgments now ask for the decisive condition or result, including the correlation of X and X² and a missing breakout. |
-| Series 65 | 1,200 → 1,200 | Ten prompts now ask for an exposure, mechanism or consequence, including trade deficits, equity preferences and average cost. |
-| Frontier ML | 1,116 → 1,116 | The optional update replaces three bare binary answers with explanations of sampling error, privacy composition and latency feasibility. |
+| CMT | 1,572 → 1,572 | All 27 previously binary judgments now ask for the decisive condition or result, including the correlation of X and X² and a missing breakout. |
+| Series 65 | 1,200 → 1,200 | All 118 previously binary prompts now ask for an exposure, mechanism or consequence, including trade deficits, equity preferences and average cost. |
+| Frontier ML | 1,116 → 1,116 | The base deck replaces three bare binary answers with explanations of sampling error, privacy composition and latency feasibility. |
 | Quant trading | 690 → 691 | Added a FIFO cancellation case. Removing 60 shares from 300 ahead leaves 240, so 40 of a subsequent 280-share sale reach the resting order. |
-| MCAT and USMLE | 27,363 → 27,363 | The only shared prompt in the base export asks for the A–a gradient in two Steps. The optional update retains Step 1 recall and makes Step 2 compute 105 − 73 = 32 mmHg. The [medical scope audit](mcat-usmle/outline-audit.md) records remaining limitations. |
-| [CPA](cpa/README.md) | 0 → 1,564 | Six sections, 22 areas, 112 groups and 670 representative tasks. Added 52 short practice files, six closed-book workpapers and [12 scored simulations](cpa/simulations.md). |
-| [Mechatronics](mechatronics/README.md) | 0 → 2,593 | Restored 16 missing plots, added 194 schematic and waveform prompts, 191 quantitative models, lab and design practice. The [14-week syllabus](mechatronics/README.md#reference-syllabus) maps all 414 rows. |
-| [Law School](law-school/README.md) | 0 → 1,737 | 450 definitions with two exercises each, 279 US course cards, 24 local decisions and 84 NextGen skills exercises. [Source register](law-school/register.csv) and [timed practice](law-school/practice.md). |
+| MCAT and USMLE | 27,363 → 27,405 | Expanded 27 readings, added 42 questions and separated recall of the A–a gradient from computing it. All 40 base passages cover six reading components. The [medical scope audit](mcat-usmle/outline-audit.md) records remaining limitations. |
+| [CPA](cpa/README.md) | 0 → 1,594 | Six sections, 22 areas, 112 groups and 670 representative tasks. Added 52 short practice files, six closed-book workpapers and [18 scored simulations](cpa/simulations.md). |
+| [Mechatronics](mechatronics/README.md) | 0 → 2,609 | Restored 16 missing plots, added 194 schematic and waveform prompts, 191 quantitative models, lab and design practice and 16 cases on sensor errors, timing, braking and feedback. The [14-week syllabus](mechatronics/README.md#reference-syllabus) maps all 414 rows. |
+| [Law School](law-school/README.md) | 0 → 1,803 | 472 definitions with two exercises each, 279 US course cards, 24 local decisions and 84 NextGen skills exercises. [Source register](law-school/register.csv) and [timed practice](law-school/practice.md). |
 
 ### Applied review packages
 
@@ -23,13 +25,13 @@ Install the base deck first. In Anki Desktop, choose **File → Import** for eac
 
 | Add-on | Added | Combined | What changed |
 | --- | ---: | ---: | --- |
-| [ACSM-CPT](acsm-cpt/extension/release/CPT-Applied.apkg) | 45 | 1,077 | At least three prompts per 170 objective IDs. Added intake, clearance, communication and training decisions plus three questions on context. |
-| [AWS Security](aws-security-specialty/extension/release/AWS-Applied.apkg) | 70 | 498 | One additional applied decision for each of the 70 SCS-C03 skill IDs. Minimum six links per skill. |
-| [CMT](cmt/extension/release/CMT-Applied.apkg) | 203 | 1,775 | Added a case for each of 197 three-card map entries, including 171 numbered objectives and 26 ethics entries, plus six cross-topic exercises. At least four links across all 615 map entries. |
-| [Frontier ML](frontier-ml/extension/release/ML-Applied.apkg) | 185 | 1,301 | Added a fifth exercise to each four-card skill across 12 stages. All 250 now have at least five. |
-| [MCAT and USMLE](mcat-usmle/extension/release/Medical-Applied.apkg) | 161 | 27,524 | Two questions for a low-count subtopic in each of 31 MCAT science categories, nine short reading questions and 30 exercises per Step. |
-| [Quant trading](quant-systematic-trading/extension/release/Quant-Applied.apkg) | 101 | 792 | New scenarios for every four-card skill. At least five linked prompts for each of 138 skills. |
-| [Series 65](series-65/extension/release/Series-Applied.apkg) | 44 | 1,244 | Brought 40 previously thin topics to three or more cards. All 262 topic IDs meet that floor. Distinguish FINRA examples from state rules and federal adviser rules. |
+| [ACSM-CPT](acsm-cpt/extension/release/CPT-Applied.apkg) | 51 | 1,083 | Six new cases cover measurement reliability, meaningful change, teach-back and AED access. |
+| [AWS Security](aws-security-specialty/extension/release/AWS-Applied.apkg) | 76 | 504 | Six new cases cover certificate renewal, restore validation and recovery targets. |
+| [CMT](cmt/extension/release/CMT-Applied.apkg) | 209 | 1,781 | Six new cases cover breakout filters, multiple testing and gap risk. |
+| [Frontier ML](frontier-ml/extension/release/ML-Applied.apkg) | 191 | 1,307 | Six new cases cover Brier scores, concept drift, feature leakage and class imbalance. |
+| [MCAT and USMLE](mcat-usmle/extension/release/Medical-Applied.apkg) | 161 | 27,566 | Two questions for a low-count subtopic in each of 31 MCAT science categories, nine short reading questions and 30 exercises per Step. |
+| [Quant trading](quant-systematic-trading/extension/release/Quant-Applied.apkg) | 107 | 798 | Six new cases cover variable borrow costs, partial fills, survivorship bias and futures convergence. |
+| [Series 65](series-65/extension/release/Series-Applied.apkg) | 50 | 1,250 | Six new cases cover tax-equivalent yields, replacement basis and wrap fees. |
 
 **Interpreting these numbers.** A link counts a distinct card within one map entry. Some cards support multiple entries. The CMT map combines topic, ethics and numbered learning objectives. The medical add-on targets test interpretation, screening tradeoffs, longitudinal measurement and follow-up. Its clinical cases revisit prostate cancer, osteoporosis, melanoma and childhood growth, one topic in each system with zero second-objective sequences across all three Steps in the base [system map](mcat-usmle/release/step-system-coverage.tsv). The new exercises do not change the official-outline audit or establish a second complete sequence for any system. The short reading passages give focused inference practice without reproducing the length of full CARS passages.
 
@@ -37,7 +39,7 @@ The [ACSM handbook glossary](https://www.acsm.org/wp-content/uploads/ACSM-Candid
 
 ### Optional text updates
 
-Back up personal edits. After importing base packages and any full TSV exports, import the relevant file with **File → Import** and check that the GUID column and existing note type are recognized. Import these updates last. Reapplying the older base text can reverse them. The same cards retain their schedules.
+The four small TSVs below remain available to learners who only want the earlier wording fixes. Current packages and full TSVs already contain these corrections. The small files omit the new cards and expanded reading passages.
 
 | File | Notes updated | Change |
 | --- | ---: | --- |
@@ -60,7 +62,9 @@ uv run --no-project --with anki==26.9.4 python deck-builder/scripts/verify_updat
 uv run --no-project --with anki==26.9.4 python deck-builder/scripts/verify_collection.py
 ```
 
-The audit scanned every exported row for required data, duplicate identities, shared prompts, bare binary answers and coverage references in both directions. Base packages have no orphaned cards or cross-deck GUID collisions. Each project passed Anki package import and TSV update tests in a disposable collection. All four update files passed separately. The combined profile check also installed all 17 packages, applied the updates and checked note and card IDs, deck assignments, due values, intervals and review counts. After the updates there were 40,105 distinct exact prompts and no bare yes/no answer fields. Content review was targeted, including spot checks of case assumptions, cited rules and calculations. These checks cannot certify every factual claim, full professional competence or exam readiness.
+The audit checked required fields, mapped IDs in both directions, duplicate prompts and bare binary answers. All 40,295 prompts are distinct under the audit’s text and media comparison. Each package passed import and editable TSV checks in Anki. The correction tests first compare the original package fields with the four TSVs, then simulate stale answers and restore them. A separate upgrade from `bb835db` preserved all 40,105 prior note and card IDs, deck assignments, due values, intervals and review counts, including a simulated review in each package. Reimporting the 17 packages a second time left the inventory unchanged.
+
+Content checks sampled examples and sources. The counts measure practice against the listed objectives. They cannot establish complete professional competence, local legal coverage or exam readiness.
 
 ## Earlier design decisions
 
@@ -78,6 +82,6 @@ The original five-deck review checked each editable export for shared answers an
 
 ## Priorities for subsequent revisions
 
-Fold the optional wording revisions into future base exports. Recheck clinical guidelines, accounting and tax effective dates and platform-specific service behavior at each release. Use unfamiliar multi-step problems, practical labs and timed exercises alongside spaced recall.
+Recheck clinical guidelines, accounting and tax effective dates and platform-specific service behavior at each release. Use unfamiliar multi-step problems, practical labs and timed exercises alongside spaced recall.
 
 For a novel example of a familiar skill, change something that can affect the answer. For interchangeable wording, keep one answer key and one schedule. When both directions matter, give each direction its own scheduled card. For a fact with no corresponding objective, practical decision or essential prerequisite, leave it out of the review queue. To evaluate a change, reserve a fresh case, return to it after a delay, and compare accuracy and review time. The [skill’s card patterns](../deck-builder/references/card-patterns.md) link the underlying studies and document the tradeoffs.

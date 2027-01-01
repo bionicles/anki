@@ -58,6 +58,34 @@ Review errors with `tag:simulation::AUD2`.
 
 </details>
 
+## AUD3 · Year-end purchase cutoff
+
+**Exhibit A** · A retailer with a December 31 close records purchases on receipt. It omitted two shipments from inventory and payables.
+
+**Exhibit B** · An $18,000 shipment left December 29 FOB shipping point and arrived January 3.
+
+**Exhibit C** · A $7,000 shipment left December 28 FOB destination and arrived January 2. Control follows the stated terms and both were unpaid at year-end.
+
+1. Which assertion is most directly at risk for payables?
+2. Which evidence should corroborate the $18,000 cutoff?
+3. What year-end correcting entry is needed under a perpetual system?
+4. What population should an auditor start from to find omitted obligations beyond these shipments?
+5. If both terms were shipping point, what would total omitted payables be?
+
+<details><summary>Score this workpaper</summary>
+
+1. **Completeness.** Unrecorded obligations understate the balance.
+2. **The purchase terms and dated carrier acceptance record.** These establish the agreed trigger and when shipment occurred.
+3. **Debit inventory and credit accounts payable $18,000.** Only the shipping-point purchase transferred before year-end.
+4. **Subsequent payments, unmatched receipts and vendor invoices.** Trace independent evidence back into the ledger to test completeness.
+5. **$25,000.** Both shipments left before December 31.
+
+AU-C 330 and 500 · ASC 330 and 405 · UCC §2-319 under the stated transfer assumption
+
+Review errors with `tag:simulation::AUD3`.
+
+</details>
+
 ## FAR1 · Warehouse close
 
 **Exhibit A** · FIFO stock count includes 800 owned units at $15 and 100 units held for another company.
@@ -111,6 +139,34 @@ Review errors with `tag:simulation::FAR1`.
 ASC 360-10-30 and 360-10-35, ASC 250-10-45-17
 
 Review errors with `tag:simulation::FAR2`.
+
+</details>
+
+## FAR3 · Treasury stock ledger
+
+**Exhibit A** · A corporation has 10,000 common shares issued and outstanding. It uses the cost method.
+
+**Exhibit B** · It buys back 1,000 shares at $12 and reissues 600 at $15.
+
+**Exhibit C** · It then reissues 300 at $10. Opening APIC from treasury stock is zero. Ignore fees.
+
+1. Record the buyback.
+2. How much is credited to APIC from the first reissue?
+3. Which account absorbs the second reissue shortfall and by how much?
+4. What treasury stock balance remains?
+5. How many shares are outstanding after both reissues?
+
+<details><summary>Score this workpaper</summary>
+
+1. **Debit treasury stock $12,000 and credit cash $12,000.** Cost is 1,000 times $12.
+2. **$1,800.** The proceeds exceed cost by $3 per share on 600 shares.
+3. **Debit APIC from treasury stock $600.** The $2 shortfall on 300 shares fits within the existing credit.
+4. **$1,200 debit.** The remaining 100 shares are carried at $12.
+5. **9,900 shares.** The 10,000 issued shares include 100 still in treasury.
+
+ASC 505-30 · OpenStax Principles of Accounting, Financial Accounting §14.2
+
+Review errors with `tag:simulation::FAR3`.
 
 </details>
 
@@ -170,6 +226,34 @@ Review errors with `tag:simulation::REG2`.
 
 </details>
 
+## REG3 · Partial wash sale
+
+**Exhibit A** · An individual sells 100 identical investment shares with basis $50 each for $38 each.
+
+**Exhibit B** · Twelve days later the individual buys 40 substantially identical shares at $35 in a taxable account.
+
+**Exhibit C** · No other purchases, options or related transactions occur in the window. Ignore fees.
+
+1. What is the realized loss before applying the wash sale rule?
+2. How much loss is disallowed on the sale?
+3. What loss remains recognized before capital loss limits?
+4. What is the adjusted basis of the replacement lot?
+5. What if the replacement purchase instead occurred 31 days after the sale?
+
+<details><summary>Score this workpaper</summary>
+
+1. **$1,200.** The per-share loss is $12 on 100 shares.
+2. **$480.** Match only the 40 replacement shares at $12 each.
+3. **$720.** The remaining 60 shares have no matched replacement.
+4. **$1,880.** Add $480 to the $1,400 cost.
+5. **The entire $1,200 loss is recognized before capital loss limits.** The sole replacement falls outside the 30 days after sale.
+
+IRC §§1091(a), (b), (d) and 1223(3) · IRS Publication 550, Wash Sales
+
+Review errors with `tag:simulation::REG3`.
+
+</details>
+
 ## BAR1 · Flexible budget
 
 **Exhibit A** · Plan calls for 5,000 units, 2 kg per unit at $6/kg and fixed overhead $20,000.
@@ -223,6 +307,34 @@ Review errors with `tag:simulation::BAR1`.
 ASC 805-20-30, 805-30-30 and 805-10-25-23
 
 Review errors with `tag:simulation::BAR2`.
+
+</details>
+
+## BAR3 · Step acquisition
+
+**Exhibit A** · An investor holds 30% of an unrelated business with a carrying amount of $90,000 and acquisition-date fair value of $140,000.
+
+**Exhibit B** · It pays $350,000 cash for the other 70% and obtains control.
+
+**Exhibit C** · Identifiable net assets have fair value $430,000. Advisory fees are $8,000. Ignore taxes and prior OCI.
+
+1. What gain arises from remeasuring the old interest?
+2. What amount enters the goodwill calculation for both interests combined?
+3. How much goodwill is recognized?
+4. How are the advisory fees treated?
+5. If the old interest had a $125,000 acquisition-date fair value, what would goodwill be?
+
+<details><summary>Score this workpaper</summary>
+
+1. **$50,000.** Its $140,000 fair value exceeds the $90,000 carrying amount.
+2. **$490,000.** Combine $350,000 consideration with $140,000 prior-interest fair value.
+3. **$60,000.** Subtract $430,000 of identifiable net assets from $490,000.
+4. **Expense $8,000 as services are received.** These are acquisition services, separate from issuance costs.
+5. **$45,000.** The revised total of $475,000 exceeds net assets by $45,000.
+
+ASC 805-10-25-10 and 25-23 · ASC 805-30-30-1
+
+Review errors with `tag:simulation::BAR3`.
 
 </details>
 
@@ -282,6 +394,34 @@ Review errors with `tag:simulation::ISC2`.
 
 </details>
 
+## ISC3 · Interface controls
+
+**Exhibit A** · A payroll source batch holds IDs 101, 102, 103 and 104 with amounts $800, $900, $900 and $1,400 respectively.
+
+**Exhibit B** · The destination contains 101, 102, 102 and 104 with the corresponding source amounts.
+
+**Exhibit C** · The interface compares only row count and total dollars. Each ID should load once.
+
+1. What results do the two existing checks report?
+2. Compute the source identifier hash total using simple addition.
+3. What is the destination ID total and what does it show?
+4. Which reconciliation identifies both errors?
+5. Which preventive check would block the repeated ID within this batch?
+
+<details><summary>Score this workpaper</summary>
+
+1. **Both pass at four records and $4,000.** The duplicated and omitted amounts are equal.
+2. **410.** Add the four source IDs. This is a batch control total.
+3. **409, a discrepancy of one.** The control signals a mismatch without locating both errors by itself.
+4. **Compare counts by ID across both files including unmatched rows.** 102 appears twice in the destination and 103 is missing.
+5. **Enforce uniqueness on batch ID plus payroll record ID.** A separate completeness check must still detect omissions.
+
+AICPA ISC I.B, data integrity and validation · supplied interface specification
+
+Review errors with `tag:simulation::ISC3`.
+
+</details>
+
 ## TCP1 · S corporation loss waterfall
 
 **Exhibit A** · A passive shareholder has $32,000 stock basis, no debt basis and $24,000 at risk before losses.
@@ -335,5 +475,33 @@ Review errors with `tag:simulation::TCP1`.
 IRC §1031(a), (b), (d) and §1001
 
 Review errors with `tag:simulation::TCP2`.
+
+</details>
+
+## TCP3 · Related-party disposition
+
+**Exhibit A** · An individual sells investment land with a $90,000 basis to a sister for its $68,000 market value.
+
+**Exhibit B** · The sister later sells to an unrelated buyer for $82,000.
+
+**Exhibit C** · Both use the land solely for investment. Ignore selling costs, improvements and other adjustments.
+
+1. What loss is disallowed on the sibling transfer?
+2. What is the sister’s cost basis?
+3. What is her realized gain before §267(d)?
+4. How much gain does she recognize on the $82,000 sale?
+5. If the sister sells instead for $101,000, what gain is recognized?
+
+<details><summary>Score this workpaper</summary>
+
+1. **$22,000.** Subtract $68,000 proceeds from $90,000 basis. Siblings are related.
+2. **$68,000.** The disallowed loss does not raise her cost basis.
+3. **$14,000.** Subtract $68,000 cost from $82,000 proceeds.
+4. **Zero.** The $22,000 prior disallowed loss offsets gain only up to $14,000.
+5. **$11,000.** Her $33,000 realized gain exceeds the prior disallowed loss by $11,000.
+
+IRC §§267(a)(1), 267(b)(1), 267(c)(4), 267(d) and 1012
+
+Review errors with `tag:simulation::TCP3`.
 
 </details>

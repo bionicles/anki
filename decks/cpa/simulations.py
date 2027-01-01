@@ -16,7 +16,7 @@ def render():
     cards = {r["CardID"]: r for r in records("cards.tsv")
              if "practice::simulation" in r["Tags"].split()}
     for section in ("AUD", "FAR", "REG", "BAR", "ISC", "TCP"):
-        for variant in (1, 2):
+        for variant in (1, 2, 3):
             key = section + str(variant)
             group = [cards.pop(f"CPA-TBS-{key}-{i}") for i in range(1, 6)]
             context, = {r["Question"].split(" ◆ ")[0] for r in group}

@@ -1,6 +1,6 @@
 # Quantitative and Systematic Trading
 
-After the base package, import [Applied review](extension/release/Quant-Applied.apkg) for 101 additional cards. [Coverage and limits](../card-design-review.md#applied-review-packages)
+After the base package, import [Applied review](extension/release/Quant-Applied.apkg) for 107 additional cards. Search `tag:practice::casework` in this deck for six new exercises on variable borrow costs, partial fills, survivorship bias and futures convergence. [Coverage and limits](../card-design-review.md#applied-review-packages)
 
 Import **Quant-Systematic-Trading.apkg** into Anki. The course has 691 short-answer cards across 138 objectives. Thirty harder objectives have at least eight independently scheduled questions each. Twelve worked examples also have a separate follow-up on a calculation or decision. All 253 code-generated figures work offline. [Anki package](release/Quant-Systematic-Trading.apkg) · [Editable Anki export](release/Quant-Systematic-Trading.tsv) · [Objective-by-objective coverage](release/coverage.csv)
 

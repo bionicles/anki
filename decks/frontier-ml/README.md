@@ -1,8 +1,8 @@
 # Frontier ML — Research and Engineering
 
-After the base package, import [Applied review](extension/release/ML-Applied.apkg) for 185 additional cards. [Coverage and limits](../card-design-review.md#applied-review-packages)
+After the base package, import [Applied review](extension/release/ML-Applied.apkg) for 191 additional cards. Search `tag:practice::casework` in this deck for six new exercises on Brier scores, concept drift, feature leakage and class imbalance. [Coverage and limits](../card-design-review.md#applied-review-packages)
 
-After the base package or full export, import the optional [review update](review-update.tsv) last. It revises three existing prompts by GUID. [Update and verification notes](../card-design-review.md#optional-text-updates)
+The base package includes the three wording corrections. [Update and verification notes](../card-design-review.md#optional-text-updates)
 
 Start with probability, gradients and simple predictors. Finish by designing an experiment, diagnosing a distributed run and deciding whether a model is worth deploying. The curriculum has **1,116 cards across 250 skills**. Each skill has at least four independently answerable prompts spanning at least three kinds of retrieval. Coding and work-sample topics use short questions about a formula, a prediction, a failure mode or a decision.
 

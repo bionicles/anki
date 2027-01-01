@@ -1,6 +1,6 @@
 # Series 65
 
-After the base package, import [Applied review](extension/release/Series-Applied.apkg) for 44 additional cards. [Coverage and limits](../card-design-review.md#applied-review-packages) Import the [wording update](review-update.tsv) last to revise existing notes by GUID.
+After the base package, import [Applied review](extension/release/Series-Applied.apkg) for 50 additional cards. Search `tag:practice::casework` in this deck for six new exercises on tax-equivalent yields, replacement basis and wrap fees. [Coverage and limits](../card-design-review.md#applied-review-packages) The base package already includes the wording corrections.
 
 Import `Series-65.apkg` using **File → Import** in Anki. The early-2027 deck contains 1,200 cards. **178 cards use 104 original figures**, including yield curves, option profit diagrams, portfolio risk curves, cash-flow timelines and fee schedules.
 
