@@ -14,11 +14,11 @@ The [deck-by-deck design review](decks/card-design-review.md) maps recall, rever
 
 The **MCAT and USMLE** collection combines six versioned sources with original passage and case questions. Run `just update` in `decks/mcat-usmle` to refresh it. The OpenStax material carries noncommercial share-alike terms. [Import and update guide](decks/mcat-usmle/README.md) · [Licenses](decks/mcat-usmle/LICENSES.md)
 
-[Law School • US](decks/law-school/README.md) has 387 cards covering shared coursework, selected New York and California rules, and three exercises for each of the 28 NextGen lawyering tasks. Try the [timed client file](decks/law-school/practice.md) or [download the package](decks/law-school/release/Law-School.apkg).
+[Law School](decks/law-school/README.md) has 1,737 cards. Start with 450 legal terms across 27 subjects, then apply each term and test a distinction. The [offline glossary](decks/law-school/release/glossary.html) includes both exercises and the sources. The [full package](decks/law-school/release/Law-School.apkg) also includes US coursework, selected New York and California rules, and three exercises per NextGen lawyering task. Try the [timed client file](decks/law-school/practice.md).
 
 [US CPA](decks/cpa/README.md) has 1,564 cards and [12 timed simulations](decks/cpa/simulations.md) for the January 2027 sections. [Mechatronics](decks/mechatronics/README.md#reference-syllabus) organizes 2,593 cards across 17 domains in a 14-week syllabus. [ACSM-CPT](decks/acsm-cpt/README.md) separates readiness, access and ecological influences in I.D.K.b.
 
-**Full installation** includes 37,946 cards in the ten base decks and 809 in [seven applied review packages](decks/card-design-review.md#applied-review-packages), for **38,755 cards**. Import the [four wording updates](decks/card-design-review.md#optional-text-updates) last to revise 587 existing notes. The [release audit](decks/card-design-review.md) includes counts, known limits and verification commands.
+**Full installation** includes 39,296 cards in the ten base decks and 809 in [seven applied review packages](decks/card-design-review.md#applied-review-packages), for **40,105 cards**. Import the [four wording updates](decks/card-design-review.md#optional-text-updates) last to revise 587 existing notes. The [release audit](decks/card-design-review.md) includes counts, known limits and verification commands.
 
 ## Tutorial
 
@@ -86,7 +86,7 @@ Use a new output directory for each build. For a standalone project with `just b
 
 | Deck | Anki package | Editable TSV | Coverage map | Project notes |
 | --- | --- | --- | --- | --- |
-| Law School · US | [Package](decks/law-school/release/Law-School.apkg) | [TSV](decks/law-school/release/Law-School.tsv) | [Coverage](decks/law-school/release/coverage.csv) | [Course and exam filters](decks/law-school/README.md) |
+| Law School | [Package](decks/law-school/release/Law-School.apkg) | [TSV](decks/law-school/release/Law-School.tsv) | [Coverage](decks/law-school/release/coverage.csv) | [Course and exam filters](decks/law-school/README.md) |
 | US CPA · 2027 | [Package](decks/cpa/release/CPA.apkg) | [TSV](decks/cpa/release/CPA.tsv) | [Coverage](decks/cpa/release/coverage.csv) | [Core and Disciplines](decks/cpa/README.md) |
 | Mechatronics | [Package](decks/mechatronics/release/Mechatronics.apkg) | [TSV](decks/mechatronics/release/Mechatronics.tsv) | [Coverage](decks/mechatronics/release/coverage.csv) | [Course guide](decks/mechatronics/README.md) |
 | ACSM Certified Personal Trainer | [ACSM-CPT.apkg](decks/acsm-cpt/ACSM-CPT.apkg) | [ACSM-CPT.tsv](decks/acsm-cpt/ACSM-CPT.tsv) | [coverage.csv](decks/acsm-cpt/coverage.csv) | [ACSM-CPT brief](decks/acsm-cpt/goal.md) |

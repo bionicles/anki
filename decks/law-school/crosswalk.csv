@@ -1,0 +1,146 @@
+framework,unit,focus,objectives,source
+NCBE,Business I,Agency and authority,business.actual business.apparent core-obligations.agency,https://www.ncbex.org/sites/default/files/2025-07/NCBE%20NextGen%20UBE%20Content%20Scope-Aug%202025.pdf
+NCBE,Business II,Vicarious liability of principal for acts of agent,business.employment,https://www.ncbex.org/sites/default/files/2025-07/NCBE%20NextGen%20UBE%20Content%20Scope-Aug%202025.pdf
+NCBE,Business III,"Formation, management, and control of general partnerships",business.partners core-enterprise.partner,https://www.ncbex.org/sites/default/files/2025-07/NCBE%20NextGen%20UBE%20Content%20Scope-Aug%202025.pdf
+NCBE,Business IV,Formation of corporations and limited liability companies,core-enterprise.formation core-enterprise.entity,https://www.ncbex.org/sites/default/files/2025-07/NCBE%20NextGen%20UBE%20Content%20Scope-Aug%202025.pdf
+NCBE,Business V,Corporate promoters: pre-organization actions and fiduciary duties,core-enterprise.promoters,https://www.ncbex.org/sites/default/files/2025-07/NCBE%20NextGen%20UBE%20Content%20Scope-Aug%202025.pdf
+NCBE,Business VI,Management and control of corporations and limited liability companies,core-enterprise.control core-enterprise.voting core-enterprise.board,https://www.ncbex.org/sites/default/files/2025-07/NCBE%20NextGen%20UBE%20Content%20Scope-Aug%202025.pdf
+NCBE,Business VII,Fiduciary duties within business associations,core-enterprise.care core-enterprise.loyalty,https://www.ncbex.org/sites/default/files/2025-07/NCBE%20NextGen%20UBE%20Content%20Scope-Aug%202025.pdf
+NCBE,Business VIII,Shareholder and member litigation,core-enterprise.derivative,https://www.ncbex.org/sites/default/files/2025-07/NCBE%20NextGen%20UBE%20Content%20Scope-Aug%202025.pdf
+NCBE,Business IX,Liability rules related to business associations,core-enterprise.personality core-enterprise.veil,https://www.ncbex.org/sites/default/files/2025-07/NCBE%20NextGen%20UBE%20Content%20Scope-Aug%202025.pdf
+NCBE,Procedure I,Jurisdiction and venue,procedure.venue procedure.diversity core-process.personal,https://www.ncbex.org/sites/default/files/2025-07/NCBE%20NextGen%20UBE%20Content%20Scope-Aug%202025.pdf
+NCBE,Procedure II,State law in federal court,core-process.erie,https://www.ncbex.org/sites/default/files/2025-07/NCBE%20NextGen%20UBE%20Content%20Scope-Aug%202025.pdf
+NCBE,Procedure III,Pretrial procedures,procedure.service procedure.amendment procedure.discovery core-process.joinder,https://www.ncbex.org/sites/default/files/2025-07/NCBE%20NextGen%20UBE%20Content%20Scope-Aug%202025.pdf
+NCBE,Procedure IV,Preserving the right to a jury trial,core-proof.jury,https://www.ncbex.org/sites/default/files/2025-07/NCBE%20NextGen%20UBE%20Content%20Scope-Aug%202025.pdf
+NCBE,Procedure V,Dispositive motions,procedure.summary core-process.dismiss,https://www.ncbex.org/sites/default/files/2025-07/NCBE%20NextGen%20UBE%20Content%20Scope-Aug%202025.pdf
+NCBE,Procedure VI,Judgments,core-litigation.15 core-litigation.28,https://www.ncbex.org/sites/default/files/2025-07/NCBE%20NextGen%20UBE%20Content%20Scope-Aug%202025.pdf
+NCBE,Procedure VII,Appealability and review,core-process.final core-process.interlocutory core-process.standard,https://www.ncbex.org/sites/default/files/2025-07/NCBE%20NextGen%20UBE%20Content%20Scope-Aug%202025.pdf
+NCBE,Constitutional I,Federal judicial power,constitutional.standing core-process.moot core-institutions.immunity,https://www.ncbex.org/sites/default/files/2025-07/NCBE%20NextGen%20UBE%20Content%20Scope-Aug%202025.pdf
+NCBE,Constitutional II,Legislative powers,constitutional.commerce core-institutions.legislature,https://www.ncbex.org/sites/default/files/2025-07/NCBE%20NextGen%20UBE%20Content%20Scope-Aug%202025.pdf
+NCBE,Constitutional III,Executive powers,core-institutions.appointment,https://www.ncbex.org/sites/default/files/2025-07/NCBE%20NextGen%20UBE%20Content%20Scope-Aug%202025.pdf
+NCBE,Constitutional IV,The relation of nation and states in a federal system,core-institutions.division core-institutions.supremacy,https://www.ncbex.org/sites/default/files/2025-07/NCBE%20NextGen%20UBE%20Content%20Scope-Aug%202025.pdf
+NCBE,Constitutional V,Individual rights,constitutional.process constitutional.equality constitutional.speech,https://www.ncbex.org/sites/default/files/2025-07/NCBE%20NextGen%20UBE%20Content%20Scope-Aug%202025.pdf
+NCBE,Contracts I,Identification of governing law,contracts.scope core-conflicts.choice,https://www.ncbex.org/sites/default/files/2025-07/NCBE%20NextGen%20UBE%20Content%20Scope-Aug%202025.pdf
+NCBE,Contracts II,Formation of contracts,contracts.bargain contracts.reliance core-obligations.offer core-obligations.silence,https://www.ncbex.org/sites/default/files/2025-07/NCBE%20NextGen%20UBE%20Content%20Scope-Aug%202025.pdf
+NCBE,Contracts III,Defenses to enforceability,core-obligations.fraud core-obligations.coercion core-obligations.mistake,https://www.ncbex.org/sites/default/files/2025-07/NCBE%20NextGen%20UBE%20Content%20Scope-Aug%202025.pdf
+NCBE,Contracts IV,Contract content and meaning,core-obligations.integration core-obligations.reading core-obligations.filling,https://www.ncbex.org/sites/default/files/2025-07/NCBE%20NextGen%20UBE%20Content%20Scope-Aug%202025.pdf
+NCBE,Contracts V,Performance,core-obligations.order core-obligations.condition contracts.warranty,https://www.ncbex.org/sites/default/files/2025-07/NCBE%20NextGen%20UBE%20Content%20Scope-Aug%202025.pdf
+NCBE,Contracts VI,Breach and discharge,core-obligations.default core-obligations.force core-obligations.termination,https://www.ncbex.org/sites/default/files/2025-07/NCBE%20NextGen%20UBE%20Content%20Scope-Aug%202025.pdf
+NCBE,Contracts VII,Remedies,contracts.cover remedies.expectation core-obligations.mitigate,https://www.ncbex.org/sites/default/files/2025-07/NCBE%20NextGen%20UBE%20Content%20Scope-Aug%202025.pdf
+NCBE,Contracts VIII,Third-party rights and obligations,core-obligations.beneficiary core-obligations.assign core-obligations.debt,https://www.ncbex.org/sites/default/files/2025-07/NCBE%20NextGen%20UBE%20Content%20Scope-Aug%202025.pdf
+NCBE,Criminal I,General principles,criminal.mental core-crime.act core-crime.omission core-crime.defense,https://www.ncbex.org/sites/default/files/2025-07/NCBE%20NextGen%20UBE%20Content%20Scope-Aug%202025.pdf
+NCBE,Criminal II,Statutory crimes,core-crime.homicide core-crime.taking core-crime.robbery core-crime.driving,https://www.ncbex.org/sites/default/files/2025-07/NCBE%20NextGen%20UBE%20Content%20Scope-Aug%202025.pdf
+NCBE,Criminal III,Inchoate crimes and parties to a crime,criminal.conspiracy core-crime.attempt core-crime.accomplice,https://www.ncbex.org/sites/default/files/2025-07/NCBE%20NextGen%20UBE%20Content%20Scope-Aug%202025.pdf
+NCBE,Criminal IV,Constitutional protections of accused persons,criminal-procedure.warnings criminal-procedure.stop core-defense.disclosure,https://www.ncbex.org/sites/default/files/2025-07/NCBE%20NextGen%20UBE%20Content%20Scope-Aug%202025.pdf
+NCBE,Evidence I,Relevance and reasons for excluding relevant evidence,evidence.relevance evidence.balance core-proof.prior,https://www.ncbex.org/sites/default/files/2025-07/NCBE%20NextGen%20UBE%20Content%20Scope-Aug%202025.pdf
+NCBE,Evidence II,Presentation of evidence,core-proof.memory core-proof.judicial evidence.foundation,https://www.ncbex.org/sites/default/files/2025-07/NCBE%20NextGen%20UBE%20Content%20Scope-Aug%202025.pdf
+NCBE,Evidence III,Privileges and other policy exclusions,core-proof.privilege evidence.repair,https://www.ncbex.org/sites/default/files/2025-07/NCBE%20NextGen%20UBE%20Content%20Scope-Aug%202025.pdf
+NCBE,Evidence IV,Hearsay and circumstances of its admissibility,evidence.purpose evidence.layers evidence.party,https://www.ncbex.org/sites/default/files/2025-07/NCBE%20NextGen%20UBE%20Content%20Scope-Aug%202025.pdf
+NCBE,Evidence V,Exceptions to the rule against hearsay,evidence.excitement evidence.records core-proof.unavailable,https://www.ncbex.org/sites/default/files/2025-07/NCBE%20NextGen%20UBE%20Content%20Scope-Aug%202025.pdf
+NCBE,Evidence VI,"Impeachment, contradiction, and rehabilitation",core-proof.bias core-proof.character core-proof.impeachment,https://www.ncbex.org/sites/default/files/2025-07/NCBE%20NextGen%20UBE%20Content%20Scope-Aug%202025.pdf
+NCBE,Property I,Ownership of real property,property.duration property.life core-assets.share core-assets.lease,https://www.ncbex.org/sites/default/files/2025-07/NCBE%20NextGen%20UBE%20Content%20Scope-Aug%202025.pdf
+NCBE,Property II,Rights in real property,property.easement core-assets.covenant,https://www.ncbex.org/sites/default/files/2025-07/NCBE%20NextGen%20UBE%20Content%20Scope-Aug%202025.pdf
+NCBE,Property III,Real estate sales contracts,core-assets.marketable core-assets.formality,https://www.ncbex.org/sites/default/files/2025-07/NCBE%20NextGen%20UBE%20Content%20Scope-Aug%202025.pdf
+NCBE,Property IV,Mortgages and foreclosure,core-assets.lien core-assets.foreclosure,https://www.ncbex.org/sites/default/files/2025-07/NCBE%20NextGen%20UBE%20Content%20Scope-Aug%202025.pdf
+NCBE,Property V,Titles,property.notice property.race core-assets.convey,https://www.ncbex.org/sites/default/files/2025-07/NCBE%20NextGen%20UBE%20Content%20Scope-Aug%202025.pdf
+NCBE,Torts I,Intentional torts,torts.battery torts.assault core-civilwrongs.conversion,https://www.ncbex.org/sites/default/files/2025-07/NCBE%20NextGen%20UBE%20Content%20Scope-Aug%202025.pdf
+NCBE,Torts II,Negligence,torts.cause torts.inference core-civilwrongs.duty,https://www.ncbex.org/sites/default/files/2025-07/NCBE%20NextGen%20UBE%20Content%20Scope-Aug%202025.pdf
+NCBE,Torts III,Strict liability for abnormal dangers,core-civilwrongs.strict core-civilwrongs.dangerous,https://www.ncbex.org/sites/default/files/2025-07/NCBE%20NextGen%20UBE%20Content%20Scope-Aug%202025.pdf
+NCBE,Torts IV,Products liability,core-civilwrongs.product core-civilwrongs.design core-civilwrongs.warning,https://www.ncbex.org/sites/default/files/2025-07/NCBE%20NextGen%20UBE%20Content%20Scope-Aug%202025.pdf
+NCBE,Torts V,Nuisance and defenses to such claims,core-civilwrongs.nuisance core-civilwrongs.public,https://www.ncbex.org/sites/default/files/2025-07/NCBE%20NextGen%20UBE%20Content%20Scope-Aug%202025.pdf
+NCBE,Torts VI,Misrepresentation and defenses to such claims,core-civilwrongs.deceit core-civilwrongs.statement,https://www.ncbex.org/sites/default/files/2025-07/NCBE%20NextGen%20UBE%20Content%20Scope-Aug%202025.pdf
+NCBE,Torts VII,"Defamation and privacy, and defenses to such claims",core-civilwrongs.reputation core-civilwrongs.privacy,https://www.ncbex.org/sites/default/files/2025-07/NCBE%20NextGen%20UBE%20Content%20Scope-Aug%202025.pdf
+NCBE,Torts VIII,Damages,core-civilwrongs.damages core-civilwrongs.contribution,https://www.ncbex.org/sites/default/files/2025-07/NCBE%20NextGen%20UBE%20Content%20Scope-Aug%202025.pdf
+SRA,1 Business,"Formation, governance, finance and insolvency",core-enterprise.formation core-enterprise.voting core-finance.debt core-finance.trigger,https://www.sra.org.uk/solicitors/resources-archived/continuing-competence/cpd/competence-statement/statement-legal-knowledge/
+SRA,1 Disputes,"Forum, case progression, costs and settlement",core-conflicts.forum core-litigation.14 core-litigation.24 core-litigation.25,https://www.sra.org.uk/solicitors/resources-archived/continuing-competence/cpd/competence-statement/statement-legal-knowledge/
+SRA,1 Contract,Formation to remedy,core-obligations.offer core-obligations.termination core-obligations.losses,https://www.sra.org.uk/solicitors/resources-archived/continuing-competence/cpd/competence-statement/statement-legal-knowledge/
+SRA,1 Tort,"Liability, defenses and remedies",core-civilwrongs.duty core-civilwrongs.consent core-civilwrongs.damages,https://www.sra.org.uk/solicitors/resources-archived/continuing-competence/cpd/competence-statement/statement-legal-knowledge/
+SRA,1 Legal system,Sources and interpretive practice,core-method.system core-method.interpretation core-basics.precedent,https://www.sra.org.uk/solicitors/resources-archived/continuing-competence/cpd/competence-statement/statement-legal-knowledge/
+SRA,1 Public law,"Delegation, judicial review and EU competences",core-institutions.delegation core-institutions.review core-institutions.eu,https://www.sra.org.uk/solicitors/resources-archived/continuing-competence/cpd/competence-statement/statement-legal-knowledge/
+SRA,1 Legal services,Providing and regulating advice,core-practice.advice core-practice.discipline,https://www.sra.org.uk/solicitors/resources-archived/continuing-competence/cpd/competence-statement/statement-legal-knowledge/
+SRA,2 Transactions,Title and formalities,core-assets.search core-assets.marketable core-assets.formality,https://www.sra.org.uk/solicitors/resources-archived/continuing-competence/cpd/competence-statement/statement-legal-knowledge/
+SRA,2 Estates,"Succession, administration and taxation",core-succession.intestate core-succession.administrator core-tax.transfer,https://www.sra.org.uk/solicitors/resources-archived/continuing-competence/cpd/competence-statement/statement-legal-knowledge/
+SRA,2 Accounts,Client funds and records,core-practice.money core-practice.reconcile core-practice.audit,https://www.sra.org.uk/solicitors/resources-archived/continuing-competence/cpd/competence-statement/statement-legal-knowledge/
+SRA,2 Land,Registration and ownership,core-assets.register core-assets.share,https://www.sra.org.uk/solicitors/resources-archived/continuing-competence/cpd/competence-statement/statement-legal-knowledge/
+SRA,2 Trusts,Trust property and fiduciaries,core-succession.fund core-succession.loyalty core-succession.implied,https://www.sra.org.uk/solicitors/resources-archived/continuing-competence/cpd/competence-statement/statement-legal-knowledge/
+SRA,2 Criminal,Offense analysis and procedure,core-crime.mental core-defense.bail core-criminalterms.plea,https://www.sra.org.uk/solicitors/resources-archived/continuing-competence/cpd/competence-statement/statement-legal-knowledge/
+SRA,Ethics,Professional duties and conflicts,core-practice.conflicts core-practice.candor,https://www.sra.org.uk/solicitors/resources-archived/continuing-competence/cpd/competence-statement/statement-legal-knowledge/
+FLSC,B1.1,Problem solving,method.facts nextgen.04 nextgen.08,https://flsc.ca/wp-content/uploads/2024/04/National-Requirement-Jan-2018.pdf
+FLSC,B1.2,Research,method.research nextgen.15 nextgen.20,https://flsc.ca/wp-content/uploads/2024/04/National-Requirement-Jan-2018.pdf
+FLSC,B1.3,Communication and audience,method.counseling nextgen.23 nextgen.27,https://flsc.ca/wp-content/uploads/2024/04/National-Requirement-Jan-2018.pdf
+FLSC,B2,Ethical knowledge and application,core-practice.conflicts core-practice.confidentiality,https://flsc.ca/wp-content/uploads/2024/04/National-Requirement-Jan-2018.pdf
+FLSC,B3.1,"Common law, equity and interpretation",core-method.authority core-method.equity core-method.interpretation,https://flsc.ca/wp-content/uploads/2024/04/National-Requirement-Jan-2018.pdf
+FLSC,B3.2,"Public institutions, criminal law and Indigenous rights",core-institutions.division core-institutions.review core-crime.legality core-international.indigenous,https://flsc.ca/wp-content/uploads/2024/04/National-Requirement-Jan-2018.pdf
+FLSC,B3.3,"Contract, tort and property",core-obligations.offer core-civilwrongs.duty core-assets.title,https://flsc.ca/wp-content/uploads/2024/04/National-Requirement-Jan-2018.pdf
+DRiG,§5a(2) civil,Civil law examples,core-assets.transfer core-succession.shares core-household.divorce,https://www.gesetze-im-internet.de/drig/__5a.html
+DRiG,§5a(2) criminal,Culpability and defenses,core-crime.fact core-crime.law core-crime.necessity,https://www.gesetze-im-internet.de/drig/__5a.html
+DRiG,§5a(2) public,Public powers and safeguards,core-institutions.executive core-institutions.challenge,https://www.gesetze-im-internet.de/drig/__5a.html
+DRiG,§5a(2) process,Civil process comparison,core-litigation.5 core-litigation.21,https://www.gesetze-im-internet.de/drig/__5a.html
+DRiG,§5a(2) Europe,EU sources and private international law,core-institutions.eu core-conflicts.law core-conflicts.forum,https://www.gesetze-im-internet.de/drig/__5a.html
+DRiG,§5a(2) methods,Legal reasoning,core-method.interpretation core-method.analogy,https://www.gesetze-im-internet.de/drig/__5a.html
+DRiG,§5a(2) foundations,Philosophy and historical context,core-method.policy core-method.history,https://www.gesetze-im-internet.de/drig/__5a.html
+DRiG,§5a(3) practice,Advising and dispute resolution,core-practice.advice core-conflicts.mediation nextgen.12,https://www.gesetze-im-internet.de/drig/__5a.html
+ICCPR,6,Right to life,core-rights.6,https://www.ohchr.org/en/instruments-mechanisms/instruments/international-covenant-civil-and-political-rights
+ICCPR,7,Prohibition of ill-treatment,core-rights.7,https://www.ohchr.org/en/instruments-mechanisms/instruments/international-covenant-civil-and-political-rights
+ICCPR,8,Forced labour,core-rights.8,https://www.ohchr.org/en/instruments-mechanisms/instruments/international-covenant-civil-and-political-rights
+ICCPR,9,Arbitrary detention,core-rights.9,https://www.ohchr.org/en/instruments-mechanisms/instruments/international-covenant-civil-and-political-rights
+ICCPR,10,Humane treatment in custody,core-rights.10,https://www.ohchr.org/en/instruments-mechanisms/instruments/international-covenant-civil-and-political-rights
+ICCPR,11,Imprisonment for debt,core-rights.11,https://www.ohchr.org/en/instruments-mechanisms/instruments/international-covenant-civil-and-political-rights
+ICCPR,12,Freedom of movement,core-rights.12,https://www.ohchr.org/en/instruments-mechanisms/instruments/international-covenant-civil-and-political-rights
+ICCPR,13,Procedural protection against expulsion,core-rights.13,https://www.ohchr.org/en/instruments-mechanisms/instruments/international-covenant-civil-and-political-rights
+ICCPR,14,Fair trial,core-rights.14,https://www.ohchr.org/en/instruments-mechanisms/instruments/international-covenant-civil-and-political-rights
+ICCPR,15,Legality in criminal law,core-rights.15,https://www.ohchr.org/en/instruments-mechanisms/instruments/international-covenant-civil-and-political-rights
+ICCPR,16,Legal personality,core-rights.16,https://www.ohchr.org/en/instruments-mechanisms/instruments/international-covenant-civil-and-political-rights
+ICCPR,17,Privacy,core-rights.17,https://www.ohchr.org/en/instruments-mechanisms/instruments/international-covenant-civil-and-political-rights
+ICCPR,18,Freedom of conscience,core-rights.18,https://www.ohchr.org/en/instruments-mechanisms/instruments/international-covenant-civil-and-political-rights
+ICCPR,19,Freedom of expression,core-rights.19,https://www.ohchr.org/en/instruments-mechanisms/instruments/international-covenant-civil-and-political-rights
+ICCPR,20,Incitement,core-rights.20,https://www.ohchr.org/en/instruments-mechanisms/instruments/international-covenant-civil-and-political-rights
+ICCPR,21,Peaceful assembly,core-rights.21,https://www.ohchr.org/en/instruments-mechanisms/instruments/international-covenant-civil-and-political-rights
+ICCPR,22,Freedom of association,core-rights.22,https://www.ohchr.org/en/instruments-mechanisms/instruments/international-covenant-civil-and-political-rights
+ICCPR,23,Free consent to marriage,core-rights.23,https://www.ohchr.org/en/instruments-mechanisms/instruments/international-covenant-civil-and-political-rights
+ICCPR,24,Child-specific protection,core-rights.24,https://www.ohchr.org/en/instruments-mechanisms/instruments/international-covenant-civil-and-political-rights
+ICCPR,25,Political participation,core-rights.25,https://www.ohchr.org/en/instruments-mechanisms/instruments/international-covenant-civil-and-political-rights
+ICCPR,26,Equal protection,core-rights.26,https://www.ohchr.org/en/instruments-mechanisms/instruments/international-covenant-civil-and-political-rights
+ICCPR,27,Minority rights,core-rights.27,https://www.ohchr.org/en/instruments-mechanisms/instruments/international-covenant-civil-and-political-rights
+ALI,1,Impartiality,core-litigation.1,https://www.unidroit.org/instruments/civil-procedure/ali-unidroit-principles/
+ALI,2,Jurisdiction over parties,core-litigation.2,https://www.unidroit.org/instruments/civil-procedure/ali-unidroit-principles/
+ALI,3,Procedural equality,core-litigation.3,https://www.unidroit.org/instruments/civil-procedure/ali-unidroit-principles/
+ALI,4,Representation by counsel,core-litigation.4,https://www.unidroit.org/instruments/civil-procedure/ali-unidroit-principles/
+ALI,5,Notice and opportunity to be heard,core-litigation.5,https://www.unidroit.org/instruments/civil-procedure/ali-unidroit-principles/
+ALI,6,Language access,core-litigation.6,https://www.unidroit.org/instruments/civil-procedure/ali-unidroit-principles/
+ALI,7,Reasonable time,core-litigation.7,https://www.unidroit.org/instruments/civil-procedure/ali-unidroit-principles/
+ALI,8,Provisional relief,core-litigation.8,https://www.unidroit.org/instruments/civil-procedure/ali-unidroit-principles/
+ALI,9,Pleadings,core-litigation.9,https://www.unidroit.org/instruments/civil-procedure/ali-unidroit-principles/
+ALI,10,Party initiative,core-litigation.10,https://www.unidroit.org/instruments/civil-procedure/ali-unidroit-principles/
+ALI,11,Procedural good faith,core-litigation.11,https://www.unidroit.org/instruments/civil-procedure/ali-unidroit-principles/
+ALI,12,Intervention,core-litigation.12,https://www.unidroit.org/instruments/civil-procedure/ali-unidroit-principles/
+ALI,13,Amicus curiae,core-litigation.13,https://www.unidroit.org/instruments/civil-procedure/ali-unidroit-principles/
+ALI,14,Case management,core-litigation.14,https://www.unidroit.org/instruments/civil-procedure/ali-unidroit-principles/
+ALI,15,Default judgment,core-litigation.15,https://www.unidroit.org/instruments/civil-procedure/ali-unidroit-principles/
+ALI,16,Disclosure,core-litigation.16,https://www.unidroit.org/instruments/civil-procedure/ali-unidroit-principles/
+ALI,17,Procedural sanction,core-litigation.17,https://www.unidroit.org/instruments/civil-procedure/ali-unidroit-principles/
+ALI,18,Evidentiary privilege,core-litigation.18,https://www.unidroit.org/instruments/civil-procedure/ali-unidroit-principles/
+ALI,19,Oral hearing,core-litigation.19,https://www.unidroit.org/instruments/civil-procedure/ali-unidroit-principles/
+ALI,20,Open justice,core-litigation.20,https://www.unidroit.org/instruments/civil-procedure/ali-unidroit-principles/
+ALI,21,Burden of proof,core-litigation.21,https://www.unidroit.org/instruments/civil-procedure/ali-unidroit-principles/
+ALI,22,Judicial determination of law,core-litigation.22,https://www.unidroit.org/instruments/civil-procedure/ali-unidroit-principles/
+ALI,23,Reasoned judgment,core-litigation.23,https://www.unidroit.org/instruments/civil-procedure/ali-unidroit-principles/
+ALI,24,Settlement,core-litigation.24,https://www.unidroit.org/instruments/civil-procedure/ali-unidroit-principles/
+ALI,25,Costs shifting,core-litigation.25,https://www.unidroit.org/instruments/civil-procedure/ali-unidroit-principles/
+ALI,26,Stay of enforcement,core-litigation.26,https://www.unidroit.org/instruments/civil-procedure/ali-unidroit-principles/
+ALI,27,Appeal,core-litigation.27,https://www.unidroit.org/instruments/civil-procedure/ali-unidroit-principles/
+ALI,28,Res judicata,core-litigation.28,https://www.unidroit.org/instruments/civil-procedure/ali-unidroit-principles/
+ALI,29,Enforcement,core-litigation.29,https://www.unidroit.org/instruments/civil-procedure/ali-unidroit-principles/
+ALI,30,Foreign judgment recognition,core-litigation.30,https://www.unidroit.org/instruments/civil-procedure/ali-unidroit-principles/
+ALI,31,Judicial cooperation,core-litigation.31,https://www.unidroit.org/instruments/civil-procedure/ali-unidroit-principles/
+PICC,1,"Freedom of contract, Freedom of form, Mandatory rule, Good faith and fair dealing, Trade usage",core-obligations.autonomy core-obligations.form core-obligations.mandatory core-obligations.faith core-obligations.custom,https://www.unidroit.org/wp-content/uploads/2021/06/Unidroit-Principles-2016-English-bl.pdf
+PICC,2,"Offer, Revocation of an offer, Acceptance, Counteroffer, Standard terms, Agency, Ratification of an agent’s act, Merger clause",core-obligations.offer core-obligations.revocation core-obligations.silence core-obligations.counter core-obligations.terms core-obligations.agency core-obligations.authority core-obligations.integration,https://www.unidroit.org/wp-content/uploads/2021/06/Unidroit-Principles-2016-English-bl.pdf
+PICC,3,"Validity by agreement, Mistake, Fraudulent inducement, Duress, Gross disparity, Avoidance",core-obligations.validity core-obligations.mistake core-obligations.fraud core-obligations.coercion core-obligations.imbalance core-obligations.avoidance,https://www.unidroit.org/wp-content/uploads/2021/06/Unidroit-Principles-2016-English-bl.pdf
+PICC,4,"Common intention, Implied term",core-obligations.reading core-obligations.filling,https://www.unidroit.org/wp-content/uploads/2021/06/Unidroit-Principles-2016-English-bl.pdf
+PICC,5,"Best efforts obligation, Third-party beneficiary, Suspensive condition, Default quality standard",core-obligations.effort core-obligations.beneficiary core-obligations.condition core-obligations.quality,https://www.unidroit.org/wp-content/uploads/2021/06/Unidroit-Principles-2016-English-bl.pdf
+PICC,6,"Time of performance, Concurrent performance, Hardship",core-obligations.due core-obligations.order core-obligations.hardship,https://www.unidroit.org/wp-content/uploads/2021/06/Unidroit-Principles-2016-English-bl.pdf
+PICC,7,"Nonperformance, Cure, Force majeure, Termination for breach, Anticipatory nonperformance, Specific performance, Full compensation, Certainty of harm, Remoteness of damage, Mitigation, Agreed payment for nonperformance",core-obligations.default core-obligations.cure core-obligations.force core-obligations.termination core-obligations.anticipatory core-obligations.specific core-obligations.losses core-obligations.certain core-obligations.foresee core-obligations.mitigate core-obligations.penalty,https://www.unidroit.org/wp-content/uploads/2021/06/Unidroit-Principles-2016-English-bl.pdf
+PICC,8,Set-off,core-obligations.setoff,https://www.unidroit.org/wp-content/uploads/2021/06/Unidroit-Principles-2016-English-bl.pdf
+PICC,9,"Assignment, Transfer of an obligation, Assignment of contract",core-obligations.assign core-obligations.debt core-obligations.substitution,https://www.unidroit.org/wp-content/uploads/2021/06/Unidroit-Principles-2016-English-bl.pdf
+PICC,10,Limitation period,core-obligations.time,https://www.unidroit.org/wp-content/uploads/2021/06/Unidroit-Principles-2016-English-bl.pdf
+PICC,11,Joint and several obligations,core-obligations.joint,https://www.unidroit.org/wp-content/uploads/2021/06/Unidroit-Principles-2016-English-bl.pdf

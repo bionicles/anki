@@ -24,6 +24,8 @@ def check():
             raise ValueError(f"Check authority or interval for {key}")
         local = jurisdiction in {"us::ny", "us::ca"}
         layer = "exam" if key.startswith("law-nextgen-") else "local" if local else "course"
+        if key.startswith("law-core-"):
+            layer = "principles"
         scope_tags = {t for t in tags if t.startswith(("law::", "layer::", "task::", "exam::", "sitting::"))}
         expected = {"law::" + jurisdiction, "layer::" + layer}
         if local:

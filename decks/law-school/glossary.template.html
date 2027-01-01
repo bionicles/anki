@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Law School · Dictionary & practice</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#faf9f4;color:#162e33;font:16px/1.52 system-ui,sans-serif}
+main{max-width:1000px;margin:auto;padding:32px clamp(18px,4vw,48px)}
+header{border-top:5px solid #13383c;padding-top:18px}
+h1,h2{font-family:Georgia,serif;font-weight:400;margin:0;line-height:1.14}h1{font-size:clamp(34px,6vw,58px);letter-spacing:-.04em}
+h2{font-size:28px}p{margin:8px 0 14px}
+.small{color:#8b421f;letter-spacing:.12em;text-transform:uppercase;font-size:12px;font-weight:700;margin:0 0 8px}
+.tools{display:flex;gap:9px;flex-wrap:wrap;padding:14px 0;background:#faf9f4;border-bottom:1px solid #b0bebb}
+input,select,button{font:inherit;background:white;color:inherit;border:1px solid #99a7a4;padding:10px 13px;border-radius:5px;max-width:100%}
+input{flex:1 1 255px;min-width:0}button,summary,select{cursor:pointer}button[aria-pressed=true],button:hover{background:#154849;color:white}
+a,summary{color:#146262;text-underline-offset:3px}summary{font-weight:600}
+small{font-size:14px;color:#465e61}article{overflow-wrap:anywhere;padding:23px 0;border-bottom:1px solid #b0bebb}article>p{font-size:18px;max-width:72ch}
+aside{background:#efeee6;padding:14px 18px;margin-top:10px;border-left:3px solid #ae5d32}
+aside p:first-child{margin-top:0}aside summary{font-size:14px}#count{margin:14px 0 0;font-size:14px}
+details{margin-top:12px}summary:focus-visible,button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #c57838}
+footer{margin:24px 0;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+button:disabled{opacity:.45;cursor:default}
+@media(max-width:640px){select{flex:1 1 100%}main{padding-top:18px}aside{padding:12px}input{width:100%}}
+</style>
+<main>
+<header><div class="small">Law school &nbsp; / &nbsp; Comparative foundations</div>
+<h1>Dictionary &amp; practice</h1>
+<p>Look up a term or test yourself. Each example follows the cited authority. Local rules and translations can differ.</p></header>
+<div class="tools">
+<input type="search" id="query" aria-label="Find a term or phrase" placeholder="Search terms and meanings">
+<select id="subject" aria-label="Subject"><option value="">All subjects</option></select>
+<button id="quiz" aria-pressed="false">Hide answers</button><button id="clear">Reset</button></div>
+<div id="count" role="status"></div>
+<section id="entries"></section>
+<footer><button id="prev">← Previous</button><a href="#">Back to top</a><button id="next">Next →</button></footer>
+</main>
+<script>
+const data=/*ENTRIES*/;
+const $=id=>document.getElementById(id);
+const names={basics:"Basic vocabulary",process:"Court procedure",language:"Latin expressions",criminalterms:"Criminal proceedings",enterprise:"Business entities",litigation:"Civil litigation",defense:"Criminal procedure",crime:"Criminal law",civilwrongs:"Civil wrongs",assets:"Property",work:"Employment",practice:"Professional duties",succession:"Succession and trusts",market:"Markets",markets:"Competition and IP",digital:"Data protection",international:"International law",method:"Legal method",institutions:"Public law",conflicts:"Conflict of laws",environment:"Environment",tax:"Tax",rights:"Human rights",people:"Parties and roles",obligations:"Contract and obligations",proof:"Evidence",household:"Family law",finance:"Finance and insolvency"};
+const subjects=[...new Set(data.map(x=>x.subject))].sort((a,b)=>names[a].localeCompare(names[b]));
+for(const sub of subjects)$('subject').add(new Option(names[sub],sub));
+function make(parent,tag,label,cls){
+  const el=document.createElement(tag);
+  if(label)el.textContent=label;
+  if(cls)el.className=cls;
+  parent.append(el);return el;
+}
+let start=0,hidden=false;
+const size=15;
+function draw(){
+  const needle=$('query').value.toLowerCase().trim(),sub=$('subject').value;
+  const rows=data.filter(r=>(!sub||r.subject===sub)&&[r.term,r.definition,r.source,r.objective].some(x=>x.toLowerCase().includes(needle)));
+  if(needle)rows.sort((a,b)=>Number(b.term.toLowerCase().includes(needle))-Number(a.term.toLowerCase().includes(needle)));
+  $('entries').replaceChildren();
+  $('count').textContent=rows.length?(start+1)+'–'+Math.min(start+size,rows.length)+' of '+rows.length+' terms':'No matches. Try a shorter phrase or another subject.';
+  for(const r of rows.slice(start,start+size)){
+    const card=make($('entries'),'article');
+    make(card,'div',names[r.subject],'small');make(card,'h2',r.term);make(card,'small',r.scope);
+    const body=hidden?make(card,'details'):card;
+    if(hidden)make(body,'summary','Show definition');
+    make(body,'p',r.definition);
+    const cite=make(body,'small');
+    const link=make(cite,'a',r.source);link.href=r.url;link.target='_blank';link.rel='noopener noreferrer';
+    make(cite,'div','Anki search · tag:objective::'+r.objective);
+    const drills=make(card,'details');make(drills,'summary','Practice both questions');
+    for(const [question,answer] of r.practice){
+      const panel=make(drills,'aside');make(panel,'p',question);
+      const solution=make(panel,'details');make(solution,'summary','Reveal answer');make(solution,'p',answer);
+    }
+  }
+  $('prev').disabled=!start;$('next').disabled=start+size>=rows.length;
+  $('quiz').textContent=hidden?'Show answers':'Hide answers';$('quiz').setAttribute('aria-pressed',String(hidden));
+}
+function update(){start=0;draw()}
+$('query').oninput=update;$('subject').onchange=update;
+$('quiz').onclick=()=>{hidden=!hidden;draw()};
+$('clear').onclick=()=>{$('query').value='';$('subject').value='';hidden=false;update()};
+for(const [id,delta] of [['prev',-size],['next',size]])$(id).onclick=()=>{start+=delta;draw();window.scrollTo(0,0)};
+draw();
+</script>
+</html>

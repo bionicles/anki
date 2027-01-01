@@ -2,7 +2,7 @@
 
 ## Release audit · 1 January 2027
 
-The ten base packages contain **37,946 distinct notes and cards**. Seven [applied review packages](#applied-review-packages) add 809 for **38,755 total**. Compared with the 38,295 cards at `15ea03b`, the update adds 387 law school, 60 CPA, eight Mechatronics and five ACSM-CPT cards. The [wording updates](#optional-text-updates) revise 587 existing notes without changing the count.
+The ten base packages contain **39,296 distinct notes and cards**. Seven [applied review packages](#applied-review-packages) add 809 for **40,105 total**. Compared with the 38,295 cards at `15ea03b`, the update adds 1,737 law school, 60 CPA, eight Mechatronics and five ACSM-CPT cards. The [wording updates](#optional-text-updates) revise 587 existing notes without changing the count.
 
 | Project | Original → base package | Review finding and action |
 | --- | ---: | --- |
@@ -15,7 +15,7 @@ The ten base packages contain **37,946 distinct notes and cards**. Seven [applie
 | MCAT and USMLE | 27,363 → 27,363 | The only shared prompt in the base export asks for the A–a gradient in two Steps. The optional update retains Step 1 recall and makes Step 2 compute 105 − 73 = 32 mmHg. The [medical scope audit](mcat-usmle/outline-audit.md) records remaining limitations. |
 | [CPA](cpa/README.md) | 0 → 1,564 | Six sections, 22 areas, 112 groups and 670 representative tasks. Added 52 short practice files, six closed-book workpapers and [12 scored simulations](cpa/simulations.md). |
 | [Mechatronics](mechatronics/README.md) | 0 → 2,593 | Restored 16 missing plots, added 194 schematic and waveform prompts, 191 quantitative models, lab and design practice. The [14-week syllabus](mechatronics/README.md#reference-syllabus) maps all 414 rows. |
-| [Law School](law-school/README.md) | 0 → 387 | 279 shared course cards, 24 local decisions and 84 NextGen skills exercises. [Source register](law-school/register.csv) and [timed practice](law-school/practice.md). |
+| [Law School](law-school/README.md) | 0 → 1,737 | 450 definitions with two exercises each, 279 US course cards, 24 local decisions and 84 NextGen skills exercises. [Source register](law-school/register.csv) and [timed practice](law-school/practice.md). |
 
 ### Applied review packages
 
@@ -60,7 +60,7 @@ uv run --no-project --with anki==26.9.4 python deck-builder/scripts/verify_updat
 uv run --no-project --with anki==26.9.4 python deck-builder/scripts/verify_collection.py
 ```
 
-The audit scanned every exported row for required data, duplicate identities, shared prompts, bare binary answers and coverage references in both directions. Base packages have no orphaned cards or cross-deck GUID collisions. Each project passed Anki package import and TSV update tests in a disposable collection. All four update files passed separately. The combined profile check also installed all 17 packages, applied the updates and checked note and card IDs, deck assignments, due values, intervals and review counts. After the updates there were 38,755 distinct exact prompts and no bare yes/no answer fields. Content review was targeted, including spot checks of case assumptions, cited rules and calculations. These checks cannot certify every factual claim, full professional competence or exam readiness.
+The audit scanned every exported row for required data, duplicate identities, shared prompts, bare binary answers and coverage references in both directions. Base packages have no orphaned cards or cross-deck GUID collisions. Each project passed Anki package import and TSV update tests in a disposable collection. All four update files passed separately. The combined profile check also installed all 17 packages, applied the updates and checked note and card IDs, deck assignments, due values, intervals and review counts. After the updates there were 40,105 distinct exact prompts and no bare yes/no answer fields. Content review was targeted, including spot checks of case assumptions, cited rules and calculations. These checks cannot certify every factual claim, full professional competence or exam readiness.
 
 ## Earlier design decisions
 

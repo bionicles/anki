@@ -11,7 +11,7 @@ FLOORS = {
     "quant-systematic-trading": (138, 5),
     "frontier-ml": (250, 5),
     "aws-security-specialty": (70, 6),
-    "law-school": (129, 3),
+    "law-school": (579, 3),
     "mechatronics": (414, 4),
     "cpa": (112, 4),
 }
